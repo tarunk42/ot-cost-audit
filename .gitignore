@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+outputs_smoke/
+*_log.txt
+!experiments/x7_reviewer_checks/outputs/analysis_log.txt
+dashboard/data/*.json

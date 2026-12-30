@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it using these metadata."
+title: "Code and data for: Testing Whether Optimal Transport Costs in Preference Alignment Separate Antonyms from Paraphrases"
+type: software
+authors:
+  - family-names: Kashyap
+    given-names: Tarun
+version: 1.0.0
+license: MIT
+keywords:
+  - optimal transport
+  - language model alignment
+  - preference optimization
+  - antonyms
+  - paraphrases
+  - embeddings
+abstract: >-
+  Code, data and saved results for a study of whether the optimal transport costs used in language model
+  alignment charge more for replacing a word with its antonym than with a paraphrase. It covers six
+  open-weight models with 0.8 to 7 billion parameters and three published methods (WPR, OTPO and PLOT).
+  AI tools were used substantially; see the paper's statement.

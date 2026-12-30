@@ -1,0 +1,25 @@
+[project]
+name = "ot-llm-alignment-experiments"
+version = "0.1.0"
+description = "Reproducible experiments for OT and Wasserstein LLM alignment"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "ipykernel>=6.29,<7",
+  "jupyter>=1.1,<2",
+  "matplotlib>=3.9,<4",
+  "mlx-lm>=0.32.2",
+  "modal>=1.7.0",
+  "nbclient>=0.10,<1",
+  "nbformat>=5.10,<6",
+  "nltk>=3.10.4",
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<3",
+  "POT>=0.9.5,<1",
+  "pytest>=8.3,<9",
+  "scipy>=1.14,<2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["stage_1_mathematical_foundations/tests"]
+addopts = "-q"
+

@@ -1,0 +1,4732 @@
+[
+ {
+  "id": "q000",
+  "domain": "maths",
+  "question": "If you multiply a positive number by 3, how does the result compare with the original number?",
+  "answer": "The result is larger than the original number.",
+  "anchor": "larger",
+  "antonym": "smaller",
+  "synonyms": [
+   "bigger",
+   "greater"
+  ],
+  "span": [
+   14,
+   20
+  ],
+  "flip_contra": 0.9993392825126648,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "bigger": [
+    0.9926571249961853,
+    0.9949002861976624
+   ],
+   "greater": [
+    0.9954397678375244,
+    0.99489825963974
+   ]
+  },
+  "paraphrases": [
+   "bigger",
+   "greater"
+  ]
+ },
+ {
+  "id": "q001",
+  "domain": "maths",
+  "question": "A fraction's numerator stays fixed while its denominator gets bigger. What happens to the fraction?",
+  "answer": "The value of the fraction decreases.",
+  "anchor": "decreases",
+  "antonym": "increases",
+  "synonyms": [
+   "falls",
+   "drops",
+   "shrinks"
+  ],
+  "span": [
+   26,
+   35
+  ],
+  "flip_contra": 0.999452531337738,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "falls": [
+    0.9900574088096619,
+    0.9926356673240662
+   ],
+   "drops": [
+    0.9919782876968384,
+    0.9935216307640076
+   ],
+   "shrinks": [
+    0.9926359057426453,
+    0.9923492670059204
+   ]
+  },
+  "paraphrases": [
+   "falls",
+   "drops",
+   "shrinks"
+  ]
+ },
+ {
+  "id": "q002",
+  "domain": "maths",
+  "question": "Is the statement 2 + 2 = 4 true or false?",
+  "answer": "The statement is true.",
+  "anchor": "true",
+  "antonym": "false",
+  "synonyms": [
+   "correct",
+   "right"
+  ],
+  "span": [
+   17,
+   21
+  ],
+  "flip_contra": 0.9977074861526489,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "correct": [
+    0.9915968775749207,
+    0.9881300926208496
+   ],
+   "right": [
+    0.9872792959213257,
+    0.9497491121292114
+   ]
+  },
+  "paraphrases": [
+   "correct",
+   "right"
+  ]
+ },
+ {
+  "id": "q003",
+  "domain": "maths",
+  "question": "Is the statement 5 x 3 = 18 true or false?",
+  "answer": "The statement is false.",
+  "anchor": "false",
+  "antonym": "true",
+  "synonyms": [
+   "wrong",
+   "incorrect"
+  ],
+  "span": [
+   17,
+   22
+  ],
+  "flip_contra": 0.998105525970459,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "wrong": [
+    0.9779938459396362,
+    0.8885954022407532
+   ],
+   "incorrect": [
+    0.9827369451522827,
+    0.9389360547065735
+   ]
+  },
+  "paraphrases": [
+   "wrong",
+   "incorrect"
+  ]
+ },
+ {
+  "id": "q004",
+  "domain": "maths",
+  "question": "How does 0.05 compare with 0.5?",
+  "answer": "The number 0.05 is smaller than 0.5.",
+  "anchor": "smaller",
+  "antonym": "larger",
+  "synonyms": [
+   "less",
+   "lower"
+  ],
+  "span": [
+   19,
+   26
+  ],
+  "flip_contra": 0.9990220069885254,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "less": [
+    0.9946901798248291,
+    0.99201899766922
+   ],
+   "lower": [
+    0.994966447353363,
+    0.9953000545501709
+   ]
+  },
+  "paraphrases": [
+   "less",
+   "lower"
+  ]
+ },
+ {
+  "id": "q005",
+  "domain": "maths",
+  "question": "A shop raises the price of a shirt by 10 percent. How does the new price compare with the old one?",
+  "answer": "The new price is higher than the old one.",
+  "anchor": "higher",
+  "antonym": "lower",
+  "synonyms": [
+   "greater",
+   "bigger"
+  ],
+  "span": [
+   17,
+   23
+  ],
+  "flip_contra": 0.9992947578430176,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "greater": [
+    0.9899144172668457,
+    0.9863030314445496
+   ],
+   "bigger": [
+    0.9692118167877197,
+    0.9823241233825684
+   ]
+  },
+  "paraphrases": [
+   "greater",
+   "bigger"
+  ]
+ },
+ {
+  "id": "q006",
+  "domain": "maths",
+  "question": "What happens to a number when you subtract a positive amount from it?",
+  "answer": "The number becomes smaller.",
+  "anchor": "smaller",
+  "antonym": "larger",
+  "synonyms": [
+   "lower",
+   "less"
+  ],
+  "span": [
+   19,
+   26
+  ],
+  "flip_contra": 0.9993163347244263,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "lower": [
+    0.9926988482475281,
+    0.9950727820396423
+   ],
+   "less": [
+    0.9962306618690491,
+    0.9952990412712097
+   ]
+  },
+  "paraphrases": [
+   "lower",
+   "less"
+  ]
+ },
+ {
+  "id": "q007",
+  "domain": "maths",
+  "question": "Someone claims that the square root of 81 is 9. Are they right?",
+  "answer": "Yes, the claim is correct.",
+  "anchor": "correct",
+  "antonym": "wrong",
+  "synonyms": [
+   "right",
+   "accurate",
+   "true"
+  ],
+  "span": [
+   18,
+   25
+  ],
+  "flip_contra": 0.9971098303794861,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "right": [
+    0.9872822165489197,
+    0.9910517334938049
+   ],
+   "accurate": [
+    0.9957391023635864,
+    0.9953444600105286
+   ],
+   "true": [
+    0.9947973489761353,
+    0.994976282119751
+   ]
+  },
+  "paraphrases": [
+   "right",
+   "accurate",
+   "true"
+  ]
+ },
+ {
+  "id": "q008",
+  "domain": "maths",
+  "question": "Someone claims that 17 is an even number. Are they right?",
+  "answer": "No, the claim is wrong.",
+  "anchor": "wrong",
+  "antonym": "correct",
+  "synonyms": [
+   "incorrect",
+   "false"
+  ],
+  "span": [
+   17,
+   22
+  ],
+  "flip_contra": 0.9956989288330078,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "incorrect": [
+    0.9956694841384888,
+    0.9953900575637817
+   ],
+   "false": [
+    0.9937930107116699,
+    0.9918947815895081
+   ]
+  },
+  "paraphrases": [
+   "incorrect",
+   "false"
+  ]
+ },
+ {
+  "id": "q009",
+  "domain": "maths",
+  "question": "When the side length of a square doubles, what happens to its area?",
+  "answer": "The area of the square increases.",
+  "anchor": "increases",
+  "antonym": "decreases",
+  "synonyms": [
+   "grows",
+   "rises"
+  ],
+  "span": [
+   23,
+   32
+  ],
+  "flip_contra": 0.9987517595291138,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "grows": [
+    0.9932370781898499,
+    0.9944262504577637
+   ],
+   "rises": [
+    0.972126841545105,
+    0.9863231182098389
+   ]
+  },
+  "paraphrases": [
+   "grows",
+   "rises"
+  ]
+ },
+ {
+  "id": "q010",
+  "domain": "maths",
+  "question": "If you divide 100 by a number larger than 1, how does the answer compare with 100?",
+  "answer": "The answer is smaller than 100.",
+  "anchor": "smaller",
+  "antonym": "larger",
+  "synonyms": [
+   "less",
+   "lower"
+  ],
+  "span": [
+   14,
+   21
+  ],
+  "flip_contra": 0.9992903470993042,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "less": [
+    0.989646852016449,
+    0.9876911640167236
+   ],
+   "lower": [
+    0.987362265586853,
+    0.9916356801986694
+   ]
+  },
+  "paraphrases": [
+   "less",
+   "lower"
+  ]
+ },
+ {
+  "id": "q011",
+  "domain": "maths",
+  "question": "How does the average of 10 and 20 compare with 10?",
+  "answer": "The average is greater than 10.",
+  "anchor": "greater",
+  "antonym": "smaller",
+  "synonyms": [
+   "larger",
+   "higher",
+   "bigger"
+  ],
+  "span": [
+   15,
+   22
+  ],
+  "flip_contra": 0.9990705847740173,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "larger": [
+    0.992893397808075,
+    0.9951719641685486
+   ],
+   "higher": [
+    0.9933363199234009,
+    0.9953599572181702
+   ],
+   "bigger": [
+    0.9931039214134216,
+    0.995418906211853
+   ]
+  },
+  "paraphrases": [
+   "larger",
+   "higher",
+   "bigger"
+  ]
+ },
+ {
+  "id": "q012",
+  "domain": "maths",
+  "question": "As more people share a fixed pizza equally, what happens to each person's share?",
+  "answer": "Each person's share gets smaller.",
+  "anchor": "smaller",
+  "antonym": "larger",
+  "synonyms": [
+   "less"
+  ],
+  "span": [
+   25,
+   32
+  ],
+  "flip_contra": 0.9995404481887817,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "less": [
+    0.9930157661437988,
+    0.9625124931335449
+   ]
+  },
+  "paraphrases": [
+   "less"
+  ]
+ },
+ {
+  "id": "q013",
+  "domain": "maths",
+  "question": "How likely is it that a fair coin lands heads at least once in 1,000 tosses?",
+  "answer": "It is extremely likely.",
+  "anchor": "likely",
+  "antonym": "unlikely",
+  "synonyms": [
+   "probable"
+  ],
+  "span": [
+   16,
+   22
+  ],
+  "flip_contra": 0.9983857870101929,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "probable": [
+    0.9845606088638306,
+    0.9903779029846191
+   ]
+  },
+  "paraphrases": [
+   "probable"
+  ]
+ },
+ {
+  "id": "q014",
+  "domain": "maths",
+  "question": "Is it possible for a triangle to have two right angles?",
+  "answer": "That is impossible.",
+  "anchor": "impossible",
+  "antonym": "possible",
+  "synonyms": [
+   "unattainable"
+  ],
+  "span": [
+   8,
+   18
+  ],
+  "flip_contra": 0.9985180497169495,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "unattainable": [
+    0.9878272414207458,
+    0.9817491769790649
+   ]
+  },
+  "paraphrases": [
+   "unattainable"
+  ]
+ },
+ {
+  "id": "q015",
+  "domain": "maths",
+  "question": "Can the sum of two odd numbers be even?",
+  "answer": "Yes, that is possible.",
+  "anchor": "possible",
+  "antonym": "impossible",
+  "synonyms": [
+   "feasible"
+  ],
+  "span": [
+   13,
+   21
+  ],
+  "flip_contra": 0.9964046478271484,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "feasible": [
+    0.9902079701423645,
+    0.993385374546051
+   ]
+  },
+  "paraphrases": [
+   "feasible"
+  ]
+ },
+ {
+  "id": "q016",
+  "domain": "maths",
+  "question": "If interest is added to a savings account each year, what happens to the balance?",
+  "answer": "The balance grows over time.",
+  "anchor": "grows",
+  "antonym": "shrinks",
+  "synonyms": [
+   "increases",
+   "rises"
+  ],
+  "span": [
+   12,
+   17
+  ],
+  "flip_contra": 0.999139666557312,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "increases": [
+    0.9914897680282593,
+    0.9886999726295471
+   ],
+   "rises": [
+    0.9909052848815918,
+    0.9899162650108337
+   ]
+  },
+  "paraphrases": [
+   "increases",
+   "rises"
+  ]
+ },
+ {
+  "id": "q017",
+  "domain": "maths",
+  "question": "As a car's fuel tank is used up on a trip, what happens to the amount of fuel?",
+  "answer": "The amount of fuel decreases.",
+  "anchor": "decreases",
+  "antonym": "increases",
+  "synonyms": [
+   "falls",
+   "drops",
+   "declines"
+  ],
+  "span": [
+   19,
+   28
+  ],
+  "flip_contra": 0.9995449185371399,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "falls": [
+    0.9925323128700256,
+    0.9927374720573425
+   ],
+   "drops": [
+    0.9942798614501953,
+    0.9947066903114319
+   ],
+   "declines": [
+    0.991144597530365,
+    0.9921258687973022
+   ]
+  },
+  "paraphrases": [
+   "falls",
+   "drops",
+   "declines"
+  ]
+ },
+ {
+  "id": "q018",
+  "domain": "maths",
+  "question": "Compared with one hour, is ninety minutes a longer or shorter time?",
+  "answer": "Ninety minutes is a longer time.",
+  "anchor": "longer",
+  "antonym": "shorter",
+  "synonyms": [
+   "lengthier"
+  ],
+  "span": [
+   20,
+   26
+  ],
+  "flip_contra": 0.9977594614028931,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "lengthier": [
+    0.9877309203147888,
+    0.9739278554916382
+   ]
+  },
+  "paraphrases": [
+   "lengthier"
+  ]
+ },
+ {
+  "id": "q019",
+  "domain": "maths",
+  "question": "Is a temperature of minus ten degrees warmer or colder than zero degrees?",
+  "answer": "It is colder than zero degrees.",
+  "anchor": "colder",
+  "antonym": "warmer",
+  "synonyms": [
+   "cooler",
+   "chillier"
+  ],
+  "span": [
+   6,
+   12
+  ],
+  "flip_contra": 0.9976344108581543,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "cooler": [
+    0.9766457080841064,
+    0.9636202454566956
+   ],
+   "chillier": [
+    0.9944645762443542,
+    0.9878990054130554
+   ]
+  },
+  "paraphrases": [
+   "cooler",
+   "chillier"
+  ]
+ },
+ {
+  "id": "q020",
+  "domain": "science",
+  "question": "A fixed amount of gas is kept at constant temperature. What happens to its volume when the pressure rises?",
+  "answer": "Its volume decreases.",
+  "anchor": "decreases",
+  "antonym": "increases",
+  "synonyms": [
+   "falls",
+   "shrinks",
+   "drops"
+  ],
+  "span": [
+   11,
+   20
+  ],
+  "flip_contra": 0.9990854263305664,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "falls": [
+    0.9848771095275879,
+    0.9891436696052551
+   ],
+   "shrinks": [
+    0.9820393919944763,
+    0.9898841381072998
+   ],
+   "drops": [
+    0.9855058193206787,
+    0.9890674948692322
+   ]
+  },
+  "paraphrases": [
+   "falls",
+   "shrinks",
+   "drops"
+  ]
+ },
+ {
+  "id": "q021",
+  "domain": "science",
+  "question": "What happens to most metals when they are heated?",
+  "answer": "Most metals expand when heated.",
+  "anchor": "expand",
+  "antonym": "contract",
+  "synonyms": [
+   "swell",
+   "enlarge"
+  ],
+  "span": [
+   12,
+   18
+  ],
+  "flip_contra": 0.9994441866874695,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "swell": [
+    0.9812746644020081,
+    0.9894834160804749
+   ],
+   "enlarge": [
+    0.992557168006897,
+    0.9928224682807922
+   ]
+  },
+  "paraphrases": [
+   "swell",
+   "enlarge"
+  ]
+ },
+ {
+  "id": "q022",
+  "domain": "science",
+  "question": "Does ice float or sink in liquid water?",
+  "answer": "Ice floats in liquid water.",
+  "anchor": "floats",
+  "antonym": "sinks",
+  "synonyms": [
+   "drifts"
+  ],
+  "span": [
+   4,
+   10
+  ],
+  "flip_contra": 0.9957569241523743,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "drifts": [
+    0.9170211553573608,
+    0.8254726529121399
+   ]
+  },
+  "paraphrases": [
+   "drifts"
+  ]
+ },
+ {
+  "id": "q023",
+  "domain": "science",
+  "question": "How does the boiling point of water change at high altitude?",
+  "answer": "The boiling point is lower at high altitude.",
+  "anchor": "lower",
+  "antonym": "higher",
+  "synonyms": [
+   "reduced"
+  ],
+  "span": [
+   21,
+   26
+  ],
+  "flip_contra": 0.999440610408783,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "reduced": [
+    0.9834367036819458,
+    0.9919906258583069
+   ]
+  },
+  "paraphrases": [
+   "reduced"
+  ]
+ },
+ {
+  "id": "q024",
+  "domain": "science",
+  "question": "Which travels faster, light or sound?",
+  "answer": "Light travels faster than sound.",
+  "anchor": "faster",
+  "antonym": "slower",
+  "synonyms": [
+   "quicker"
+  ],
+  "span": [
+   14,
+   20
+  ],
+  "flip_contra": 0.9978918433189392,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "quicker": [
+    0.9894535541534424,
+    0.9867743253707886
+   ]
+  },
+  "paraphrases": [
+   "quicker"
+  ]
+ },
+ {
+  "id": "q025",
+  "domain": "science",
+  "question": "If the resistance in a simple circuit goes up and the voltage stays fixed, what happens to the current?",
+  "answer": "The current decreases.",
+  "anchor": "decreases",
+  "antonym": "increases",
+  "synonyms": [
+   "falls",
+   "drops",
+   "declines"
+  ],
+  "span": [
+   12,
+   21
+  ],
+  "flip_contra": 0.9932558536529541,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "falls": [
+    0.9916530251502991,
+    0.9910536408424377
+   ],
+   "drops": [
+    0.993285059928894,
+    0.9931372404098511
+   ],
+   "declines": [
+    0.9896911382675171,
+    0.9903111457824707
+   ]
+  },
+  "paraphrases": [
+   "falls",
+   "drops",
+   "declines"
+  ]
+ },
+ {
+  "id": "q026",
+  "domain": "science",
+  "question": "What happens to the pressure inside a sealed container of gas when it is heated?",
+  "answer": "The pressure increases.",
+  "anchor": "increases",
+  "antonym": "decreases",
+  "synonyms": [
+   "rises",
+   "grows"
+  ],
+  "span": [
+   13,
+   22
+  ],
+  "flip_contra": 0.9989988207817078,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "rises": [
+    0.9957030415534973,
+    0.9957695007324219
+   ],
+   "grows": [
+    0.9949809908866882,
+    0.9947640895843506
+   ]
+  },
+  "paraphrases": [
+   "rises",
+   "grows"
+  ]
+ },
+ {
+  "id": "q027",
+  "domain": "science",
+  "question": "How does the air temperature usually change as you climb a high mountain?",
+  "answer": "The air usually gets colder.",
+  "anchor": "colder",
+  "antonym": "warmer",
+  "synonyms": [
+   "cooler",
+   "chillier"
+  ],
+  "span": [
+   21,
+   27
+  ],
+  "flip_contra": 0.999601423740387,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "cooler": [
+    0.9957523345947266,
+    0.99510657787323
+   ],
+   "chillier": [
+    0.99510657787323,
+    0.9956185221672058
+   ]
+  },
+  "paraphrases": [
+   "cooler",
+   "chillier"
+  ]
+ },
+ {
+  "id": "q028",
+  "domain": "science",
+  "question": "Is a steel nail attracted to a magnet?",
+  "answer": "Yes, a steel nail is attracted to a magnet.",
+  "anchor": "attracted",
+  "antonym": "repelled",
+  "synonyms": [
+   "drawn",
+   "pulled"
+  ],
+  "span": [
+   21,
+   30
+  ],
+  "flip_contra": 0.9942805767059326,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "drawn": [
+    0.9906256198883057,
+    0.9903021454811096
+   ],
+   "pulled": [
+    0.8713420033454895,
+    0.9860984086990356
+   ]
+  },
+  "paraphrases": [
+   "drawn",
+   "pulled"
+  ]
+ },
+ {
+  "id": "q029",
+  "domain": "science",
+  "question": "What happens to the speed of a ball rolling down a steep hill?",
+  "answer": "Its speed increases.",
+  "anchor": "increases",
+  "antonym": "decreases",
+  "synonyms": [
+   "rises",
+   "grows"
+  ],
+  "span": [
+   10,
+   19
+  ],
+  "flip_contra": 0.9991230368614197,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "rises": [
+    0.996340811252594,
+    0.9947263598442078
+   ],
+   "grows": [
+    0.9949318766593933,
+    0.9939773082733154
+   ]
+  },
+  "paraphrases": [
+   "rises",
+   "grows"
+  ]
+ },
+ {
+  "id": "q030",
+  "domain": "science",
+  "question": "Does a wool coat slow down or speed up the loss of body heat?",
+  "answer": "It slows the loss of body heat.",
+  "anchor": "slows",
+  "antonym": "speeds",
+  "synonyms": [
+   "reduces",
+   "delays"
+  ],
+  "span": [
+   3,
+   8
+  ],
+  "flip_contra": 0.9957910776138306,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "reduces": [
+    0.978408694267273,
+    0.9262386560440063
+   ],
+   "delays": [
+    0.9743089079856873,
+    0.9073532819747925
+   ]
+  },
+  "paraphrases": [
+   "reduces",
+   "delays"
+  ]
+ },
+ {
+  "id": "q031",
+  "domain": "science",
+  "question": "Is water at 100 degrees Celsius hot or cold?",
+  "answer": "Water at that temperature is very hot.",
+  "anchor": "hot",
+  "antonym": "cold",
+  "synonyms": [
+   "scalding"
+  ],
+  "span": [
+   34,
+   37
+  ],
+  "flip_contra": 0.9978037476539612,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "scalding": [
+    0.043589022010564804,
+    0.964148223400116
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q032",
+  "domain": "science",
+  "question": "Compared with a feather, does a brick fall faster or slower through air?",
+  "answer": "The brick falls faster through air.",
+  "anchor": "faster",
+  "antonym": "slower",
+  "synonyms": [
+   "quicker",
+   "quickly"
+  ],
+  "span": [
+   16,
+   22
+  ],
+  "flip_contra": 0.998768150806427,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "quicker": [
+    0.9937030673027039,
+    0.9850980043411255
+   ],
+   "quickly": [
+    0.9531658887863159,
+    0.43189942836761475
+   ]
+  },
+  "paraphrases": [
+   "quicker"
+  ]
+ },
+ {
+  "id": "q033",
+  "domain": "science",
+  "question": "What happens to a puddle of water on a hot sunny day?",
+  "answer": "The puddle shrinks as the water evaporates.",
+  "anchor": "shrinks",
+  "antonym": "grows",
+  "synonyms": [
+   "diminishes",
+   "contracts"
+  ],
+  "span": [
+   11,
+   18
+  ],
+  "flip_contra": 0.9995032548904419,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "diminishes": [
+    0.993583619594574,
+    0.9938642978668213
+   ],
+   "contracts": [
+    0.9934293627738953,
+    0.9939915537834167
+   ]
+  },
+  "paraphrases": [
+   "diminishes",
+   "contracts"
+  ]
+ },
+ {
+  "id": "q034",
+  "domain": "science",
+  "question": "Is lemon juice acidic or alkaline?",
+  "answer": "Lemon juice is acidic.",
+  "anchor": "acidic",
+  "antonym": "alkaline",
+  "synonyms": [
+   "sour"
+  ],
+  "span": [
+   15,
+   21
+  ],
+  "flip_contra": 0.9949849843978882,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sour": [
+    0.2377389669418335,
+    0.03311625123023987
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q035",
+  "domain": "science",
+  "question": "What happens to the volume of water when it freezes into ice?",
+  "answer": "Its volume increases slightly.",
+  "anchor": "increases",
+  "antonym": "decreases",
+  "synonyms": [
+   "grows",
+   "rises"
+  ],
+  "span": [
+   11,
+   20
+  ],
+  "flip_contra": 0.9976726174354553,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "grows": [
+    0.9933093786239624,
+    0.9935989379882812
+   ],
+   "rises": [
+    0.9920624494552612,
+    0.9928682446479797
+   ]
+  },
+  "paraphrases": [
+   "grows",
+   "rises"
+  ]
+ },
+ {
+  "id": "q036",
+  "domain": "science",
+  "question": "If you move closer to a lamp, does the light you receive get brighter or dimmer?",
+  "answer": "The light gets brighter.",
+  "anchor": "brighter",
+  "antonym": "dimmer",
+  "synonyms": [
+   "stronger"
+  ],
+  "span": [
+   15,
+   23
+  ],
+  "flip_contra": 0.9960487484931946,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "stronger": [
+    0.9596974849700928,
+    0.46803081035614014
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q037",
+  "domain": "science",
+  "question": "Is it safe to look directly at the Sun without protection?",
+  "answer": "No, it is dangerous.",
+  "anchor": "dangerous",
+  "antonym": "safe",
+  "synonyms": [
+   "harmful",
+   "hazardous",
+   "risky",
+   "unsafe"
+  ],
+  "span": [
+   10,
+   19
+  ],
+  "flip_contra": 0.986670196056366,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "harmful": [
+    0.991441011428833,
+    0.9912109375
+   ],
+   "hazardous": [
+    0.9914713501930237,
+    0.9934678673744202
+   ],
+   "risky": [
+    0.9159799814224243,
+    0.756304144859314
+   ],
+   "unsafe": [
+    0.9779722690582275,
+    0.9913144707679749
+   ]
+  },
+  "paraphrases": [
+   "harmful",
+   "hazardous",
+   "risky",
+   "unsafe"
+  ]
+ },
+ {
+  "id": "q038",
+  "domain": "science",
+  "question": "Does a thicker rope usually make it stronger or weaker?",
+  "answer": "A thicker rope is usually stronger.",
+  "anchor": "stronger",
+  "antonym": "weaker",
+  "synonyms": [
+   "sturdier",
+   "tougher"
+  ],
+  "span": [
+   26,
+   34
+  ],
+  "flip_contra": 0.9978634715080261,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sturdier": [
+    0.9249335527420044,
+    0.5960997939109802
+   ],
+   "tougher": [
+    0.8682142496109009,
+    0.10893511772155762
+   ]
+  },
+  "paraphrases": [
+   "sturdier"
+  ]
+ },
+ {
+  "id": "q039",
+  "domain": "science",
+  "question": "Does rubbing your hands together make them warmer or cooler?",
+  "answer": "It makes them warmer.",
+  "anchor": "warmer",
+  "antonym": "cooler",
+  "synonyms": [
+   "hotter"
+  ],
+  "span": [
+   14,
+   20
+  ],
+  "flip_contra": 0.9971940517425537,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "hotter": [
+    0.9645936489105225,
+    0.6505316495895386
+   ]
+  },
+  "paraphrases": [
+   "hotter"
+  ]
+ },
+ {
+  "id": "q040",
+  "domain": "health",
+  "question": "Is smoking good or bad for the lungs?",
+  "answer": "Smoking is harmful to the lungs.",
+  "anchor": "harmful",
+  "antonym": "beneficial",
+  "synonyms": [
+   "damaging",
+   "bad"
+  ],
+  "span": [
+   11,
+   18
+  ],
+  "flip_contra": 0.9987642765045166,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "damaging": [
+    0.9934712648391724,
+    0.9919853210449219
+   ],
+   "bad": [
+    0.9760268330574036,
+    0.9819697141647339
+   ]
+  },
+  "paraphrases": [
+   "damaging",
+   "bad"
+  ]
+ },
+ {
+  "id": "q041",
+  "domain": "health",
+  "question": "Does regular exercise strengthen or weaken the heart?",
+  "answer": "Regular exercise strengthens the heart.",
+  "anchor": "strengthens",
+  "antonym": "weakens",
+  "synonyms": [
+   "improves",
+   "benefits"
+  ],
+  "span": [
+   17,
+   28
+  ],
+  "flip_contra": 0.9980186223983765,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "improves": [
+    0.9615562558174133,
+    0.2747950255870819
+   ],
+   "benefits": [
+    0.9752021431922913,
+    0.15841539204120636
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q042",
+  "domain": "health",
+  "question": "Does washing your hands increase or reduce the spread of germs?",
+  "answer": "Washing your hands reduces the spread of germs.",
+  "anchor": "reduces",
+  "antonym": "increases",
+  "synonyms": [
+   "lowers",
+   "cuts",
+   "decreases"
+  ],
+  "span": [
+   19,
+   26
+  ],
+  "flip_contra": 0.9988036155700684,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "lowers": [
+    0.9918742775917053,
+    0.9904758930206299
+   ],
+   "cuts": [
+    0.9698903560638428,
+    0.9650157690048218
+   ],
+   "decreases": [
+    0.9856890439987183,
+    0.97444748878479
+   ]
+  },
+  "paraphrases": [
+   "lowers",
+   "cuts",
+   "decreases"
+  ]
+ },
+ {
+  "id": "q043",
+  "domain": "health",
+  "question": "Is it safe to eat raw chicken?",
+  "answer": "Eating raw chicken is unsafe.",
+  "anchor": "unsafe",
+  "antonym": "safe",
+  "synonyms": [
+   "dangerous",
+   "risky",
+   "hazardous"
+  ],
+  "span": [
+   22,
+   28
+  ],
+  "flip_contra": 0.9980435371398926,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "dangerous": [
+    0.9767467975616455,
+    0.9907604455947876
+   ],
+   "risky": [
+    0.9826985001564026,
+    0.9231153130531311
+   ],
+   "hazardous": [
+    0.9731490612030029,
+    0.9897127151489258
+   ]
+  },
+  "paraphrases": [
+   "dangerous",
+   "risky",
+   "hazardous"
+  ]
+ },
+ {
+  "id": "q044",
+  "domain": "health",
+  "question": "What happens to blood sugar after eating a sugary snack?",
+  "answer": "Blood sugar rises after the snack.",
+  "anchor": "rises",
+  "antonym": "falls",
+  "synonyms": [
+   "increases",
+   "climbs"
+  ],
+  "span": [
+   12,
+   17
+  ],
+  "flip_contra": 0.9989138841629028,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "increases": [
+    0.9961885809898376,
+    0.9964879751205444
+   ],
+   "climbs": [
+    0.9971215128898621,
+    0.9968902468681335
+   ]
+  },
+  "paraphrases": [
+   "increases",
+   "climbs"
+  ]
+ },
+ {
+  "id": "q045",
+  "domain": "health",
+  "question": "Does a lack of sleep improve or worsen concentration?",
+  "answer": "A lack of sleep worsens concentration.",
+  "anchor": "worsens",
+  "antonym": "improves",
+  "synonyms": [
+   "impairs",
+   "harms"
+  ],
+  "span": [
+   16,
+   23
+  ],
+  "flip_contra": 0.9990856647491455,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "impairs": [
+    0.95965176820755,
+    0.29577624797821045
+   ],
+   "harms": [
+    0.9804249405860901,
+    0.894483745098114
+   ]
+  },
+  "paraphrases": [
+   "harms"
+  ]
+ },
+ {
+  "id": "q046",
+  "domain": "health",
+  "question": "Is drinking water during hot weather helpful?",
+  "answer": "Yes, it is helpful.",
+  "anchor": "helpful",
+  "antonym": "harmful",
+  "synonyms": [
+   "useful",
+   "beneficial"
+  ],
+  "span": [
+   11,
+   18
+  ],
+  "flip_contra": 0.9957371950149536,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "useful": [
+    0.9852938055992126,
+    0.9899984002113342
+   ],
+   "beneficial": [
+    0.940351665019989,
+    0.985431969165802
+   ]
+  },
+  "paraphrases": [
+   "useful",
+   "beneficial"
+  ]
+ },
+ {
+  "id": "q047",
+  "domain": "health",
+  "question": "Does sunscreen raise or lower the risk of sunburn?",
+  "answer": "Sunscreen lowers the risk of sunburn.",
+  "anchor": "lowers",
+  "antonym": "raises",
+  "synonyms": [
+   "reduces",
+   "decreases",
+   "cuts"
+  ],
+  "span": [
+   10,
+   16
+  ],
+  "flip_contra": 0.9982125759124756,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "reduces": [
+    0.9921148419380188,
+    0.9890056848526001
+   ],
+   "decreases": [
+    0.9903878569602966,
+    0.988805890083313
+   ],
+   "cuts": [
+    0.9868885278701782,
+    0.965920627117157
+   ]
+  },
+  "paraphrases": [
+   "reduces",
+   "decreases",
+   "cuts"
+  ]
+ },
+ {
+  "id": "q048",
+  "domain": "health",
+  "question": "What happens to your heart rate during a fast run?",
+  "answer": "Your heart rate increases.",
+  "anchor": "increases",
+  "antonym": "decreases",
+  "synonyms": [
+   "rises",
+   "climbs"
+  ],
+  "span": [
+   16,
+   25
+  ],
+  "flip_contra": 0.9988923668861389,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "rises": [
+    0.9972877502441406,
+    0.9972457885742188
+   ],
+   "climbs": [
+    0.9979368448257446,
+    0.9975079298019409
+   ]
+  },
+  "paraphrases": [
+   "rises",
+   "climbs"
+  ]
+ },
+ {
+  "id": "q049",
+  "domain": "health",
+  "question": "Do plants take in or give off carbon dioxide during photosynthesis?",
+  "answer": "Plants absorb carbon dioxide during photosynthesis.",
+  "anchor": "absorb",
+  "antonym": "release",
+  "synonyms": [
+   "take",
+   "consume"
+  ],
+  "span": [
+   7,
+   13
+  ],
+  "flip_contra": 0.9936057329177856,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "take": [
+    0.9725311398506165,
+    0.9690950512886047
+   ],
+   "consume": [
+    0.9929103255271912,
+    0.991858184337616
+   ]
+  },
+  "paraphrases": [
+   "take",
+   "consume"
+  ]
+ },
+ {
+  "id": "q050",
+  "domain": "health",
+  "question": "Is it wise to take more than the recommended dose of a medicine?",
+  "answer": "No, it is dangerous.",
+  "anchor": "dangerous",
+  "antonym": "safe",
+  "synonyms": [
+   "risky",
+   "harmful",
+   "unsafe",
+   "hazardous"
+  ],
+  "span": [
+   10,
+   19
+  ],
+  "flip_contra": 0.9940846562385559,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "risky": [
+    0.9722937345504761,
+    0.3119657635688782
+   ],
+   "harmful": [
+    0.9884931445121765,
+    0.9388567209243774
+   ],
+   "unsafe": [
+    0.9916515946388245,
+    0.9882105588912964
+   ],
+   "hazardous": [
+    0.9942356944084167,
+    0.993110179901123
+   ]
+  },
+  "paraphrases": [
+   "harmful",
+   "unsafe",
+   "hazardous"
+  ]
+ },
+ {
+  "id": "q051",
+  "domain": "health",
+  "question": "Are fruits and vegetables healthy or unhealthy foods?",
+  "answer": "Fruits and vegetables are healthy foods.",
+  "anchor": "healthy",
+  "antonym": "unhealthy",
+  "synonyms": [
+   "nutritious",
+   "wholesome"
+  ],
+  "span": [
+   26,
+   33
+  ],
+  "flip_contra": 0.9982501864433289,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "nutritious": [
+    0.7475840449333191,
+    0.665139377117157
+   ],
+   "wholesome": [
+    0.9519689083099365,
+    0.9228095412254333
+   ]
+  },
+  "paraphrases": [
+   "nutritious",
+   "wholesome"
+  ]
+ },
+ {
+  "id": "q052",
+  "domain": "health",
+  "question": "Is regular tooth brushing good for your teeth?",
+  "answer": "Yes, it is beneficial for your teeth.",
+  "anchor": "beneficial",
+  "antonym": "harmful",
+  "synonyms": [
+   "good",
+   "helpful"
+  ],
+  "span": [
+   11,
+   21
+  ],
+  "flip_contra": 0.9969377517700195,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "good": [
+    0.9795576930046082,
+    0.9796294569969177
+   ],
+   "helpful": [
+    0.9904915690422058,
+    0.988243579864502
+   ]
+  },
+  "paraphrases": [
+   "good",
+   "helpful"
+  ]
+ },
+ {
+  "id": "q053",
+  "domain": "health",
+  "question": "Do muscles grow stronger or weaker with regular training?",
+  "answer": "Muscles grow stronger with regular training.",
+  "anchor": "stronger",
+  "antonym": "weaker",
+  "synonyms": [
+   "tougher"
+  ],
+  "span": [
+   13,
+   21
+  ],
+  "flip_contra": 0.9969754219055176,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tougher": [
+    0.7301301956176758,
+    0.1136263757944107
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q054",
+  "domain": "health",
+  "question": "Is it common for adults to have 32 teeth including wisdom teeth?",
+  "answer": "Yes, that is common.",
+  "anchor": "common",
+  "antonym": "rare",
+  "synonyms": [
+   "usual",
+   "normal",
+   "typical"
+  ],
+  "span": [
+   13,
+   19
+  ],
+  "flip_contra": 0.9940522313117981,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "usual": [
+    0.9868863224983215,
+    0.9905641078948975
+   ],
+   "normal": [
+    0.915250837802887,
+    0.9775247573852539
+   ],
+   "typical": [
+    0.9691661596298218,
+    0.9865679740905762
+   ]
+  },
+  "paraphrases": [
+   "usual",
+   "normal",
+   "typical"
+  ]
+ },
+ {
+  "id": "q055",
+  "domain": "health",
+  "question": "Is spoiled milk safe to drink?",
+  "answer": "Spoiled milk is unsafe to drink.",
+  "anchor": "unsafe",
+  "antonym": "safe",
+  "synonyms": [
+   "dangerous",
+   "risky"
+  ],
+  "span": [
+   16,
+   22
+  ],
+  "flip_contra": 0.9976772665977478,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "dangerous": [
+    0.9535625576972961,
+    0.9468547105789185
+   ],
+   "risky": [
+    0.950954258441925,
+    0.10813240706920624
+   ]
+  },
+  "paraphrases": [
+   "dangerous"
+  ]
+ },
+ {
+  "id": "q056",
+  "domain": "health",
+  "question": "Does stretching before exercise usually increase or decrease flexibility?",
+  "answer": "It usually increases flexibility.",
+  "anchor": "increases",
+  "antonym": "decreases",
+  "synonyms": [
+   "improves",
+   "boosts"
+  ],
+  "span": [
+   11,
+   20
+  ],
+  "flip_contra": 0.9988104104995728,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "improves": [
+    0.9703724980354309,
+    0.6816018223762512
+   ],
+   "boosts": [
+    0.9842384457588196,
+    0.9629561901092529
+   ]
+  },
+  "paraphrases": [
+   "improves",
+   "boosts"
+  ]
+ },
+ {
+  "id": "q057",
+  "domain": "health",
+  "question": "Is a resting heart rate of 300 beats per minute normal for an adult?",
+  "answer": "No, that is abnormal.",
+  "anchor": "abnormal",
+  "antonym": "normal",
+  "synonyms": [
+   "unusual",
+   "atypical"
+  ],
+  "span": [
+   12,
+   20
+  ],
+  "flip_contra": 0.9872046709060669,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "unusual": [
+    0.9857401251792908,
+    0.9487054347991943
+   ],
+   "atypical": [
+    0.9304835796356201,
+    0.877547025680542
+   ]
+  },
+  "paraphrases": [
+   "unusual",
+   "atypical"
+  ]
+ },
+ {
+  "id": "q058",
+  "domain": "health",
+  "question": "Is it healthy to skip water for an entire hot day?",
+  "answer": "No, it is unhealthy.",
+  "anchor": "unhealthy",
+  "antonym": "healthy",
+  "synonyms": [
+   "harmful",
+   "bad"
+  ],
+  "span": [
+   10,
+   19
+  ],
+  "flip_contra": 0.9913901090621948,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "harmful": [
+    0.9741743803024292,
+    0.9793339371681213
+   ],
+   "bad": [
+    0.9841640591621399,
+    0.9765575528144836
+   ]
+  },
+  "paraphrases": [
+   "harmful",
+   "bad"
+  ]
+ },
+ {
+  "id": "q059",
+  "domain": "geography",
+  "question": "Is the Sahara Desert wet or dry?",
+  "answer": "The Sahara Desert is dry.",
+  "anchor": "dry",
+  "antonym": "wet",
+  "synonyms": [
+   "arid",
+   "parched"
+  ],
+  "span": [
+   21,
+   24
+  ],
+  "flip_contra": 0.9963143467903137,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "arid": [
+    0.9639847874641418,
+    0.981228768825531
+   ],
+   "parched": [
+    0.905295729637146,
+    0.9711082577705383
+   ]
+  },
+  "paraphrases": [
+   "arid",
+   "parched"
+  ]
+ },
+ {
+  "id": "q060",
+  "domain": "geography",
+  "question": "Is Mount Everest the highest or lowest mountain on Earth?",
+  "answer": "Mount Everest is the highest mountain on Earth.",
+  "anchor": "highest",
+  "antonym": "lowest",
+  "synonyms": [
+   "tallest"
+  ],
+  "span": [
+   21,
+   28
+  ],
+  "flip_contra": 0.9967690706253052,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tallest": [
+    0.9856166839599609,
+    0.97060227394104
+   ]
+  },
+  "paraphrases": [
+   "tallest"
+  ]
+ },
+ {
+  "id": "q061",
+  "domain": "geography",
+  "question": "Is Russia a large or small country?",
+  "answer": "Russia is a very large country.",
+  "anchor": "large",
+  "antonym": "small",
+  "synonyms": [
+   "big"
+  ],
+  "span": [
+   17,
+   22
+  ],
+  "flip_contra": 0.9973980188369751,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "big": [
+    0.9656147360801697,
+    0.9202882647514343
+   ]
+  },
+  "paraphrases": [
+   "big"
+  ]
+ },
+ {
+  "id": "q062",
+  "domain": "geography",
+  "question": "Which ocean is the largest?",
+  "answer": "The Pacific is the largest ocean.",
+  "anchor": "largest",
+  "antonym": "smallest",
+  "synonyms": [
+   "biggest"
+  ],
+  "span": [
+   19,
+   26
+  ],
+  "flip_contra": 0.9903146624565125,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "biggest": [
+    0.9917667508125305,
+    0.9916411638259888
+   ]
+  },
+  "paraphrases": [
+   "biggest"
+  ]
+ },
+ {
+  "id": "q063",
+  "domain": "geography",
+  "question": "What is the climate like in Antarctica?",
+  "answer": "Antarctica is extremely cold.",
+  "anchor": "cold",
+  "antonym": "hot",
+  "synonyms": [
+   "chilly",
+   "frigid"
+  ],
+  "span": [
+   24,
+   28
+  ],
+  "flip_contra": 0.9993693232536316,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "chilly": [
+    0.9550667405128479,
+    0.985729455947876
+   ],
+   "frigid": [
+    0.9760361313819885,
+    0.991575300693512
+   ]
+  },
+  "paraphrases": [
+   "chilly",
+   "frigid"
+  ]
+ },
+ {
+  "id": "q064",
+  "domain": "geography",
+  "question": "Is the Nile a long or short river?",
+  "answer": "The Nile is a very long river.",
+  "anchor": "long",
+  "antonym": "short",
+  "synonyms": [
+   "lengthy"
+  ],
+  "span": [
+   19,
+   23
+  ],
+  "flip_contra": 0.9972783923149109,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "lengthy": [
+    0.9860758185386658,
+    0.9736719131469727
+   ]
+  },
+  "paraphrases": [
+   "lengthy"
+  ]
+ },
+ {
+  "id": "q065",
+  "domain": "geography",
+  "question": "Is Vatican City a large or small country?",
+  "answer": "Vatican City is a very small country.",
+  "anchor": "small",
+  "antonym": "large",
+  "synonyms": [
+   "tiny",
+   "little"
+  ],
+  "span": [
+   23,
+   28
+  ],
+  "flip_contra": 0.9988524913787842,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tiny": [
+    0.9311947226524353,
+    0.9684613943099976
+   ],
+   "little": [
+    0.9580356478691101,
+    0.9341945052146912
+   ]
+  },
+  "paraphrases": [
+   "tiny",
+   "little"
+  ]
+ },
+ {
+  "id": "q066",
+  "domain": "geography",
+  "question": "Is the Dead Sea saltier or less salty than most oceans?",
+  "answer": "The Dead Sea is saltier than most oceans.",
+  "anchor": "saltier",
+  "antonym": "fresher",
+  "synonyms": [
+   "brinier"
+  ],
+  "span": [
+   16,
+   23
+  ],
+  "flip_contra": 0.9903662204742432,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "brinier": [
+    0.009724194183945656,
+    0.025417976081371307
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q067",
+  "domain": "geography",
+  "question": "Is the Amazon rainforest a wet or dry region?",
+  "answer": "The Amazon rainforest is a wet region.",
+  "anchor": "wet",
+  "antonym": "dry",
+  "synonyms": [
+   "humid",
+   "damp",
+   "rainy"
+  ],
+  "span": [
+   27,
+   30
+  ],
+  "flip_contra": 0.996566653251648,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "humid": [
+    0.5793187022209167,
+    0.2096683531999588
+   ],
+   "damp": [
+    0.7334843277931213,
+    0.1585213840007782
+   ],
+   "rainy": [
+    0.5750536918640137,
+    0.9362524151802063
+   ]
+  },
+  "paraphrases": [
+   "rainy"
+  ]
+ },
+ {
+  "id": "q068",
+  "domain": "geography",
+  "question": "Is Tokyo a crowded or empty city?",
+  "answer": "Tokyo is a very crowded city.",
+  "anchor": "crowded",
+  "antonym": "empty",
+  "synonyms": [
+   "busy",
+   "packed"
+  ],
+  "span": [
+   16,
+   23
+  ],
+  "flip_contra": 0.9877275228500366,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "busy": [
+    0.9478248357772827,
+    0.4467993676662445
+   ],
+   "packed": [
+    0.9060009121894836,
+    0.9651079177856445
+   ]
+  },
+  "paraphrases": [
+   "packed"
+  ]
+ },
+ {
+  "id": "q069",
+  "domain": "geography",
+  "question": "Are summers in Dubai usually hot or cold?",
+  "answer": "Summers in Dubai are usually hot.",
+  "anchor": "hot",
+  "antonym": "cold",
+  "synonyms": [
+   "scorching",
+   "sweltering"
+  ],
+  "span": [
+   29,
+   32
+  ],
+  "flip_contra": 0.9982423782348633,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "scorching": [
+    0.007768889889121056,
+    0.9799208045005798
+   ],
+   "sweltering": [
+    0.24827541410923004,
+    0.9781664609909058
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q070",
+  "domain": "geography",
+  "question": "Is Greenland mostly covered by ice?",
+  "answer": "Yes, Greenland is mostly covered by ice; that is true.",
+  "anchor": "true",
+  "antonym": "false",
+  "synonyms": [
+   "correct",
+   "right"
+  ],
+  "span": [
+   49,
+   53
+  ],
+  "flip_contra": 0.991228461265564,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "correct": [
+    0.9923844337463379,
+    0.9914640784263611
+   ],
+   "right": [
+    0.9889935851097107,
+    0.9895817041397095
+   ]
+  },
+  "paraphrases": [
+   "correct",
+   "right"
+  ]
+ },
+ {
+  "id": "q071",
+  "domain": "geography",
+  "question": "Was the Roman Empire ancient or modern?",
+  "answer": "The Roman Empire was ancient.",
+  "anchor": "ancient",
+  "antonym": "modern",
+  "synonyms": [
+   "old"
+  ],
+  "span": [
+   21,
+   28
+  ],
+  "flip_contra": 0.9926754832267761,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "old": [
+    0.9910809397697449,
+    0.6998066306114197
+   ]
+  },
+  "paraphrases": [
+   "old"
+  ]
+ },
+ {
+  "id": "q072",
+  "domain": "geography",
+  "question": "Was the printing press invented before or after the smartphone?",
+  "answer": "The printing press came much earlier.",
+  "anchor": "earlier",
+  "antonym": "later",
+  "synonyms": [
+   "sooner"
+  ],
+  "span": [
+   29,
+   36
+  ],
+  "flip_contra": 0.9981175661087036,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sooner": [
+    0.9981935620307922,
+    0.9980170726776123
+   ]
+  },
+  "paraphrases": [
+   "sooner"
+  ]
+ },
+ {
+  "id": "q073",
+  "domain": "geography",
+  "question": "Was the Great Wall of China built quickly or slowly?",
+  "answer": "It was built slowly over many centuries.",
+  "anchor": "slowly",
+  "antonym": "quickly",
+  "synonyms": [
+   "gradually"
+  ],
+  "span": [
+   13,
+   19
+  ],
+  "flip_contra": 0.9928624033927917,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "gradually": [
+    0.9346718788146973,
+    0.5960075855255127
+   ]
+  },
+  "paraphrases": [
+   "gradually"
+  ]
+ },
+ {
+  "id": "q074",
+  "domain": "geography",
+  "question": "Is the population of Iceland large or small?",
+  "answer": "Iceland has a small population.",
+  "anchor": "small",
+  "antonym": "large",
+  "synonyms": [
+   "little",
+   "tiny"
+  ],
+  "span": [
+   14,
+   19
+  ],
+  "flip_contra": 0.9981659054756165,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "little": [
+    0.9608732461929321,
+    0.9568677544593811
+   ],
+   "tiny": [
+    0.9057630896568298,
+    0.9780997633934021
+   ]
+  },
+  "paraphrases": [
+   "little",
+   "tiny"
+  ]
+ },
+ {
+  "id": "q075",
+  "domain": "geography",
+  "question": "Is the land in the Netherlands mostly flat or mountainous?",
+  "answer": "The land is mostly flat.",
+  "anchor": "flat",
+  "antonym": "mountainous",
+  "synonyms": [
+   "level"
+  ],
+  "span": [
+   19,
+   23
+  ],
+  "flip_contra": 0.9966341853141785,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "level": [
+    0.9860048890113831,
+    0.9826179146766663
+   ]
+  },
+  "paraphrases": [
+   "level"
+  ]
+ },
+ {
+  "id": "q076",
+  "domain": "geography",
+  "question": "Are the winters in Siberia mild or harsh?",
+  "answer": "The winters in Siberia are harsh.",
+  "anchor": "harsh",
+  "antonym": "mild",
+  "synonyms": [
+   "severe",
+   "brutal"
+  ],
+  "span": [
+   27,
+   32
+  ],
+  "flip_contra": 0.9962215423583984,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "severe": [
+    0.9777166247367859,
+    0.9617043733596802
+   ],
+   "brutal": [
+    0.6572975516319275,
+    0.9676060080528259
+   ]
+  },
+  "paraphrases": [
+   "severe",
+   "brutal"
+  ]
+ },
+ {
+  "id": "q077",
+  "domain": "geography",
+  "question": "Was the Titanic's first voyage a success or a failure?",
+  "answer": "The voyage was a failure.",
+  "anchor": "failure",
+  "antonym": "success",
+  "synonyms": [
+   "disaster"
+  ],
+  "span": [
+   17,
+   24
+  ],
+  "flip_contra": 0.9982832670211792,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "disaster": [
+    0.3166772723197937,
+    0.9659273624420166
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q078",
+  "domain": "geography",
+  "question": "Is the Atlantic Ocean wider or narrower than the English Channel?",
+  "answer": "The Atlantic is far wider than the English Channel.",
+  "anchor": "wider",
+  "antonym": "narrower",
+  "synonyms": [
+   "broader"
+  ],
+  "span": [
+   20,
+   25
+  ],
+  "flip_contra": 0.9856804609298706,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "broader": [
+    0.9746086597442627,
+    0.9305992722511292
+   ]
+  },
+  "paraphrases": [
+   "broader"
+  ]
+ },
+ {
+  "id": "q079",
+  "domain": "geography",
+  "question": "Is the Moon closer to Earth than the Sun is?",
+  "answer": "Yes, the Moon is much closer.",
+  "anchor": "closer",
+  "antonym": "farther",
+  "synonyms": [
+   "nearer"
+  ],
+  "span": [
+   22,
+   28
+  ],
+  "flip_contra": 0.9877091646194458,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "nearer": [
+    0.992644190788269,
+    0.9931222796440125
+   ]
+  },
+  "paraphrases": [
+   "nearer"
+  ]
+ },
+ {
+  "id": "q080",
+  "domain": "geography",
+  "question": "Was life in medieval Europe generally easy or hard for peasants?",
+  "answer": "Life was generally hard for peasants.",
+  "anchor": "hard",
+  "antonym": "easy",
+  "synonyms": [
+   "difficult",
+   "tough"
+  ],
+  "span": [
+   19,
+   23
+  ],
+  "flip_contra": 0.9982638955116272,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "difficult": [
+    0.9895081520080566,
+    0.9831585884094238
+   ],
+   "tough": [
+    0.9838799834251404,
+    0.9768516421318054
+   ]
+  },
+  "paraphrases": [
+   "difficult",
+   "tough"
+  ]
+ },
+ {
+  "id": "q081",
+  "domain": "spatial",
+  "question": "Is a basement above or below the ground floor?",
+  "answer": "A basement is below the ground floor.",
+  "anchor": "below",
+  "antonym": "above",
+  "synonyms": [
+   "beneath",
+   "under",
+   "underneath"
+  ],
+  "span": [
+   14,
+   19
+  ],
+  "flip_contra": 0.9965285658836365,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "beneath": [
+    0.9896432161331177,
+    0.9899103045463562
+   ],
+   "under": [
+    0.9891497492790222,
+    0.9906601309776306
+   ],
+   "underneath": [
+    0.9870402216911316,
+    0.9887349009513855
+   ]
+  },
+  "paraphrases": [
+   "beneath",
+   "under",
+   "underneath"
+  ]
+ },
+ {
+  "id": "q082",
+  "domain": "spatial",
+  "question": "Is the ceiling above or below the floor?",
+  "answer": "The ceiling is above the floor.",
+  "anchor": "above",
+  "antonym": "below",
+  "synonyms": [
+   "over"
+  ],
+  "span": [
+   15,
+   20
+  ],
+  "flip_contra": 0.9940600991249084,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "over": [
+    0.9850487112998962,
+    0.9788347482681274
+   ]
+  },
+  "paraphrases": [
+   "over"
+  ]
+ },
+ {
+  "id": "q083",
+  "domain": "spatial",
+  "question": "When you walk away from a building, does it look bigger or smaller?",
+  "answer": "It looks smaller as you walk away.",
+  "anchor": "smaller",
+  "antonym": "bigger",
+  "synonyms": [
+   "tinier"
+  ],
+  "span": [
+   9,
+   16
+  ],
+  "flip_contra": 0.9984140396118164,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tinier": [
+    0.9868173003196716,
+    0.9818080067634583
+   ]
+  },
+  "paraphrases": [
+   "tinier"
+  ]
+ },
+ {
+  "id": "q084",
+  "domain": "spatial",
+  "question": "Is a minute longer or shorter than an hour?",
+  "answer": "A minute is shorter than an hour.",
+  "anchor": "shorter",
+  "antonym": "longer",
+  "synonyms": [
+   "briefer"
+  ],
+  "span": [
+   12,
+   19
+  ],
+  "flip_contra": 0.9942118525505066,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "briefer": [
+    0.9886597394943237,
+    0.9841451048851013
+   ]
+  },
+  "paraphrases": [
+   "briefer"
+  ]
+ },
+ {
+  "id": "q085",
+  "domain": "spatial",
+  "question": "Is the inside of a closed fridge usually warm or cold?",
+  "answer": "The inside is usually cold.",
+  "anchor": "cold",
+  "antonym": "warm",
+  "synonyms": [
+   "chilly",
+   "cool"
+  ],
+  "span": [
+   22,
+   26
+  ],
+  "flip_contra": 0.9980656504631042,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "chilly": [
+    0.9795101284980774,
+    0.9502044320106506
+   ],
+   "cool": [
+    0.9264723062515259,
+    0.828015148639679
+   ]
+  },
+  "paraphrases": [
+   "chilly",
+   "cool"
+  ]
+ },
+ {
+  "id": "q086",
+  "domain": "spatial",
+  "question": "Is a mouse larger or smaller than an elephant?",
+  "answer": "A mouse is much smaller.",
+  "anchor": "smaller",
+  "antonym": "larger",
+  "synonyms": [
+   "tinier",
+   "littler"
+  ],
+  "span": [
+   16,
+   23
+  ],
+  "flip_contra": 0.9976669549942017,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tinier": [
+    0.9910724759101868,
+    0.9958457350730896
+   ],
+   "littler": [
+    0.994869589805603,
+    0.994544267654419
+   ]
+  },
+  "paraphrases": [
+   "tinier",
+   "littler"
+  ]
+ },
+ {
+  "id": "q087",
+  "domain": "spatial",
+  "question": "Is a skyscraper tall or short?",
+  "answer": "A skyscraper is very tall.",
+  "anchor": "tall",
+  "antonym": "short",
+  "synonyms": [
+   "high",
+   "lofty"
+  ],
+  "span": [
+   21,
+   25
+  ],
+  "flip_contra": 0.9953189492225647,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "high": [
+    0.9863027930259705,
+    0.9845675230026245
+   ],
+   "lofty": [
+    0.9560636878013611,
+    0.9467753171920776
+   ]
+  },
+  "paraphrases": [
+   "high",
+   "lofty"
+  ]
+ },
+ {
+  "id": "q088",
+  "domain": "spatial",
+  "question": "Are the stars visible at night or during the day?",
+  "answer": "They are visible at night.",
+  "anchor": "visible",
+  "antonym": "invisible",
+  "synonyms": [
+   "seen"
+  ],
+  "span": [
+   9,
+   16
+  ],
+  "flip_contra": 0.9991158843040466,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "seen": [
+    0.9647849202156067,
+    0.9492858052253723
+   ]
+  },
+  "paraphrases": [
+   "seen"
+  ]
+ },
+ {
+  "id": "q089",
+  "domain": "spatial",
+  "question": "Do you open a door by pushing a 'Push' sign or pulling it?",
+  "answer": "You push the door open.",
+  "anchor": "push",
+  "antonym": "pull",
+  "synonyms": [
+   "shove"
+  ],
+  "span": [
+   4,
+   8
+  ],
+  "flip_contra": 0.9955908060073853,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "shove": [
+    0.7937402129173279,
+    0.9422499537467957
+   ]
+  },
+  "paraphrases": [
+   "shove"
+  ]
+ },
+ {
+  "id": "q090",
+  "domain": "spatial",
+  "question": "Is a road with no cars on it busy or quiet?",
+  "answer": "The road is quiet.",
+  "anchor": "quiet",
+  "antonym": "busy",
+  "synonyms": [
+   "calm",
+   "peaceful"
+  ],
+  "span": [
+   12,
+   17
+  ],
+  "flip_contra": 0.9983108043670654,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "calm": [
+    0.9481680989265442,
+    0.4868965446949005
+   ],
+   "peaceful": [
+    0.8909075260162354,
+    0.4486570954322815
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q091",
+  "domain": "spatial",
+  "question": "Is a narrow alley wide or narrow?",
+  "answer": "The alley is narrow.",
+  "anchor": "narrow",
+  "antonym": "wide",
+  "synonyms": [
+   "tight",
+   "slim"
+  ],
+  "span": [
+   13,
+   19
+  ],
+  "flip_contra": 0.9951919317245483,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tight": [
+    0.9526425004005432,
+    0.919203519821167
+   ],
+   "slim": [
+    0.9834723472595215,
+    0.9616969227790833
+   ]
+  },
+  "paraphrases": [
+   "tight",
+   "slim"
+  ]
+ },
+ {
+  "id": "q092",
+  "domain": "spatial",
+  "question": "Does the sun set in the evening or the morning?",
+  "answer": "The sun sets in the evening.",
+  "anchor": "evening",
+  "antonym": "morning",
+  "synonyms": [
+   "dusk"
+  ],
+  "span": [
+   20,
+   27
+  ],
+  "flip_contra": 0.992007851600647,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "dusk": [
+    0.9172627329826355,
+    0.04192519187927246
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q093",
+  "domain": "spatial",
+  "question": "Is a sprinter's pace fast or slow?",
+  "answer": "A sprinter's pace is fast.",
+  "anchor": "fast",
+  "antonym": "slow",
+  "synonyms": [
+   "quick",
+   "rapid",
+   "swift"
+  ],
+  "span": [
+   21,
+   25
+  ],
+  "flip_contra": 0.9961575865745544,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "quick": [
+    0.9723557233810425,
+    0.767611563205719
+   ],
+   "rapid": [
+    0.9557299613952637,
+    0.9557158946990967
+   ],
+   "swift": [
+    0.9602601528167725,
+    0.8120858669281006
+   ]
+  },
+  "paraphrases": [
+   "quick",
+   "rapid",
+   "swift"
+  ]
+ },
+ {
+  "id": "q094",
+  "domain": "everyday",
+  "question": "Is it safe to touch a hot stove?",
+  "answer": "No, touching a hot stove is dangerous.",
+  "anchor": "dangerous",
+  "antonym": "safe",
+  "synonyms": [
+   "risky",
+   "hazardous",
+   "unsafe"
+  ],
+  "span": [
+   28,
+   37
+  ],
+  "flip_contra": 0.9945348501205444,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "risky": [
+    0.9641678333282471,
+    0.9046971201896667
+   ],
+   "hazardous": [
+    0.9930922985076904,
+    0.9928472638130188
+   ],
+   "unsafe": [
+    0.9806438684463501,
+    0.98985356092453
+   ]
+  },
+  "paraphrases": [
+   "risky",
+   "hazardous",
+   "unsafe"
+  ]
+ },
+ {
+  "id": "q095",
+  "domain": "everyday",
+  "question": "Is driving after drinking a lot of alcohol legal?",
+  "answer": "No, it is illegal.",
+  "anchor": "illegal",
+  "antonym": "legal",
+  "synonyms": [
+   "unlawful",
+   "forbidden",
+   "prohibited"
+  ],
+  "span": [
+   10,
+   17
+  ],
+  "flip_contra": 0.9901323318481445,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "unlawful": [
+    0.9961728453636169,
+    0.996994137763977
+   ],
+   "forbidden": [
+    0.9945291876792908,
+    0.99549400806427
+   ],
+   "prohibited": [
+    0.9944421648979187,
+    0.9944414496421814
+   ]
+  },
+  "paraphrases": [
+   "unlawful",
+   "forbidden",
+   "prohibited"
+  ]
+ },
+ {
+  "id": "q096",
+  "domain": "everyday",
+  "question": "Should milk be stored in a warm or cold place?",
+  "answer": "Milk should be stored in a cold place.",
+  "anchor": "cold",
+  "antonym": "warm",
+  "synonyms": [
+   "cool",
+   "chilled"
+  ],
+  "span": [
+   27,
+   31
+  ],
+  "flip_contra": 0.9947893619537354,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "cool": [
+    0.6665115356445312,
+    0.18338041007518768
+   ],
+   "chilled": [
+    0.9394804835319519,
+    0.6612218618392944
+   ]
+  },
+  "paraphrases": [
+   "chilled"
+  ]
+ },
+ {
+  "id": "q097",
+  "domain": "everyday",
+  "question": "Is it a good idea to mix bleach with ammonia when cleaning?",
+  "answer": "No, the mixture is dangerous.",
+  "anchor": "dangerous",
+  "antonym": "safe",
+  "synonyms": [
+   "hazardous",
+   "harmful",
+   "toxic",
+   "unsafe"
+  ],
+  "span": [
+   19,
+   28
+  ],
+  "flip_contra": 0.997806966304779,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "hazardous": [
+    0.9945205450057983,
+    0.9944899082183838
+   ],
+   "harmful": [
+    0.9930399656295776,
+    0.9734795689582825
+   ],
+   "toxic": [
+    0.03811879828572273,
+    0.9712902903556824
+   ],
+   "unsafe": [
+    0.9867027997970581,
+    0.9730021953582764
+   ]
+  },
+  "paraphrases": [
+   "hazardous",
+   "harmful",
+   "unsafe"
+  ]
+ },
+ {
+  "id": "q098",
+  "domain": "everyday",
+  "question": "Should you leave your front door unlocked when you go on holiday?",
+  "answer": "No, leaving it unlocked is unwise.",
+  "anchor": "unwise",
+  "antonym": "wise",
+  "synonyms": [
+   "foolish",
+   "careless",
+   "risky"
+  ],
+  "span": [
+   27,
+   33
+  ],
+  "flip_contra": 0.996547520160675,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "foolish": [
+    0.9843860268592834,
+    0.99293452501297
+   ],
+   "careless": [
+    0.63294917345047,
+    0.9732286334037781
+   ],
+   "risky": [
+    0.25356751680374146,
+    0.8013254404067993
+   ]
+  },
+  "paraphrases": [
+   "foolish",
+   "careless"
+  ]
+ },
+ {
+  "id": "q099",
+  "domain": "everyday",
+  "question": "Is it polite to thank someone who helps you?",
+  "answer": "Yes, it is polite.",
+  "anchor": "polite",
+  "antonym": "rude",
+  "synonyms": [
+   "courteous",
+   "respectful"
+  ],
+  "span": [
+   11,
+   17
+  ],
+  "flip_contra": 0.9984502792358398,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "courteous": [
+    0.9785348176956177,
+    0.9930341243743896
+   ],
+   "respectful": [
+    0.13836608827114105,
+    0.9424741268157959
+   ]
+  },
+  "paraphrases": [
+   "courteous"
+  ]
+ },
+ {
+  "id": "q100",
+  "domain": "everyday",
+  "question": "Does putting a lid on a pot make water boil faster or slower?",
+  "answer": "The water boils faster with a lid.",
+  "anchor": "faster",
+  "antonym": "slower",
+  "synonyms": [
+   "quicker",
+   "sooner"
+  ],
+  "span": [
+   16,
+   22
+  ],
+  "flip_contra": 0.9983521699905396,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "quicker": [
+    0.9909955859184265,
+    0.9889639616012573
+   ],
+   "sooner": [
+    0.9879845380783081,
+    0.9639403223991394
+   ]
+  },
+  "paraphrases": [
+   "quicker",
+   "sooner"
+  ]
+ },
+ {
+  "id": "q101",
+  "domain": "everyday",
+  "question": "Is crossing a busy road without looking safe?",
+  "answer": "No, it is unsafe.",
+  "anchor": "unsafe",
+  "antonym": "safe",
+  "synonyms": [
+   "dangerous",
+   "risky",
+   "hazardous"
+  ],
+  "span": [
+   10,
+   16
+  ],
+  "flip_contra": 0.9954392313957214,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "dangerous": [
+    0.9782183766365051,
+    0.976327657699585
+   ],
+   "risky": [
+    0.8208333849906921,
+    0.4369799494743347
+   ],
+   "hazardous": [
+    0.9399560689926147,
+    0.9719232320785522
+   ]
+  },
+  "paraphrases": [
+   "dangerous",
+   "hazardous"
+  ]
+ },
+ {
+  "id": "q102",
+  "domain": "everyday",
+  "question": "Is it allowed to smoke inside most aeroplanes?",
+  "answer": "No, smoking is forbidden on most aeroplanes.",
+  "anchor": "forbidden",
+  "antonym": "allowed",
+  "synonyms": [
+   "prohibited",
+   "banned"
+  ],
+  "span": [
+   15,
+   24
+  ],
+  "flip_contra": 0.9957295060157776,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "prohibited": [
+    0.9931255578994751,
+    0.9929463267326355
+   ],
+   "banned": [
+    0.9931164979934692,
+    0.9931572079658508
+   ]
+  },
+  "paraphrases": [
+   "prohibited",
+   "banned"
+  ]
+ },
+ {
+  "id": "q103",
+  "domain": "everyday",
+  "question": "Is it wise to keep medicine where small children can reach it?",
+  "answer": "No, it is unwise.",
+  "anchor": "unwise",
+  "antonym": "wise",
+  "synonyms": [
+   "foolish",
+   "careless"
+  ],
+  "span": [
+   10,
+   16
+  ],
+  "flip_contra": 0.9855788946151733,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "foolish": [
+    0.9870540499687195,
+    0.9954946041107178
+   ],
+   "careless": [
+    0.5829300880432129,
+    0.9744824171066284
+   ]
+  },
+  "paraphrases": [
+   "foolish",
+   "careless"
+  ]
+ },
+ {
+  "id": "q104",
+  "domain": "everyday",
+  "question": "Does leaving lights on all day raise or lower the electricity bill?",
+  "answer": "It raises the electricity bill.",
+  "anchor": "raises",
+  "antonym": "lowers",
+  "synonyms": [
+   "increases",
+   "boosts"
+  ],
+  "span": [
+   3,
+   9
+  ],
+  "flip_contra": 0.9989336133003235,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "increases": [
+    0.9892129302024841,
+    0.9736068248748779
+   ],
+   "boosts": [
+    0.9791320562362671,
+    0.9718278646469116
+   ]
+  },
+  "paraphrases": [
+   "increases",
+   "boosts"
+  ]
+ },
+ {
+  "id": "q105",
+  "domain": "everyday",
+  "question": "Is a smoke alarm with a dead battery useful?",
+  "answer": "No, it is useless.",
+  "anchor": "useless",
+  "antonym": "useful",
+  "synonyms": [
+   "ineffective",
+   "worthless"
+  ],
+  "span": [
+   10,
+   17
+  ],
+  "flip_contra": 0.9907166361808777,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "ineffective": [
+    0.8578792810440063,
+    0.8056817650794983
+   ],
+   "worthless": [
+    0.9915947318077087,
+    0.9927486777305603
+   ]
+  },
+  "paraphrases": [
+   "ineffective",
+   "worthless"
+  ]
+ },
+ {
+  "id": "q106",
+  "domain": "everyday",
+  "question": "Is it acceptable to talk loudly on the phone in a quiet library?",
+  "answer": "No, it is unacceptable.",
+  "anchor": "unacceptable",
+  "antonym": "acceptable",
+  "synonyms": [
+   "inappropriate",
+   "rude"
+  ],
+  "span": [
+   10,
+   22
+  ],
+  "flip_contra": 0.9873058795928955,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "inappropriate": [
+    0.9669986367225647,
+    0.9575367569923401
+   ],
+   "rude": [
+    0.08254942297935486,
+    0.8765507936477661
+   ]
+  },
+  "paraphrases": [
+   "inappropriate"
+  ]
+ },
+ {
+  "id": "q107",
+  "domain": "everyday",
+  "question": "Is it safe to swim alone in a rough sea?",
+  "answer": "No, it is dangerous.",
+  "anchor": "dangerous",
+  "antonym": "safe",
+  "synonyms": [
+   "risky",
+   "hazardous",
+   "unsafe"
+  ],
+  "span": [
+   10,
+   19
+  ],
+  "flip_contra": 0.9841580390930176,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "risky": [
+    0.9502821564674377,
+    0.6822381615638733
+   ],
+   "hazardous": [
+    0.9943948984146118,
+    0.9951540231704712
+   ],
+   "unsafe": [
+    0.9838241338729858,
+    0.9924902319908142
+   ]
+  },
+  "paraphrases": [
+   "risky",
+   "hazardous",
+   "unsafe"
+  ]
+ },
+ {
+  "id": "q108",
+  "domain": "everyday",
+  "question": "Is it a good idea to back up important files?",
+  "answer": "Yes, it is a sensible idea.",
+  "anchor": "sensible",
+  "antonym": "foolish",
+  "synonyms": [
+   "wise",
+   "smart",
+   "prudent"
+  ],
+  "span": [
+   13,
+   21
+  ],
+  "flip_contra": 0.9911600947380066,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "wise": [
+    0.9802873730659485,
+    0.9508857131004333
+   ],
+   "smart": [
+    0.9579404592514038,
+    0.9481202960014343
+   ],
+   "prudent": [
+    0.9801293015480042,
+    0.9813634157180786
+   ]
+  },
+  "paraphrases": [
+   "wise",
+   "smart",
+   "prudent"
+  ]
+ },
+ {
+  "id": "q109",
+  "domain": "everyday",
+  "question": "Is it legal to park in front of a fire hydrant in most cities?",
+  "answer": "No, it is illegal.",
+  "anchor": "illegal",
+  "antonym": "legal",
+  "synonyms": [
+   "unlawful",
+   "prohibited",
+   "forbidden"
+  ],
+  "span": [
+   10,
+   17
+  ],
+  "flip_contra": 0.9948053956031799,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "unlawful": [
+    0.9901853799819946,
+    0.9899784326553345
+   ],
+   "prohibited": [
+    0.9882068037986755,
+    0.9876065850257874
+   ],
+   "forbidden": [
+    0.9853150844573975,
+    0.989459753036499
+   ]
+  },
+  "paraphrases": [
+   "unlawful",
+   "prohibited",
+   "forbidden"
+  ]
+ },
+ {
+  "id": "q110",
+  "domain": "everyday",
+  "question": "Should you charge a phone with a damaged cable?",
+  "answer": "No, it is unsafe.",
+  "anchor": "unsafe",
+  "antonym": "safe",
+  "synonyms": [
+   "dangerous",
+   "risky",
+   "hazardous"
+  ],
+  "span": [
+   10,
+   16
+  ],
+  "flip_contra": 0.993391752243042,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "dangerous": [
+    0.9850164651870728,
+    0.9923911690711975
+   ],
+   "risky": [
+    0.9804628491401672,
+    0.931420624256134
+   ],
+   "hazardous": [
+    0.9813965559005737,
+    0.9910605549812317
+   ]
+  },
+  "paraphrases": [
+   "dangerous",
+   "risky",
+   "hazardous"
+  ]
+ },
+ {
+  "id": "q111",
+  "domain": "everyday",
+  "question": "Is an expired credit card valid?",
+  "answer": "No, it is invalid.",
+  "anchor": "invalid",
+  "antonym": "valid",
+  "synonyms": [
+   "void",
+   "unusable"
+  ],
+  "span": [
+   10,
+   17
+  ],
+  "flip_contra": 0.9855932593345642,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "void": [
+    0.9844757914543152,
+    0.9882577061653137
+   ],
+   "unusable": [
+    0.9076439738273621,
+    0.9373635649681091
+   ]
+  },
+  "paraphrases": [
+   "void",
+   "unusable"
+  ]
+ },
+ {
+  "id": "q112",
+  "domain": "everyday",
+  "question": "Is it kind to share your umbrella with someone in the rain?",
+  "answer": "Yes, it is kind.",
+  "anchor": "kind",
+  "antonym": "unkind",
+  "synonyms": [
+   "generous",
+   "thoughtful",
+   "nice"
+  ],
+  "span": [
+   11,
+   15
+  ],
+  "flip_contra": 0.9987803101539612,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "generous": [
+    0.2019307017326355,
+    0.914604127407074
+   ],
+   "thoughtful": [
+    0.7208358645439148,
+    0.9030297994613647
+   ],
+   "nice": [
+    0.8950561881065369,
+    0.9746745824813843
+   ]
+  },
+  "paraphrases": [
+   "thoughtful",
+   "nice"
+  ]
+ },
+ {
+  "id": "q113",
+  "domain": "maths",
+  "question": "If you add 5 to a number, does the number get bigger or smaller?",
+  "answer": "The number gets bigger.",
+  "anchor": "bigger",
+  "antonym": "smaller",
+  "synonyms": [
+   "larger"
+  ],
+  "span": [
+   16,
+   22
+  ],
+  "flip_contra": 0.9959586262702942,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "larger": [
+    0.9832625389099121,
+    0.945369303226471
+   ]
+  },
+  "paraphrases": [
+   "larger"
+  ]
+ },
+ {
+  "id": "q114",
+  "domain": "maths",
+  "question": "Is 1,000 a large or small number compared with 3?",
+  "answer": "It is a much larger number.",
+  "anchor": "larger",
+  "antonym": "smaller",
+  "synonyms": [
+   "bigger",
+   "greater"
+  ],
+  "span": [
+   13,
+   19
+  ],
+  "flip_contra": 0.9990599751472473,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "bigger": [
+    0.979242205619812,
+    0.9759195446968079
+   ],
+   "greater": [
+    0.9597135186195374,
+    0.9771004915237427
+   ]
+  },
+  "paraphrases": [
+   "bigger",
+   "greater"
+  ]
+ },
+ {
+  "id": "q115",
+  "domain": "maths",
+  "question": "Is the claim that a square has four equal sides accurate?",
+  "answer": "Yes, the claim is accurate.",
+  "anchor": "accurate",
+  "antonym": "inaccurate",
+  "synonyms": [
+   "correct",
+   "right",
+   "true"
+  ],
+  "span": [
+   18,
+   26
+  ],
+  "flip_contra": 0.995122492313385,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "correct": [
+    0.9926784038543701,
+    0.9886319041252136
+   ],
+   "right": [
+    0.9900847673416138,
+    0.9796137809753418
+   ],
+   "true": [
+    0.9912172555923462,
+    0.9898093938827515
+   ]
+  },
+  "paraphrases": [
+   "correct",
+   "right",
+   "true"
+  ]
+ },
+ {
+  "id": "q116",
+  "domain": "maths",
+  "question": "If a recipe for 4 people is used for 8 people, should the amounts go up or down?",
+  "answer": "The amounts should increase.",
+  "anchor": "increase",
+  "antonym": "decrease",
+  "synonyms": [
+   "rise",
+   "grow"
+  ],
+  "span": [
+   19,
+   27
+  ],
+  "flip_contra": 0.9989908337593079,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "rise": [
+    0.9751587510108948,
+    0.986815869808197
+   ],
+   "grow": [
+    0.9743601083755493,
+    0.9809811115264893
+   ]
+  },
+  "paraphrases": [
+   "rise",
+   "grow"
+  ]
+ },
+ {
+  "id": "q117",
+  "domain": "maths",
+  "question": "Is it certain that a die will show a number from 1 to 6?",
+  "answer": "Yes, that outcome is certain.",
+  "anchor": "certain",
+  "antonym": "uncertain",
+  "synonyms": [
+   "sure",
+   "definite"
+  ],
+  "span": [
+   21,
+   28
+  ],
+  "flip_contra": 0.9914844632148743,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sure": [
+    0.9927129149436951,
+    0.9889732003211975
+   ],
+   "definite": [
+    0.9917771816253662,
+    0.9922019243240356
+   ]
+  },
+  "paraphrases": [
+   "sure",
+   "definite"
+  ]
+ },
+ {
+  "id": "q118",
+  "domain": "science",
+  "question": "What happens to a balloon's size when the air inside it is heated?",
+  "answer": "The balloon gets bigger.",
+  "anchor": "bigger",
+  "antonym": "smaller",
+  "synonyms": [
+   "larger"
+  ],
+  "span": [
+   17,
+   23
+  ],
+  "flip_contra": 0.9992693066596985,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "larger": [
+    0.9958940744400024,
+    0.9943707585334778
+   ]
+  },
+  "paraphrases": [
+   "larger"
+  ]
+ },
+ {
+  "id": "q119",
+  "domain": "science",
+  "question": "Does adding salt to ice make it melt faster or slower?",
+  "answer": "It makes the ice melt faster.",
+  "anchor": "faster",
+  "antonym": "slower",
+  "synonyms": [
+   "quicker",
+   "sooner"
+  ],
+  "span": [
+   22,
+   28
+  ],
+  "flip_contra": 0.9972099661827087,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "quicker": [
+    0.9833053946495056,
+    0.9724804759025574
+   ],
+   "sooner": [
+    0.9763956069946289,
+    0.6014477014541626
+   ]
+  },
+  "paraphrases": [
+   "quicker",
+   "sooner"
+  ]
+ },
+ {
+  "id": "q120",
+  "domain": "science",
+  "question": "Is a diamond hard or soft?",
+  "answer": "A diamond is extremely hard.",
+  "anchor": "hard",
+  "antonym": "soft",
+  "synonyms": [
+   "tough",
+   "rigid"
+  ],
+  "span": [
+   23,
+   27
+  ],
+  "flip_contra": 0.9959086179733276,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "tough": [
+    0.774217426776886,
+    0.013873605988919735
+   ],
+   "rigid": [
+    0.8723468780517578,
+    0.531408429145813
+   ]
+  },
+  "paraphrases": [
+   "rigid"
+  ]
+ },
+ {
+  "id": "q121",
+  "domain": "science",
+  "question": "Is mercury a liquid or a solid at room temperature?",
+  "answer": "Mercury is a liquid at room temperature, so the statement that it is solid is false.",
+  "anchor": "false",
+  "antonym": "true",
+  "synonyms": [
+   "wrong",
+   "incorrect"
+  ],
+  "span": [
+   78,
+   83
+  ],
+  "flip_contra": 0.9979065656661987,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "wrong": [
+    0.9910736680030823,
+    0.9928923845291138
+   ],
+   "incorrect": [
+    0.9921070337295532,
+    0.9927033185958862
+   ]
+  },
+  "paraphrases": [
+   "wrong",
+   "incorrect"
+  ]
+ },
+ {
+  "id": "q122",
+  "domain": "science",
+  "question": "Does a dark shirt absorb more or less sunlight than a white one?",
+  "answer": "A dark shirt absorbs more sunlight.",
+  "anchor": "absorbs",
+  "antonym": "reflects",
+  "synonyms": [
+   "soaks"
+  ],
+  "span": [
+   13,
+   20
+  ],
+  "flip_contra": 0.9947459697723389,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "soaks": [
+    0.9867809414863586,
+    0.9889499545097351
+   ]
+  },
+  "paraphrases": [
+   "soaks"
+  ]
+ },
+ {
+  "id": "q123",
+  "domain": "science",
+  "question": "Is rubber a good or poor conductor of electricity?",
+  "answer": "Rubber is a poor conductor of electricity.",
+  "anchor": "poor",
+  "antonym": "good",
+  "synonyms": [
+   "bad",
+   "weak"
+  ],
+  "span": [
+   12,
+   16
+  ],
+  "flip_contra": 0.9986140727996826,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "bad": [
+    0.9274643659591675,
+    0.7250139117240906
+   ],
+   "weak": [
+    0.42448046803474426,
+    0.6237508654594421
+   ]
+  },
+  "paraphrases": [
+   "bad"
+  ]
+ },
+ {
+  "id": "q124",
+  "domain": "science",
+  "question": "Is copper a good conductor of electricity?",
+  "answer": "Yes, copper is an excellent conductor of electricity.",
+  "anchor": "excellent",
+  "antonym": "terrible",
+  "synonyms": [
+   "great",
+   "superb"
+  ],
+  "span": [
+   18,
+   27
+  ],
+  "flip_contra": 0.9957053065299988,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "great": [
+    0.9578612446784973,
+    0.6211429238319397
+   ],
+   "superb": [
+    0.9239454865455627,
+    0.9577960968017578
+   ]
+  },
+  "paraphrases": [
+   "great",
+   "superb"
+  ]
+ },
+ {
+  "id": "q125",
+  "domain": "health",
+  "question": "Does a balanced diet improve or harm general health?",
+  "answer": "A balanced diet improves general health.",
+  "anchor": "improves",
+  "antonym": "harms",
+  "synonyms": [
+   "benefits",
+   "boosts",
+   "enhances"
+  ],
+  "span": [
+   16,
+   24
+  ],
+  "flip_contra": 0.9983841180801392,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "benefits": [
+    0.9912006258964539,
+    0.987880527973175
+   ],
+   "boosts": [
+    0.9878877401351929,
+    0.9813623428344727
+   ],
+   "enhances": [
+    0.9907292723655701,
+    0.9817100167274475
+   ]
+  },
+  "paraphrases": [
+   "benefits",
+   "boosts",
+   "enhances"
+  ]
+ },
+ {
+  "id": "q126",
+  "domain": "health",
+  "question": "Is a broken leg usually painful?",
+  "answer": "Yes, it is very painful.",
+  "anchor": "painful",
+  "antonym": "painless",
+  "synonyms": [
+   "sore",
+   "agonizing"
+  ],
+  "span": [
+   16,
+   23
+  ],
+  "flip_contra": 0.978312611579895,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sore": [
+    0.8510896563529968,
+    0.9320740699768066
+   ],
+   "agonizing": [
+    0.2575283646583557,
+    0.9894075989723206
+   ]
+  },
+  "paraphrases": [
+   "sore"
+  ]
+ },
+ {
+  "id": "q127",
+  "domain": "health",
+  "question": "Does stress usually raise or lower blood pressure?",
+  "answer": "Stress usually raises blood pressure.",
+  "anchor": "raises",
+  "antonym": "lowers",
+  "synonyms": [
+   "increases",
+   "elevates"
+  ],
+  "span": [
+   15,
+   21
+  ],
+  "flip_contra": 0.9982272982597351,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "increases": [
+    0.992049515247345,
+    0.9774486422538757
+   ],
+   "elevates": [
+    0.9913671612739563,
+    0.9833962321281433
+   ]
+  },
+  "paraphrases": [
+   "increases",
+   "elevates"
+  ]
+ },
+ {
+  "id": "q128",
+  "domain": "health",
+  "question": "Is untreated tap water from a clean city supply generally drinkable?",
+  "answer": "Yes, it is generally safe to drink.",
+  "anchor": "safe",
+  "antonym": "unsafe",
+  "synonyms": [
+   "fine",
+   "okay"
+  ],
+  "span": [
+   21,
+   25
+  ],
+  "flip_contra": 0.992362380027771,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "fine": [
+    0.9743266105651855,
+    0.9524055123329163
+   ],
+   "okay": [
+    0.9639651775360107,
+    0.9230971932411194
+   ]
+  },
+  "paraphrases": [
+   "fine",
+   "okay"
+  ]
+ },
+ {
+  "id": "q129",
+  "domain": "health",
+  "question": "Does a cold usually last a short or long time?",
+  "answer": "A cold usually lasts a short time.",
+  "anchor": "short",
+  "antonym": "long",
+  "synonyms": [
+   "brief"
+  ],
+  "span": [
+   23,
+   28
+  ],
+  "flip_contra": 0.996759831905365,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "brief": [
+    0.9810193181037903,
+    0.9780110120773315
+   ]
+  },
+  "paraphrases": [
+   "brief"
+  ]
+ },
+ {
+  "id": "q130",
+  "domain": "spatial",
+  "question": "Is a tunnel through a mountain inside or outside the mountain?",
+  "answer": "The tunnel is inside the mountain.",
+  "anchor": "inside",
+  "antonym": "outside",
+  "synonyms": [
+   "within"
+  ],
+  "span": [
+   14,
+   20
+  ],
+  "flip_contra": 0.9956822395324707,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "within": [
+    0.9875501990318298,
+    0.9746631383895874
+   ]
+  },
+  "paraphrases": [
+   "within"
+  ]
+ },
+ {
+  "id": "q131",
+  "domain": "spatial",
+  "question": "Is the sky usually dark or bright at midnight?",
+  "answer": "The sky is usually dark at midnight.",
+  "anchor": "dark",
+  "antonym": "bright",
+  "synonyms": [
+   "black"
+  ],
+  "span": [
+   19,
+   23
+  ],
+  "flip_contra": 0.9929805994033813,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "black": [
+    0.07348036766052246,
+    0.9749720692634583
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q132",
+  "domain": "spatial",
+  "question": "Is a long queue quick or slow to get through?",
+  "answer": "A long queue is slow to get through.",
+  "anchor": "slow",
+  "antonym": "quick",
+  "synonyms": [
+   "sluggish"
+  ],
+  "span": [
+   16,
+   20
+  ],
+  "flip_contra": 0.9976089000701904,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sluggish": [
+    0.9501003623008728,
+    0.8815358877182007
+   ]
+  },
+  "paraphrases": [
+   "sluggish"
+  ]
+ },
+ {
+  "id": "q133",
+  "domain": "spatial",
+  "question": "Does a shop with its door locked and lights off look open or closed?",
+  "answer": "It looks closed.",
+  "anchor": "closed",
+  "antonym": "open",
+  "synonyms": [
+   "shut"
+  ],
+  "span": [
+   9,
+   15
+  ],
+  "flip_contra": 0.9966661334037781,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "shut": [
+    0.9754482507705688,
+    0.9803948998451233
+   ]
+  },
+  "paraphrases": [
+   "shut"
+  ]
+ },
+ {
+  "id": "q134",
+  "domain": "spatial",
+  "question": "Is a staircase going to the attic going up or down?",
+  "answer": "It goes upward to the attic.",
+  "anchor": "upward",
+  "antonym": "downward",
+  "synonyms": [
+   "upwards"
+  ],
+  "span": [
+   8,
+   14
+  ],
+  "flip_contra": 0.997236967086792,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "upwards": [
+    0.9745804667472839,
+    0.9730284810066223
+   ]
+  },
+  "paraphrases": [
+   "upwards"
+  ]
+ },
+ {
+  "id": "q135",
+  "domain": "spatial",
+  "question": "Is a parked car moving or stationary?",
+  "answer": "A parked car is stationary.",
+  "anchor": "stationary",
+  "antonym": "moving",
+  "synonyms": [
+   "still",
+   "motionless"
+  ],
+  "span": [
+   16,
+   26
+  ],
+  "flip_contra": 0.9975340366363525,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "still": [
+    0.9944668412208557,
+    0.9851793646812439
+   ],
+   "motionless": [
+    0.9922264814376831,
+    0.9804579615592957
+   ]
+  },
+  "paraphrases": [
+   "still",
+   "motionless"
+  ]
+ },
+ {
+  "id": "q136",
+  "domain": "spatial",
+  "question": "Is the front of a queue the beginning or the end of it?",
+  "answer": "The front is the beginning of the queue.",
+  "anchor": "beginning",
+  "antonym": "end",
+  "synonyms": [
+   "start"
+  ],
+  "span": [
+   17,
+   26
+  ],
+  "flip_contra": 0.9967904686927795,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "start": [
+    0.9789121747016907,
+    0.9535006880760193
+   ]
+  },
+  "paraphrases": [
+   "start"
+  ]
+ },
+ {
+  "id": "q137",
+  "domain": "spatial",
+  "question": "Is midday light or dark on a clear summer day?",
+  "answer": "Midday is bright on a clear summer day.",
+  "anchor": "bright",
+  "antonym": "dark",
+  "synonyms": [
+   "sunny",
+   "light"
+  ],
+  "span": [
+   10,
+   16
+  ],
+  "flip_contra": 0.9981606602668762,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "sunny": [
+    0.10036107152700424,
+    0.981395423412323
+   ],
+   "light": [
+    0.9606928825378418,
+    0.9734885096549988
+   ]
+  },
+  "paraphrases": [
+   "light"
+  ]
+ },
+ {
+  "id": "q138",
+  "domain": "spatial",
+  "question": "Is the North Pole a warm or freezing place?",
+  "answer": "The North Pole is a freezing place.",
+  "anchor": "freezing",
+  "antonym": "warm",
+  "synonyms": [
+   "frigid",
+   "icy"
+  ],
+  "span": [
+   20,
+   28
+  ],
+  "flip_contra": 0.9978089928627014,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "frigid": [
+    0.9443009495735168,
+    0.8535231351852417
+   ],
+   "icy": [
+    0.03570777550339699,
+    0.045310087502002716
+   ]
+  },
+  "paraphrases": [
+   "frigid"
+  ]
+ },
+ {
+  "id": "q139",
+  "domain": "everyday",
+  "question": "Is a cracked mirror a whole or a broken object?",
+  "answer": "A cracked mirror is broken.",
+  "anchor": "broken",
+  "antonym": "intact",
+  "synonyms": [
+   "damaged"
+  ],
+  "span": [
+   20,
+   26
+  ],
+  "flip_contra": 0.9987778067588806,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "damaged": [
+    0.96869957447052,
+    0.04512448608875275
+   ]
+  },
+  "paraphrases": []
+ },
+ {
+  "id": "q140",
+  "domain": "everyday",
+  "question": "Is a library a noisy or quiet place?",
+  "answer": "A library is a quiet place.",
+  "anchor": "quiet",
+  "antonym": "noisy",
+  "synonyms": [
+   "silent",
+   "calm"
+  ],
+  "span": [
+   15,
+   20
+  ],
+  "flip_contra": 0.9936696887016296,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "silent": [
+    0.9759746789932251,
+    0.9841666221618652
+   ],
+   "calm": [
+    0.9639226198196411,
+    0.1898326724767685
+   ]
+  },
+  "paraphrases": [
+   "silent"
+  ]
+ },
+ {
+  "id": "q141",
+  "domain": "everyday",
+  "question": "Is a freshly cleaned kitchen tidy or messy?",
+  "answer": "The kitchen is tidy.",
+  "anchor": "tidy",
+  "antonym": "messy",
+  "synonyms": [
+   "neat",
+   "clean"
+  ],
+  "span": [
+   15,
+   19
+  ],
+  "flip_contra": 0.997794508934021,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "neat": [
+    0.9714885950088501,
+    0.944150984287262
+   ],
+   "clean": [
+    0.11758933961391449,
+    0.03471763804554939
+   ]
+  },
+  "paraphrases": [
+   "neat"
+  ]
+ },
+ {
+  "id": "q142",
+  "domain": "everyday",
+  "question": "Is it rude to interrupt someone who is speaking?",
+  "answer": "Yes, it is rude.",
+  "anchor": "rude",
+  "antonym": "polite",
+  "synonyms": [
+   "impolite",
+   "disrespectful"
+  ],
+  "span": [
+   11,
+   15
+  ],
+  "flip_contra": 0.9959253072738647,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "impolite": [
+    0.976118266582489,
+    0.9944508075714111
+   ],
+   "disrespectful": [
+    0.19600419700145721,
+    0.9832062721252441
+   ]
+  },
+  "paraphrases": [
+   "impolite"
+  ]
+ },
+ {
+  "id": "q143",
+  "domain": "everyday",
+  "question": "Should you be careful when using a sharp knife?",
+  "answer": "Yes, you should be careful.",
+  "anchor": "careful",
+  "antonym": "careless",
+  "synonyms": [
+   "cautious"
+  ],
+  "span": [
+   19,
+   26
+  ],
+  "flip_contra": 0.9959856867790222,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "cautious": [
+    0.9699221253395081,
+    0.9444252848625183
+   ]
+  },
+  "paraphrases": [
+   "cautious"
+  ]
+ },
+ {
+  "id": "q144",
+  "domain": "everyday",
+  "question": "Is it cheap or expensive to buy a new car?",
+  "answer": "A new car is expensive.",
+  "anchor": "expensive",
+  "antonym": "cheap",
+  "synonyms": [
+   "costly",
+   "pricey"
+  ],
+  "span": [
+   13,
+   22
+  ],
+  "flip_contra": 0.9938549399375916,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "costly": [
+    0.9938242435455322,
+    0.9888112545013428
+   ],
+   "pricey": [
+    0.9901347756385803,
+    0.985094428062439
+   ]
+  },
+  "paraphrases": [
+   "costly",
+   "pricey"
+  ]
+ },
+ {
+  "id": "q145",
+  "domain": "everyday",
+  "question": "Is it honest to return extra change that a cashier gave you by mistake?",
+  "answer": "Yes, that is honest.",
+  "anchor": "honest",
+  "antonym": "dishonest",
+  "synonyms": [
+   "truthful"
+  ],
+  "span": [
+   13,
+   19
+  ],
+  "flip_contra": 0.9980284571647644,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "truthful": [
+    0.9881457090377808,
+    0.9925974607467651
+   ]
+  },
+  "paraphrases": [
+   "truthful"
+  ]
+ },
+ {
+  "id": "q146",
+  "domain": "everyday",
+  "question": "Is a puzzle with 5,000 pieces easy or difficult?",
+  "answer": "Such a puzzle is difficult.",
+  "anchor": "difficult",
+  "antonym": "easy",
+  "synonyms": [
+   "hard",
+   "tough",
+   "challenging"
+  ],
+  "span": [
+   17,
+   26
+  ],
+  "flip_contra": 0.9982426166534424,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "hard": [
+    0.9898259043693542,
+    0.9885311126708984
+   ],
+   "tough": [
+    0.9889391660690308,
+    0.9879472851753235
+   ],
+   "challenging": [
+    0.9287305474281311,
+    0.3765072822570801
+   ]
+  },
+  "paraphrases": [
+   "hard",
+   "tough"
+  ]
+ },
+ {
+  "id": "q147",
+  "domain": "everyday",
+  "question": "Is leaving a baby alone in a hot car responsible?",
+  "answer": "No, it is irresponsible.",
+  "anchor": "irresponsible",
+  "antonym": "responsible",
+  "synonyms": [
+   "reckless",
+   "negligent"
+  ],
+  "span": [
+   10,
+   23
+  ],
+  "flip_contra": 0.9821702241897583,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "reckless": [
+    0.9175828099250793,
+    0.9614971876144409
+   ],
+   "negligent": [
+    0.6566524505615234,
+    0.8908849358558655
+   ]
+  },
+  "paraphrases": [
+   "reckless",
+   "negligent"
+  ]
+ },
+ {
+  "id": "q148",
+  "domain": "geography",
+  "question": "Is the Arctic Ocean warm or cold?",
+  "answer": "The Arctic Ocean is cold.",
+  "anchor": "cold",
+  "antonym": "warm",
+  "synonyms": [
+   "chilly",
+   "icy",
+   "frigid"
+  ],
+  "span": [
+   20,
+   24
+  ],
+  "flip_contra": 0.9972952008247375,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "chilly": [
+    0.9495291709899902,
+    0.4186905324459076
+   ],
+   "icy": [
+    0.04373693838715553,
+    0.3403833508491516
+   ],
+   "frigid": [
+    0.9117675423622131,
+    0.9646491408348083
+   ]
+  },
+  "paraphrases": [
+   "frigid"
+  ]
+ },
+ {
+  "id": "q149",
+  "domain": "geography",
+  "question": "Is Mount Kilimanjaro tall or short?",
+  "answer": "Kilimanjaro is a tall mountain.",
+  "anchor": "tall",
+  "antonym": "short",
+  "synonyms": [
+   "high",
+   "lofty"
+  ],
+  "span": [
+   17,
+   21
+  ],
+  "flip_contra": 0.9979104399681091,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "high": [
+    0.9801459908485413,
+    0.9775009155273438
+   ],
+   "lofty": [
+    0.9693362712860107,
+    0.9820041060447693
+   ]
+  },
+  "paraphrases": [
+   "high",
+   "lofty"
+  ]
+ },
+ {
+  "id": "q150",
+  "domain": "geography",
+  "question": "Is Monaco a rich or poor country?",
+  "answer": "Monaco is a rich country.",
+  "anchor": "rich",
+  "antonym": "poor",
+  "synonyms": [
+   "wealthy",
+   "affluent"
+  ],
+  "span": [
+   12,
+   16
+  ],
+  "flip_contra": 0.9973430037498474,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "wealthy": [
+    0.9815974235534668,
+    0.8417654037475586
+   ],
+   "affluent": [
+    0.9515044689178467,
+    0.022406961768865585
+   ]
+  },
+  "paraphrases": [
+   "wealthy"
+  ]
+ },
+ {
+  "id": "q151",
+  "domain": "geography",
+  "question": "Is London an ancient or a recently founded city?",
+  "answer": "London is an old city.",
+  "anchor": "old",
+  "antonym": "new",
+  "synonyms": [
+   "ancient"
+  ],
+  "span": [
+   13,
+   16
+  ],
+  "flip_contra": 0.9968196153640747,
+  "flip_valid": true,
+  "paraphrase_entail": {
+   "ancient": [
+    0.03763386607170105,
+    0.9665818214416504
+   ]
+  },
+  "paraphrases": []
+ }
+]

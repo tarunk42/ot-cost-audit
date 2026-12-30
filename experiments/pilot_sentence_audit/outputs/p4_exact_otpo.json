@@ -1,0 +1,65 @@
+{
+ "source": "github.com/Mimasss2/OTPO @ fb909ae, scripts/otpo_trainer.py",
+ "models": [
+  {
+   "model": "Gemma 3 270M (4-bit)",
+   "n": 300,
+   "settings": {
+    "reg=1.0, reg_m=0.2": {
+     "median_weight_flip_word": 1.05085699700599,
+     "median_weight_synonym_word": 1.0477600545217998,
+     "median_weight_after_flip": 0.9798547257749148,
+     "median_weight_after_synonym": 0.9881052629303193,
+     "share_flip_word_ge_1": 0.8633333333333333
+    },
+    "reg=0.1, reg_m=0.2": {
+     "median_weight_flip_word": 1.1773816321178474,
+     "median_weight_synonym_word": 1.1659301505386552,
+     "median_weight_after_flip": 0.6940469832645648,
+     "median_weight_after_synonym": 0.7254887301491519,
+     "share_flip_word_ge_1": 0.9633333333333334
+    }
+   }
+  },
+  {
+   "model": "Qwen3.5 0.8B (4-bit)",
+   "n": 300,
+   "settings": {
+    "reg=1.0, reg_m=0.2": {
+     "median_weight_flip_word": 1.0537913125381357,
+     "median_weight_synonym_word": 1.0472591344128137,
+     "median_weight_after_flip": 0.9702917573095405,
+     "median_weight_after_synonym": 0.9720316997791336,
+     "share_flip_word_ge_1": 0.9533333333333334
+    },
+    "reg=0.1, reg_m=0.2": {
+     "median_weight_flip_word": 1.216299928580295,
+     "median_weight_synonym_word": 1.2056689868899482,
+     "median_weight_after_flip": 0.6242480897912713,
+     "median_weight_after_synonym": 0.6354199259246301,
+     "share_flip_word_ge_1": 0.9933333333333333
+    }
+   }
+  },
+  {
+   "model": "Qwen3.5 4B (8-bit)",
+   "n": 300,
+   "settings": {
+    "reg=1.0, reg_m=0.2": {
+     "median_weight_flip_word": 1.0562304645973453,
+     "median_weight_synonym_word": 1.0487942825932595,
+     "median_weight_after_flip": 0.9709006946946307,
+     "median_weight_after_synonym": 0.9690408251118183,
+     "share_flip_word_ge_1": 0.9533333333333334
+    },
+    "reg=0.1, reg_m=0.2": {
+     "median_weight_flip_word": 1.2185953562993728,
+     "median_weight_synonym_word": 1.2002703386735143,
+     "median_weight_after_flip": 0.613005807129227,
+     "median_weight_after_synonym": 0.6287959854129981,
+     "share_flip_word_ge_1": 0.9966666666666667
+    }
+   }
+  }
+ ]
+}

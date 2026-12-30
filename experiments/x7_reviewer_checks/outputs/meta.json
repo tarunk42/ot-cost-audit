@@ -1,0 +1,15 @@
+{
+ "experiment": "x7_reviewer_checks",
+ "smoke": false,
+ "started": "2026-12-15T01:19:55+00:00",
+ "models": [
+  "Qwen3.5 0.8B",
+  "Qwen3.5 4B",
+  "Qwen2.5 7B Instruct",
+  "OLMo 2 1B Instruct",
+  "Phi-4 mini Instruct",
+  "SmolLM3 3B"
+ ],
+ "wpr_code": "aailab-kaist/wpr @ da78884 (verbatim functions via x1b)",
+ "finished": "2026-12-15T01:25:50+00:00"
+}

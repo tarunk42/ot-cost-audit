@@ -1,0 +1,12 @@
+== bpe
+ X3 pooled paraphrase much commoner (gap < -1) rows 382 words 42 39.5 [27.7, 53.2]
+ X3 pooled matched (|gap| <= 1) rows 566 words 59 23.5 [17.7, 29.9]
+ X3 pooled paraphrase much rarer (gap > 1) rows 586 words 64 28.7 [21.1, 36.7]
+ X4 pooled OT-KL matched rows 525 words 53 16.2 [3.6, 27.6]
+ X4 pooled OT-KL not matched rows 1007 words 104 4.9 [-6.0, 15.4]
+== wordnet
+ X3 pooled paraphrase much commoner (gap < -1) rows 443 words 49 37.9 [27.8, 49.7]
+ X3 pooled matched (|gap| <= 1) rows 420 words 47 23.6 [15.7, 33.5]
+ X3 pooled paraphrase much rarer (gap > 1) rows 677 words 75 27.8 [21.8, 34.4]
+ X4 pooled OT-KL matched rows 388 words 41 22.4 [2.8, 38.9]
+ X4 pooled OT-KL not matched rows 1152 words 119 4.3 [-5.8, 13.5]

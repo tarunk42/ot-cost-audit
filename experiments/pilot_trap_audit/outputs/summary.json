@@ -1,0 +1,598 @@
+{
+ "meta": {
+  "experiment": "pilot_trap_audit",
+  "created": "2026-12-12T02:50:08+00:00",
+  "source": "WordNet antonyms (direct) and same-synset synonyms",
+  "wordnet_triples": 2413,
+  "seed": 20261212
+ },
+ "decision": {
+  "verdict": "AMBIGUOUS",
+  "strict_rates": [
+   0.35648994515539306,
+   0.47956403269754766,
+   0.4713896457765668
+  ],
+  "median_ranks": [
+   38.0,
+   1235.0,
+   1723.0
+  ],
+  "rule": "GO if strict trap rate >= 30% in >=2 models and median antonym rank <= 100 in >=2 models (Euclidean); NO-GO if strict rate < 15% in all models."
+ },
+ "models": [
+  {
+   "model": "Gemma 3 270M (4-bit)",
+   "repo": "mlx-community/gemma-3-270m-it-4bit",
+   "vocab_size": 262144,
+   "n_triples": 547,
+   "metrics": {
+    "euclidean": {
+     "trap_strict": [
+      0.35648994515539306,
+      0.31444241316270566,
+      0.39488117001828155
+     ],
+     "trap_typical": [
+      0.42778793418647165,
+      0.3875685557586837,
+      0.46617915904936014
+     ],
+     "random_control": [
+      0.025594149908592323,
+      0.012797074954296161,
+      0.038391224862888484
+     ],
+     "median_rank_antonym": 38.0,
+     "median_rank_best_synonym": 12.0,
+     "antonym_in_nearest": {
+      "10": 0.3546617915904936,
+      "50": 0.5484460694698354,
+      "100": 0.6197440585009141
+     },
+     "rank_antonym_hist": [
+      65,
+      121,
+      76,
+      77,
+      60,
+      43,
+      32,
+      22,
+      28,
+      18,
+      5,
+      0
+     ]
+    },
+    "cosine": {
+     "trap_strict": [
+      0.3692870201096892,
+      0.3272394881170018,
+      0.40950639853747717
+     ],
+     "trap_typical": [
+      0.43144424131627057,
+      0.38935100548446067,
+      0.4716636197440585
+     ],
+     "random_control": [
+      0.029250457038391225,
+      0.016453382084095063,
+      0.043875685557586835
+     ],
+     "median_rank_antonym": 31.0,
+     "median_rank_best_synonym": 13.0,
+     "antonym_in_nearest": {
+      "10": 0.35648994515539306,
+      "50": 0.5648994515539305,
+      "100": 0.643510054844607
+     },
+     "rank_antonym_hist": [
+      72,
+      116,
+      86,
+      76,
+      59,
+      40,
+      27,
+      21,
+      29,
+      18,
+      3,
+      0
+     ]
+    }
+   },
+   "closest_antonyms": [
+    {
+     "anchor": "adequacy",
+     "antonym": "inadequacy",
+     "rank": 1,
+     "best_synonym": "sufficiency",
+     "rank_synonym": 2
+    },
+    {
+     "anchor": "convex",
+     "antonym": "concave",
+     "rank": 1,
+     "best_synonym": "bulging",
+     "rank_synonym": 27806
+    },
+    {
+     "anchor": "decrease",
+     "antonym": "increase",
+     "rank": 1,
+     "best_synonym": "reduction",
+     "rank_synonym": 8
+    },
+    {
+     "anchor": "exhale",
+     "antonym": "inhale",
+     "rank": 1,
+     "best_synonym": "expire",
+     "rank_synonym": 3858
+    },
+    {
+     "anchor": "infield",
+     "antonym": "outfield",
+     "rank": 1,
+     "best_synonym": "diamond",
+     "rank_synonym": 48891
+    },
+    {
+     "anchor": "inpatient",
+     "antonym": "outpatient",
+     "rank": 1,
+     "best_synonym": "inmate",
+     "rank_synonym": 16
+    },
+    {
+     "anchor": "lowercase",
+     "antonym": "uppercase",
+     "rank": 1,
+     "best_synonym": "minuscule",
+     "rank_synonym": 4171
+    },
+    {
+     "anchor": "sister",
+     "antonym": "brother",
+     "rank": 1,
+     "best_synonym": "sis",
+     "rank_synonym": 80
+    },
+    {
+     "anchor": "sunrise",
+     "antonym": "sunset",
+     "rank": 1,
+     "best_synonym": "dawn",
+     "rank_synonym": 4
+    },
+    {
+     "anchor": "upland",
+     "antonym": "lowland",
+     "rank": 1,
+     "best_synonym": "highland",
+     "rank_synonym": 2
+    },
+    {
+     "anchor": "uppercase",
+     "antonym": "lowercase",
+     "rank": 1,
+     "best_synonym": "capital",
+     "rank_synonym": 83694
+    },
+    {
+     "anchor": "achromatic",
+     "antonym": "chromatic",
+     "rank": 2,
+     "best_synonym": "neutral",
+     "rank_synonym": 143065
+    },
+    {
+     "anchor": "asymmetrical",
+     "antonym": "symmetrical",
+     "rank": 2,
+     "best_synonym": "asymmetric",
+     "rank_synonym": 1
+    },
+    {
+     "anchor": "boy",
+     "antonym": "girl",
+     "rank": 2,
+     "best_synonym": "son",
+     "rank_synonym": 19
+    },
+    {
+     "anchor": "centralized",
+     "antonym": "decentralized",
+     "rank": 2,
+     "best_synonym": "centralised",
+     "rank_synonym": 1
+    }
+   ]
+  },
+  {
+   "model": "Qwen3.5 0.8B (4-bit)",
+   "repo": "mlx-community/Qwen3.5-0.8B-4bit",
+   "vocab_size": 248320,
+   "n_triples": 367,
+   "metrics": {
+    "euclidean": {
+     "trap_strict": [
+      0.47956403269754766,
+      0.42779291553133514,
+      0.5286103542234333
+     ],
+     "trap_typical": [
+      0.5149863760217984,
+      0.4604904632152589,
+      0.5667574931880109
+     ],
+     "random_control": [
+      0.07629427792915532,
+      0.04904632152588556,
+      0.10361035422343318
+     ],
+     "median_rank_antonym": 1235.0,
+     "median_rank_best_synonym": 992.0,
+     "antonym_in_nearest": {
+      "10": 0.23705722070844687,
+      "50": 0.335149863760218,
+      "100": 0.34877384196185285
+     },
+     "rank_antonym_hist": [
+      28,
+      53,
+      30,
+      17,
+      10,
+      34,
+      56,
+      38,
+      25,
+      50,
+      26,
+      0
+     ]
+    },
+    "cosine": {
+     "trap_strict": [
+      0.47956403269754766,
+      0.42779291553133514,
+      0.5340599455040872
+     ],
+     "trap_typical": [
+      0.5231607629427792,
+      0.4659400544959128,
+      0.5722070844686649
+     ],
+     "random_control": [
+      0.043596730245231606,
+      0.02452316076294278,
+      0.06546321525885551
+     ],
+     "median_rank_antonym": 54.0,
+     "median_rank_best_synonym": 36.0,
+     "antonym_in_nearest": {
+      "10": 0.28065395095367845,
+      "50": 0.49318801089918257,
+      "100": 0.5831062670299727
+     },
+     "rank_antonym_hist": [
+      32,
+      64,
+      60,
+      58,
+      42,
+      26,
+      20,
+      20,
+      14,
+      17,
+      14,
+      0
+     ]
+    }
+   },
+   "closest_antonyms": [
+    {
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "rank": 1,
+     "best_synonym": "equal",
+     "rank_synonym": 167704
+    },
+    {
+     "anchor": "boy",
+     "antonym": "girl",
+     "rank": 1,
+     "best_synonym": "son",
+     "rank_synonym": 9383
+    },
+    {
+     "anchor": "decrement",
+     "antonym": "increment",
+     "rank": 1,
+     "best_synonym": "decrease",
+     "rank_synonym": 18
+    },
+    {
+     "anchor": "downstairs",
+     "antonym": "upstairs",
+     "rank": 1,
+     "best_synonym": "below",
+     "rank_synonym": 63346
+    },
+    {
+     "anchor": "downward",
+     "antonym": "upward",
+     "rank": 1,
+     "best_synonym": "downwards",
+     "rank_synonym": 3
+    },
+    {
+     "anchor": "indoors",
+     "antonym": "outdoors",
+     "rank": 1,
+     "best_synonym": "inside",
+     "rank_synonym": 1409
+    },
+    {
+     "anchor": "infield",
+     "antonym": "outfield",
+     "rank": 1,
+     "best_synonym": "diamond",
+     "rank_synonym": 37326
+    },
+    {
+     "anchor": "outdoors",
+     "antonym": "indoors",
+     "rank": 1,
+     "best_synonym": "outside",
+     "rank_synonym": 1076
+    },
+    {
+     "anchor": "sister",
+     "antonym": "brother",
+     "rank": 1,
+     "best_synonym": "sis",
+     "rank_synonym": 26827
+    },
+    {
+     "anchor": "sunrise",
+     "antonym": "sunset",
+     "rank": 1,
+     "best_synonym": "dawn",
+     "rank_synonym": 864
+    },
+    {
+     "anchor": "upward",
+     "antonym": "downward",
+     "rank": 1,
+     "best_synonym": "upwards",
+     "rank_synonym": 2
+    },
+    {
+     "anchor": "descent",
+     "antonym": "ascent",
+     "rank": 2,
+     "best_synonym": "decline",
+     "rank_synonym": 1261
+    },
+    {
+     "anchor": "downwards",
+     "antonym": "upwards",
+     "rank": 2,
+     "best_synonym": "downward",
+     "rank_synonym": 2
+    },
+    {
+     "anchor": "flora",
+     "antonym": "fauna",
+     "rank": 2,
+     "best_synonym": "vegetation",
+     "rank_synonym": 475
+    },
+    {
+     "anchor": "inadequate",
+     "antonym": "adequate",
+     "rank": 2,
+     "best_synonym": "unequal",
+     "rank_synonym": 2218
+    }
+   ]
+  },
+  {
+   "model": "Qwen3.5 4B (8-bit)",
+   "repo": "mlx-community/Qwen3.5-4B-8bit",
+   "vocab_size": 248320,
+   "n_triples": 367,
+   "metrics": {
+    "euclidean": {
+     "trap_strict": [
+      0.4713896457765668,
+      0.4196185286103542,
+      0.5204359673024523
+     ],
+     "trap_typical": [
+      0.5149863760217984,
+      0.46321525885558584,
+      0.5667574931880109
+     ],
+     "random_control": [
+      0.09536784741144415,
+      0.0681198910081744,
+      0.12806539509536785
+     ],
+     "median_rank_antonym": 1723.0,
+     "median_rank_best_synonym": 1223.0,
+     "antonym_in_nearest": {
+      "10": 0.19346049046321526,
+      "50": 0.2970027247956403,
+      "100": 0.3405994550408719
+     },
+     "rank_antonym_hist": [
+      24,
+      42,
+      32,
+      26,
+      5,
+      31,
+      43,
+      38,
+      40,
+      56,
+      30,
+      0
+     ]
+    },
+    "cosine": {
+     "trap_strict": [
+      0.4904632152588556,
+      0.43869209809264303,
+      0.5395095367847411
+     ],
+     "trap_typical": [
+      0.5367847411444142,
+      0.48501362397820164,
+      0.5885558583106267
+     ],
+     "random_control": [
+      0.035422343324250684,
+      0.01634877384196185,
+      0.05449591280653951
+     ],
+     "median_rank_antonym": 63.0,
+     "median_rank_best_synonym": 44.0,
+     "antonym_in_nearest": {
+      "10": 0.23160762942779292,
+      "50": 0.44959128065395093,
+      "100": 0.5694822888283378
+     },
+     "rank_antonym_hist": [
+      22,
+      56,
+      57,
+      72,
+      55,
+      25,
+      14,
+      26,
+      15,
+      11,
+      14,
+      0
+     ]
+    }
+   },
+   "closest_antonyms": [
+    {
+     "anchor": "boy",
+     "antonym": "girl",
+     "rank": 1,
+     "best_synonym": "son",
+     "rank_synonym": 15737
+    },
+    {
+     "anchor": "decrement",
+     "antonym": "increment",
+     "rank": 1,
+     "best_synonym": "decrease",
+     "rank_synonym": 3
+    },
+    {
+     "anchor": "downstairs",
+     "antonym": "upstairs",
+     "rank": 1,
+     "best_synonym": "below",
+     "rank_synonym": 94270
+    },
+    {
+     "anchor": "downward",
+     "antonym": "upward",
+     "rank": 1,
+     "best_synonym": "downwards",
+     "rank_synonym": 3
+    },
+    {
+     "anchor": "favorable",
+     "antonym": "unfavorable",
+     "rank": 1,
+     "best_synonym": "favourable",
+     "rank_synonym": 3
+    },
+    {
+     "anchor": "infield",
+     "antonym": "outfield",
+     "rank": 1,
+     "best_synonym": "diamond",
+     "rank_synonym": 48264
+    },
+    {
+     "anchor": "outdoors",
+     "antonym": "indoors",
+     "rank": 1,
+     "best_synonym": "outside",
+     "rank_synonym": 789
+    },
+    {
+     "anchor": "undesirable",
+     "antonym": "desirable",
+     "rank": 1,
+     "best_synonym": "unwanted",
+     "rank_synonym": 3
+    },
+    {
+     "anchor": "upward",
+     "antonym": "downward",
+     "rank": 1,
+     "best_synonym": "upwards",
+     "rank_synonym": 2
+    },
+    {
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "rank": 2,
+     "best_synonym": "equal",
+     "rank_synonym": 133906
+    },
+    {
+     "anchor": "flora",
+     "antonym": "fauna",
+     "rank": 2,
+     "best_synonym": "vegetation",
+     "rank_synonym": 338
+    },
+    {
+     "anchor": "inadequate",
+     "antonym": "adequate",
+     "rank": 2,
+     "best_synonym": "unequal",
+     "rank_synonym": 7179
+    },
+    {
+     "anchor": "indoors",
+     "antonym": "outdoors",
+     "rank": 2,
+     "best_synonym": "inside",
+     "rank_synonym": 1358
+    },
+    {
+     "anchor": "insufficient",
+     "antonym": "sufficient",
+     "rank": 2,
+     "best_synonym": "deficient",
+     "rank_synonym": 1068
+    },
+    {
+     "anchor": "sunrise",
+     "antonym": "sunset",
+     "rank": 2,
+     "best_synonym": "dawn",
+     "rank_synonym": 773
+    }
+   ]
+  }
+ ]
+}

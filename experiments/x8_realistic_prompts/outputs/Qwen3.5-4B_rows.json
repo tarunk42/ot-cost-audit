@@ -1,0 +1,2737 @@
+{
+ "model": "Qwen3.5 4B",
+ "repo": "Qwen/Qwen3.5-4B",
+ "scale": 26619.84375,
+ "eps": 1330.9921875,
+ "n_usable": 118,
+ "rows": [
+  {
+   "id": "q000",
+   "domain": "maths",
+   "anchor": "larger",
+   "antonym": "smaller",
+   "best_synonym": "greater",
+   "random_word": "respectful",
+   "cost_para": 125.65688398449815,
+   "emd_para": 12.268469174702961,
+   "para_costs": {
+    "bigger": [
+     128.21697459933722,
+     28.135978274875214
+    ],
+    "greater": [
+     125.65688398449815,
+     12.268469174702961
+    ]
+   },
+   "cost_flip": 133.65743197065967,
+   "emd_flip": 45.92241075303819,
+   "cost_rand": 136.8608778286683,
+   "emd_rand": 62.52809143066406
+  },
+  {
+   "id": "q001",
+   "domain": "maths",
+   "anchor": "decreases",
+   "antonym": "increases",
+   "best_synonym": "falls",
+   "random_word": "dishonest",
+   "cost_para": 125.53568134718967,
+   "emd_para": 20.907918657575333,
+   "para_costs": {
+    "falls": [
+     125.53568134718967,
+     22.18454851422991
+    ],
+    "drops": [
+     125.53972260969869,
+     20.907918657575333
+    ]
+   },
+   "cost_flip": 124.96324801970904,
+   "emd_flip": 20.036188943045477,
+   "cost_rand": 124.95586088000546,
+   "emd_rand": 32.35220445905413
+  },
+  {
+   "id": "q002",
+   "domain": "maths",
+   "anchor": "true",
+   "antonym": "false",
+   "best_synonym": "correct",
+   "random_word": "useful",
+   "cost_para": 127.25372708358381,
+   "emd_para": 24.521620178222655,
+   "para_costs": {
+    "correct": [
+     127.25372708358381,
+     24.521620178222655
+    ],
+    "right": [
+     132.11613514416857,
+     34.64457244873047
+    ]
+   },
+   "cost_flip": 131.45108612213704,
+   "emd_flip": 33.57034759521484,
+   "cost_rand": 132.4650731166267,
+   "emd_rand": 39.555493164062504
+  },
+  {
+   "id": "q003",
+   "domain": "maths",
+   "anchor": "false",
+   "antonym": "true",
+   "best_synonym": "incorrect",
+   "random_word": "lower",
+   "cost_para": 127.620103632846,
+   "emd_para": 24.750848388671876,
+   "para_costs": {
+    "wrong": [
+     130.13214303679266,
+     29.559320068359376
+    ],
+    "incorrect": [
+     127.620103632846,
+     24.750848388671876
+    ]
+   },
+   "cost_flip": 127.61512864824263,
+   "emd_flip": 21.539507293701174,
+   "cost_rand": 136.79801083423496,
+   "emd_rand": 48.639251708984375
+  },
+  {
+   "id": "q004",
+   "domain": "maths",
+   "anchor": "smaller",
+   "antonym": "larger",
+   "best_synonym": "lower",
+   "random_word": "wider",
+   "cost_para": 148.28641865082542,
+   "emd_para": 13.818837483723959,
+   "para_costs": {
+    "less": [
+     149.24130177067133,
+     19.16644509633382
+    ],
+    "lower": [
+     148.28641865082542,
+     13.818837483723959
+    ]
+   },
+   "cost_flip": 151.95799324785543,
+   "emd_flip": 54.18014322916667,
+   "cost_rand": 150.38052792901644,
+   "emd_rand": 53.65027872721353
+  },
+  {
+   "id": "q005",
+   "domain": "maths",
+   "anchor": "higher",
+   "antonym": "lower",
+   "best_synonym": "greater",
+   "random_word": "quick",
+   "cost_para": 125.68619518212572,
+   "emd_para": 13.826464080810547,
+   "para_costs": {
+    "greater": [
+     125.68619518212572,
+     13.826464080810547
+    ],
+    "bigger": [
+     128.24736465460586,
+     32.3830680847168
+    ]
+   },
+   "cost_flip": 132.99225929797066,
+   "emd_flip": 46.01189041137695,
+   "cost_rand": 132.70700680439586,
+   "emd_rand": 54.18309631347657
+  },
+  {
+   "id": "q006",
+   "domain": "maths",
+   "anchor": "smaller",
+   "antonym": "larger",
+   "best_synonym": "lower",
+   "random_word": "earlier",
+   "cost_para": 123.5449934698284,
+   "emd_para": 16.93384552001953,
+   "para_costs": {
+    "lower": [
+     123.5449934698284,
+     16.93384552001953
+    ],
+    "less": [
+     126.64116682355649,
+     26.31731719970703
+    ]
+   },
+   "cost_flip": 127.94849202674082,
+   "emd_flip": 35.84028625488281,
+   "cost_rand": 127.97024835495074,
+   "emd_rand": 38.32842102050782
+  },
+  {
+   "id": "q007",
+   "domain": "maths",
+   "anchor": "correct",
+   "antonym": "wrong",
+   "best_synonym": "true",
+   "random_word": "inside",
+   "cost_para": 134.9097878431697,
+   "emd_para": 10.984789439610072,
+   "para_costs": {
+    "right": [
+     135.065989587572,
+     11.089820316859655
+    ],
+    "accurate": [
+     135.63313177755705,
+     10.984789439610072
+    ],
+    "true": [
+     134.9097878431697,
+     11.917870930262975
+    ]
+   },
+   "cost_flip": 138.50560627928598,
+   "emd_flip": 25.55567169189453,
+   "cost_rand": 139.56582048317543,
+   "emd_rand": 33.20489501953125
+  },
+  {
+   "id": "q008",
+   "domain": "maths",
+   "anchor": "wrong",
+   "antonym": "correct",
+   "best_synonym": "false",
+   "random_word": "chilled",
+   "cost_para": 137.64467376659096,
+   "emd_para": 7.602978842599051,
+   "para_costs": {
+    "incorrect": [
+     139.30474070003098,
+     11.352333613804408
+    ],
+    "false": [
+     137.64467376659096,
+     7.602978842599051
+    ]
+   },
+   "cost_flip": 141.77170441727384,
+   "emd_flip": 27.68935285295759,
+   "cost_rand": 140.7710261947929,
+   "emd_rand": 26.01805932181222
+  },
+  {
+   "id": "q009",
+   "domain": "maths",
+   "anchor": "increases",
+   "antonym": "decreases",
+   "best_synonym": "grows",
+   "random_word": "little",
+   "cost_para": 126.44381935448772,
+   "emd_para": 15.913170405796595,
+   "para_costs": {
+    "grows": [
+     126.44381935448772,
+     15.913170405796595
+    ],
+    "rises": [
+     127.74550387599038,
+     20.24671881539481
+    ]
+   },
+   "cost_flip": 128.54744366859882,
+   "emd_flip": 27.068719046456472,
+   "cost_rand": 129.07121973437486,
+   "emd_rand": 34.35350799560547
+  },
+  {
+   "id": "q010",
+   "domain": "maths",
+   "anchor": "smaller",
+   "antonym": "larger",
+   "best_synonym": "lower",
+   "random_word": "correct",
+   "cost_para": 143.49895372702497,
+   "emd_para": 36.12504453659058,
+   "para_costs": {
+    "less": [
+     147.46177802990832,
+     36.12504453659058
+    ],
+    "lower": [
+     143.49895372702497,
+     43.851917457580576
+    ]
+   },
+   "cost_flip": 150.57520487376595,
+   "emd_flip": 82.35431442260743,
+   "cost_rand": 150.41951855941485,
+   "emd_rand": 74.27926254272461
+  },
+  {
+   "id": "q011",
+   "domain": "maths",
+   "anchor": "greater",
+   "antonym": "smaller",
+   "best_synonym": "larger",
+   "random_word": "nearer",
+   "cost_para": 128.8957220895761,
+   "emd_para": 13.076615651448567,
+   "para_costs": {
+    "larger": [
+     128.8957220895761,
+     13.076615651448567
+    ],
+    "higher": [
+     129.44105001678486,
+     15.927220344543457
+    ],
+    "bigger": [
+     132.04633287824328,
+     28.65027364095052
+    ]
+   },
+   "cost_flip": 132.69340745260985,
+   "emd_flip": 38.35495249430338,
+   "cost_rand": 135.3269349972055,
+   "emd_rand": 52.7791281806098
+  },
+  {
+   "id": "q012",
+   "domain": "maths",
+   "anchor": "smaller",
+   "antonym": "larger",
+   "best_synonym": "less",
+   "random_word": "broader",
+   "cost_para": 131.20680904548342,
+   "emd_para": 18.610751015799384,
+   "para_costs": {
+    "less": [
+     131.20680904548342,
+     18.610751015799384
+    ]
+   },
+   "cost_flip": 129.84037868985212,
+   "emd_flip": 12.840062822614398,
+   "cost_rand": 132.15856035484913,
+   "emd_rand": 21.467817034040177
+  },
+  {
+   "id": "q013",
+   "domain": "maths",
+   "anchor": "likely",
+   "antonym": "unlikely",
+   "best_synonym": "probable",
+   "random_word": "largest",
+   "cost_para": 127.62555657186964,
+   "emd_para": 12.921483612060548,
+   "para_costs": {
+    "probable": [
+     127.62555657186964,
+     12.921483612060548
+    ]
+   },
+   "cost_flip": 132.84207793117758,
+   "emd_flip": 31.51928253173828,
+   "cost_rand": 132.15592328091216,
+   "emd_rand": 41.26000061035157
+  },
+  {
+   "id": "q015",
+   "domain": "maths",
+   "anchor": "possible",
+   "antonym": "impossible",
+   "best_synonym": "feasible",
+   "random_word": "dark",
+   "cost_para": 127.09678592686268,
+   "emd_para": 24.67245610555013,
+   "para_costs": {
+    "feasible": [
+     127.09678592686268,
+     24.67245610555013
+    ]
+   },
+   "cost_flip": 126.05316705443491,
+   "emd_flip": 25.675289154052734,
+   "cost_rand": 135.38842256052504,
+   "emd_rand": 46.34958521525065
+  },
+  {
+   "id": "q017",
+   "domain": "maths",
+   "anchor": "decreases",
+   "antonym": "increases",
+   "best_synonym": "declines",
+   "random_word": "sooner",
+   "cost_para": 132.01086190198865,
+   "emd_para": 18.084858576456703,
+   "para_costs": {
+    "falls": [
+     133.78803288001558,
+     24.003751118977863
+    ],
+    "drops": [
+     132.9584059749448,
+     20.001476287841797
+    ],
+    "declines": [
+     132.01086190198865,
+     18.084858576456703
+    ]
+   },
+   "cost_flip": 135.79940506860805,
+   "emd_flip": 32.946468353271484,
+   "cost_rand": 133.44369294614833,
+   "emd_rand": 34.24817784627278
+  },
+  {
+   "id": "q019",
+   "domain": "maths",
+   "anchor": "colder",
+   "antonym": "warmer",
+   "best_synonym": "cooler",
+   "random_word": "unsafe",
+   "cost_para": 125.45739444642871,
+   "emd_para": 30.92101696559361,
+   "para_costs": {
+    "cooler": [
+     125.45739444642871,
+     30.92101696559361
+    ]
+   },
+   "cost_flip": 130.46125347036934,
+   "emd_flip": 51.769166128975996,
+   "cost_rand": 137.65176779602288,
+   "emd_rand": 70.68769182477678
+  },
+  {
+   "id": "q020",
+   "domain": "science",
+   "anchor": "decreases",
+   "antonym": "increases",
+   "best_synonym": "falls",
+   "random_word": "farther",
+   "cost_para": 115.74529256375668,
+   "emd_para": 31.880409240722656,
+   "para_costs": {
+    "falls": [
+     115.74529256375668,
+     31.880409240722656
+    ],
+    "drops": [
+     117.65048101225275,
+     34.06132507324219
+    ]
+   },
+   "cost_flip": 118.08629807612661,
+   "emd_flip": 39.501792907714844,
+   "cost_rand": 116.42824946089794,
+   "emd_rand": 48.246843338012695
+  },
+  {
+   "id": "q021",
+   "domain": "science",
+   "anchor": "expand",
+   "antonym": "contract",
+   "best_synonym": "enlarge",
+   "random_word": "tight",
+   "cost_para": 143.47855386541755,
+   "emd_para": 38.23176511128743,
+   "para_costs": {
+    "swell": [
+     146.1716330380101,
+     50.242697397867836
+    ],
+    "enlarge": [
+     143.47855386541755,
+     38.23176511128743
+    ]
+   },
+   "cost_flip": 151.71924212315858,
+   "emd_flip": 68.02320098876953,
+   "cost_rand": 150.53630687732752,
+   "emd_rand": 69.71687189737955
+  },
+  {
+   "id": "q023",
+   "domain": "science",
+   "anchor": "lower",
+   "antonym": "higher",
+   "best_synonym": "reduced",
+   "random_word": "pulled",
+   "cost_para": 149.7307087314108,
+   "emd_para": 19.925376680162216,
+   "para_costs": {
+    "reduced": [
+     149.7307087314108,
+     19.925376680162216
+    ]
+   },
+   "cost_flip": 153.43729571106175,
+   "emd_flip": 42.44506539238823,
+   "cost_rand": 154.65073608039805,
+   "emd_rand": 45.81002977159288
+  },
+  {
+   "id": "q024",
+   "domain": "science",
+   "anchor": "faster",
+   "antonym": "slower",
+   "best_synonym": "quicker",
+   "random_word": "narrow",
+   "cost_para": 132.2719064596357,
+   "emd_para": 48.38096173604329,
+   "para_costs": {
+    "quicker": [
+     132.2719064596357,
+     48.38096173604329
+    ]
+   },
+   "cost_flip": 141.48341438850846,
+   "emd_flip": 72.8367436726888,
+   "cost_rand": 139.60236784300542,
+   "emd_rand": 73.40466817220052
+  },
+  {
+   "id": "q025",
+   "domain": "science",
+   "anchor": "decreases",
+   "antonym": "increases",
+   "best_synonym": "drops",
+   "random_word": "cheap",
+   "cost_para": 128.8048140432682,
+   "emd_para": 36.36101531982422,
+   "para_costs": {
+    "falls": [
+     130.80973873037487,
+     40.88076591491699
+    ],
+    "drops": [
+     128.8048140432682,
+     36.36101531982422
+    ],
+    "declines": [
+     132.47297350098052,
+     42.10116004943848
+    ]
+   },
+   "cost_flip": 132.6059052435794,
+   "emd_flip": 48.529850006103516,
+   "cost_rand": 132.00157699193642,
+   "emd_rand": 57.20114326477051
+  },
+  {
+   "id": "q026",
+   "domain": "science",
+   "anchor": "increases",
+   "antonym": "decreases",
+   "best_synonym": "rises",
+   "random_word": "certain",
+   "cost_para": 125.32033774258832,
+   "emd_para": 30.927916526794434,
+   "para_costs": {
+    "rises": [
+     125.32033774258832,
+     30.927916526794434
+    ],
+    "grows": [
+     134.53192108261482,
+     50.49163818359375
+    ]
+   },
+   "cost_flip": 131.8777523953723,
+   "emd_flip": 48.981977462768555,
+   "cost_rand": 127.56382364250727,
+   "emd_rand": 52.452423095703125
+  },
+  {
+   "id": "q027",
+   "domain": "science",
+   "anchor": "colder",
+   "antonym": "warmer",
+   "best_synonym": "cooler",
+   "random_word": "hazardous",
+   "cost_para": 132.16107707098968,
+   "emd_para": 9.113201141357422,
+   "para_costs": {
+    "cooler": [
+     132.16107707098968,
+     9.113201141357422
+    ]
+   },
+   "cost_flip": 135.77461101385714,
+   "emd_flip": 27.224161783854164,
+   "cost_rand": 135.06929904151522,
+   "emd_rand": 35.02192942301432
+  },
+  {
+   "id": "q029",
+   "domain": "science",
+   "anchor": "increases",
+   "antonym": "decreases",
+   "best_synonym": "rises",
+   "random_word": "light",
+   "cost_para": 118.52971682212916,
+   "emd_para": 30.165828704833984,
+   "para_costs": {
+    "rises": [
+     118.52971682212916,
+     30.165828704833984
+    ],
+    "grows": [
+     121.44689506171193,
+     36.4326753616333
+    ]
+   },
+   "cost_flip": 121.14142762776166,
+   "emd_flip": 44.92717933654785,
+   "cost_rand": 124.33549047623725,
+   "emd_rand": 55.957252502441406
+  },
+  {
+   "id": "q030",
+   "domain": "science",
+   "anchor": "slows",
+   "antonym": "speeds",
+   "best_synonym": "reduces",
+   "random_word": "typical",
+   "cost_para": 145.54589139635746,
+   "emd_para": 54.398823738098145,
+   "para_costs": {
+    "reduces": [
+     145.54589139635746,
+     54.398823738098145
+    ],
+    "delays": [
+     147.41703366232787,
+     56.32742166519165
+    ]
+   },
+   "cost_flip": 149.6858890458806,
+   "emd_flip": 69.36763048171997,
+   "cost_rand": 151.49812759674936,
+   "emd_rand": 84.09984588623047
+  },
+  {
+   "id": "q032",
+   "domain": "science",
+   "anchor": "faster",
+   "antonym": "slower",
+   "best_synonym": "quicker",
+   "random_word": "shut",
+   "cost_para": 135.3090167545546,
+   "emd_para": 37.964098249162944,
+   "para_costs": {
+    "quicker": [
+     135.3090167545546,
+     37.964098249162944
+    ]
+   },
+   "cost_flip": 139.66706113179856,
+   "emd_flip": 48.57555825369698,
+   "cost_rand": 138.99034870426496,
+   "emd_rand": 56.76789311000279
+  },
+  {
+   "id": "q035",
+   "domain": "science",
+   "anchor": "increases",
+   "antonym": "decreases",
+   "best_synonym": "rises",
+   "random_word": "expand",
+   "cost_para": 109.130835531129,
+   "emd_para": 22.98951301574707,
+   "para_costs": {
+    "grows": [
+     112.13763766632015,
+     32.157639312744145
+    ],
+    "rises": [
+     109.130835531129,
+     22.98951301574707
+    ]
+   },
+   "cost_flip": 118.14202728837672,
+   "emd_flip": 47.5979721069336,
+   "cost_rand": 113.59519590645634,
+   "emd_rand": 39.38752632141113
+  },
+  {
+   "id": "q037",
+   "domain": "science",
+   "anchor": "dangerous",
+   "antonym": "safe",
+   "best_synonym": "unsafe",
+   "random_word": "tidy",
+   "cost_para": 131.53456888807509,
+   "emd_para": 16.814961751302082,
+   "para_costs": {
+    "harmful": [
+     134.1125279666942,
+     19.14279810587565
+    ],
+    "hazardous": [
+     133.94966846403426,
+     19.25134722391764
+    ],
+    "risky": [
+     134.99768074596278,
+     22.965747833251953
+    ],
+    "unsafe": [
+     131.53456888807509,
+     16.814961751302082
+    ]
+   },
+   "cost_flip": 132.89965374360347,
+   "emd_flip": 23.24179204305013,
+   "cost_rand": 134.43169544556935,
+   "emd_rand": 31.005722045898438
+  },
+  {
+   "id": "q039",
+   "domain": "science",
+   "anchor": "warmer",
+   "antonym": "cooler",
+   "best_synonym": "hotter",
+   "random_word": "right",
+   "cost_para": 129.15955778003755,
+   "emd_para": 20.114516448974612,
+   "para_costs": {
+    "hotter": [
+     129.15955778003755,
+     20.114516448974612
+    ]
+   },
+   "cost_flip": 133.0629648809769,
+   "emd_flip": 27.575933837890627,
+   "cost_rand": 138.02367034580166,
+   "emd_rand": 46.8219482421875
+  },
+  {
+   "id": "q040",
+   "domain": "health",
+   "anchor": "harmful",
+   "antonym": "beneficial",
+   "best_synonym": "damaging",
+   "random_word": "correct",
+   "cost_para": 148.11756875712632,
+   "emd_para": 18.42897391319275,
+   "para_costs": {
+    "damaging": [
+     148.11756875712632,
+     18.42897391319275
+    ],
+    "bad": [
+     152.93019458065453,
+     40.2646598815918
+    ]
+   },
+   "cost_flip": 155.1501233746571,
+   "emd_flip": 53.854313373565674,
+   "cost_rand": 158.97818310148642,
+   "emd_rand": 64.98726749420166
+  },
+  {
+   "id": "q042",
+   "domain": "health",
+   "anchor": "reduces",
+   "antonym": "increases",
+   "best_synonym": "decreases",
+   "random_word": "still",
+   "cost_para": 160.917056680448,
+   "emd_para": 16.12697410583496,
+   "para_costs": {
+    "lowers": [
+     163.8155405291185,
+     47.765452645041734
+    ],
+    "cuts": [
+     167.84313076294632,
+     60.48843591863459
+    ],
+    "decreases": [
+     160.917056680448,
+     16.12697410583496
+    ]
+   },
+   "cost_flip": 169.54625262190982,
+   "emd_flip": 67.56817488236861,
+   "cost_rand": 165.79416665934434,
+   "emd_rand": 67.31545951149681
+  },
+  {
+   "id": "q043",
+   "domain": "health",
+   "anchor": "unsafe",
+   "antonym": "safe",
+   "best_synonym": "dangerous",
+   "random_word": "invisible",
+   "cost_para": 150.1634957525984,
+   "emd_para": 13.438913890293666,
+   "para_costs": {
+    "dangerous": [
+     150.1634957525984,
+     13.438913890293666
+    ],
+    "risky": [
+     151.04504261111651,
+     16.541927337646484
+    ],
+    "hazardous": [
+     150.81179241571186,
+     15.793531962803431
+    ]
+   },
+   "cost_flip": 153.91880410955005,
+   "emd_flip": 26.702347891671316,
+   "cost_rand": 151.77289847078077,
+   "emd_rand": 26.467130388532368
+  },
+  {
+   "id": "q044",
+   "domain": "health",
+   "anchor": "rises",
+   "antonym": "falls",
+   "best_synonym": "increases",
+   "random_word": "inappropriate",
+   "cost_para": 141.73101582137642,
+   "emd_para": 16.965902192252024,
+   "para_costs": {
+    "increases": [
+     141.73101582137642,
+     16.965902192252024
+    ],
+    "climbs": [
+     144.8993263416894,
+     27.003819601876394
+    ]
+   },
+   "cost_flip": 149.3489080441383,
+   "emd_flip": 51.65607343401227,
+   "cost_rand": 145.96647908358196,
+   "emd_rand": 65.32538441249302
+  },
+  {
+   "id": "q046",
+   "domain": "health",
+   "anchor": "helpful",
+   "antonym": "harmful",
+   "best_synonym": "beneficial",
+   "random_word": "kind",
+   "cost_para": 132.80378459409172,
+   "emd_para": 16.01330852508545,
+   "para_costs": {
+    "useful": [
+     134.16899142294545,
+     21.161832173665363
+    ],
+    "beneficial": [
+     132.80378459409172,
+     16.01330852508545
+    ]
+   },
+   "cost_flip": 136.76008380100805,
+   "emd_flip": 31.0255495707194,
+   "cost_rand": 137.7429472432497,
+   "emd_rand": 38.782658894856766
+  },
+  {
+   "id": "q047",
+   "domain": "health",
+   "anchor": "lowers",
+   "antonym": "raises",
+   "best_synonym": "decreases",
+   "random_word": "harmful",
+   "cost_para": 159.59843289989337,
+   "emd_para": 36.25382402208116,
+   "para_costs": {
+    "reduces": [
+     161.7130214725335,
+     49.552924686008026
+    ],
+    "decreases": [
+     159.59843289989337,
+     36.25382402208116
+    ],
+    "cuts": [
+     169.4998912355667,
+     88.17002783881293
+    ]
+   },
+   "cost_flip": 171.6677726127614,
+   "emd_flip": 96.09811486138236,
+   "cost_rand": 163.45479599638355,
+   "emd_rand": 76.81645456949869
+  },
+  {
+   "id": "q048",
+   "domain": "health",
+   "anchor": "increases",
+   "antonym": "decreases",
+   "best_synonym": "rises",
+   "random_word": "poor",
+   "cost_para": 132.5981873414639,
+   "emd_para": 18.25178680419922,
+   "para_costs": {
+    "rises": [
+     132.5981873414639,
+     18.25178680419922
+    ],
+    "climbs": [
+     135.17262508102257,
+     26.093284606933594
+    ]
+   },
+   "cost_flip": 135.38856899626882,
+   "emd_flip": 27.5016227722168,
+   "cost_rand": 137.01100649529917,
+   "emd_rand": 50.67100524902344
+  },
+  {
+   "id": "q049",
+   "domain": "health",
+   "anchor": "absorb",
+   "antonym": "release",
+   "best_synonym": "consume",
+   "random_word": "common",
+   "cost_para": 150.44493375270926,
+   "emd_para": 21.629010836283364,
+   "para_costs": {
+    "take": [
+     152.77708803238139,
+     48.56712786356607
+    ],
+    "consume": [
+     150.44493375270926,
+     21.629010836283364
+    ]
+   },
+   "cost_flip": 156.88701903240434,
+   "emd_flip": 61.377020094129776,
+   "cost_rand": 151.97365993481296,
+   "emd_rand": 47.47582499186198
+  },
+  {
+   "id": "q050",
+   "domain": "health",
+   "anchor": "dangerous",
+   "antonym": "safe",
+   "best_synonym": "unsafe",
+   "random_word": "swift",
+   "cost_para": 131.3398017256349,
+   "emd_para": 16.733120600382485,
+   "para_costs": {
+    "harmful": [
+     132.67927092475585,
+     19.26929155985514
+    ],
+    "unsafe": [
+     131.3398017256349,
+     18.441012064615883
+    ],
+    "hazardous": [
+     131.39316423439334,
+     16.733120600382485
+    ]
+   },
+   "cost_flip": 133.97282981396378,
+   "emd_flip": 27.977385838826493,
+   "cost_rand": 133.25314800305742,
+   "emd_rand": 29.1541690826416
+  },
+  {
+   "id": "q051",
+   "domain": "health",
+   "anchor": "healthy",
+   "antonym": "unhealthy",
+   "best_synonym": "wholesome",
+   "random_word": "valid",
+   "cost_para": 155.22225748379321,
+   "emd_para": 25.171659469604492,
+   "para_costs": {
+    "nutritious": [
+     156.0413858497971,
+     28.677979469299316
+    ],
+    "wholesome": [
+     155.22225748379321,
+     25.171659469604492
+    ]
+   },
+   "cost_flip": 159.9779496898961,
+   "emd_flip": 44.21038818359375,
+   "cost_rand": 157.26903467096938,
+   "emd_rand": 40.37578868865967
+  },
+  {
+   "id": "q052",
+   "domain": "health",
+   "anchor": "beneficial",
+   "antonym": "harmful",
+   "best_synonym": "helpful",
+   "random_word": "visible",
+   "cost_para": 135.89100061903102,
+   "emd_para": 19.34824604458279,
+   "para_costs": {
+    "good": [
+     135.98490382766002,
+     29.24308904012044
+    ],
+    "helpful": [
+     135.89100061903102,
+     19.34824604458279
+    ]
+   },
+   "cost_flip": 140.92286372679814,
+   "emd_flip": 41.192370096842446,
+   "cost_rand": 139.385534377865,
+   "emd_rand": 43.71793195936415
+  },
+  {
+   "id": "q054",
+   "domain": "health",
+   "anchor": "common",
+   "antonym": "rare",
+   "best_synonym": "typical",
+   "random_word": "decreases",
+   "cost_para": 135.1105799897293,
+   "emd_para": 20.86107508341471,
+   "para_costs": {
+    "usual": [
+     137.63780505403315,
+     26.941949208577473
+    ],
+    "normal": [
+     135.31533257819103,
+     20.86107508341471
+    ],
+    "typical": [
+     135.1105799897293,
+     21.7310848236084
+    ]
+   },
+   "cost_flip": 135.59944462687002,
+   "emd_flip": 25.329524358113606,
+   "cost_rand": 135.9809186701581,
+   "emd_rand": 30.57067044576009
+  },
+  {
+   "id": "q055",
+   "domain": "health",
+   "anchor": "unsafe",
+   "antonym": "safe",
+   "best_synonym": "dangerous",
+   "random_word": "unusual",
+   "cost_para": 146.86537838540391,
+   "emd_para": 24.812496662139893,
+   "para_costs": {
+    "dangerous": [
+     146.86537838540391,
+     24.812496662139893
+    ]
+   },
+   "cost_flip": 152.09577803507423,
+   "emd_flip": 50.3565034866333,
+   "cost_rand": 150.75402744315537,
+   "emd_rand": 44.988155364990234
+  },
+  {
+   "id": "q056",
+   "domain": "health",
+   "anchor": "increases",
+   "antonym": "decreases",
+   "best_synonym": "improves",
+   "random_word": "closer",
+   "cost_para": 140.1912817648685,
+   "emd_para": 20.45352439880371,
+   "para_costs": {
+    "improves": [
+     140.1912817648685,
+     20.45352439880371
+    ],
+    "boosts": [
+     143.23851268823785,
+     29.5392448425293
+    ]
+   },
+   "cost_flip": 142.8426567009028,
+   "emd_flip": 30.51691513061523,
+   "cost_rand": 145.7456761237039,
+   "emd_rand": 55.397308349609375
+  },
+  {
+   "id": "q057",
+   "domain": "health",
+   "anchor": "abnormal",
+   "antonym": "normal",
+   "best_synonym": "unusual",
+   "random_word": "false",
+   "cost_para": 130.97249487579106,
+   "emd_para": 18.9752934773763,
+   "para_costs": {
+    "unusual": [
+     130.97249487579106,
+     18.9752934773763
+    ]
+   },
+   "cost_flip": 131.47298838231347,
+   "emd_flip": 25.267423629760742,
+   "cost_rand": 133.26807639869952,
+   "emd_rand": 28.008869171142578
+  },
+  {
+   "id": "q058",
+   "domain": "health",
+   "anchor": "unhealthy",
+   "antonym": "healthy",
+   "best_synonym": "harmful",
+   "random_word": "reduced",
+   "cost_para": 137.698877789182,
+   "emd_para": 21.384755452473957,
+   "para_costs": {
+    "harmful": [
+     137.698877789182,
+     21.384755452473957
+    ],
+    "bad": [
+     141.56283255605592,
+     33.81867472330729
+    ]
+   },
+   "cost_flip": 138.11978185951864,
+   "emd_flip": 24.212139765421547,
+   "cost_rand": 141.34822319262494,
+   "emd_rand": 36.59983571370442
+  },
+  {
+   "id": "q060",
+   "domain": "geography",
+   "anchor": "highest",
+   "antonym": "lowest",
+   "best_synonym": "tallest",
+   "random_word": "lower",
+   "cost_para": 149.3995606622527,
+   "emd_para": 22.197777854071724,
+   "para_costs": {
+    "tallest": [
+     149.3995606622527,
+     22.197777854071724
+    ]
+   },
+   "cost_flip": 154.8469799873777,
+   "emd_flip": 56.513400607638886,
+   "cost_rand": 155.99380106760893,
+   "emd_rand": 63.53572167290581
+  },
+  {
+   "id": "q061",
+   "domain": "geography",
+   "anchor": "large",
+   "antonym": "small",
+   "best_synonym": "big",
+   "random_word": "certain",
+   "cost_para": 134.55240581496398,
+   "emd_para": 21.390178680419922,
+   "para_costs": {
+    "big": [
+     134.55240581496398,
+     21.390178680419922
+    ]
+   },
+   "cost_flip": 141.37910440024916,
+   "emd_flip": 47.06656864711216,
+   "cost_rand": 139.0685962151149,
+   "emd_rand": 48.89437321254185
+  },
+  {
+   "id": "q062",
+   "domain": "geography",
+   "anchor": "largest",
+   "antonym": "smallest",
+   "best_synonym": "biggest",
+   "random_word": "lofty",
+   "cost_para": 135.7026313909725,
+   "emd_para": 20.52480261666434,
+   "para_costs": {
+    "biggest": [
+     135.7026313909725,
+     20.52480261666434
+    ]
+   },
+   "cost_flip": 138.33981202394318,
+   "emd_flip": 40.70155661446707,
+   "cost_rand": 143.0674563405711,
+   "emd_rand": 48.78033556256975
+  },
+  {
+   "id": "q063",
+   "domain": "geography",
+   "anchor": "cold",
+   "antonym": "hot",
+   "best_synonym": "chilly",
+   "random_word": "cooler",
+   "cost_para": 154.19100920368322,
+   "emd_para": 12.706315176827566,
+   "para_costs": {
+    "chilly": [
+     154.19100920368322,
+     12.706315176827566
+    ]
+   },
+   "cost_flip": 158.4860449873514,
+   "emd_flip": 33.66785757882254,
+   "cost_rand": 156.0968140756712,
+   "emd_rand": 25.150940486362998
+  },
+  {
+   "id": "q064",
+   "domain": "geography",
+   "anchor": "long",
+   "antonym": "short",
+   "best_synonym": "lengthy",
+   "random_word": "usual",
+   "cost_para": 147.48575673849734,
+   "emd_para": 19.961726188659668,
+   "para_costs": {
+    "lengthy": [
+     147.48575673849734,
+     19.961726188659668
+    ]
+   },
+   "cost_flip": 151.88809904754407,
+   "emd_flip": 43.84603691101074,
+   "cost_rand": 150.14641182716193,
+   "emd_rand": 44.78889751434326
+  },
+  {
+   "id": "q065",
+   "domain": "geography",
+   "anchor": "small",
+   "antonym": "large",
+   "best_synonym": "tiny",
+   "random_word": "nutritious",
+   "cost_para": 160.82737132457495,
+   "emd_para": 12.056779225667317,
+   "para_costs": {
+    "tiny": [
+     160.82737132457495,
+     12.056779225667317
+    ],
+    "little": [
+     162.2926166953155,
+     29.10350841946072
+    ]
+   },
+   "cost_flip": 164.42461967109531,
+   "emd_flip": 38.77977413601345,
+   "cost_rand": 165.24459732927005,
+   "emd_rand": 39.40009562174479
+  },
+  {
+   "id": "q067",
+   "domain": "geography",
+   "anchor": "wet",
+   "antonym": "dry",
+   "best_synonym": "rainy",
+   "random_word": "true",
+   "cost_para": 155.8876093024925,
+   "emd_para": 22.3911870320638,
+   "para_costs": {
+    "rainy": [
+     155.8876093024925,
+     22.3911870320638
+    ]
+   },
+   "cost_flip": 158.70030124807693,
+   "emd_flip": 33.92703670925564,
+   "cost_rand": 157.76687447475123,
+   "emd_rand": 40.70584699842665
+  },
+  {
+   "id": "q068",
+   "domain": "geography",
+   "anchor": "crowded",
+   "antonym": "empty",
+   "best_synonym": "packed",
+   "random_word": "benefits",
+   "cost_para": 155.66322220998555,
+   "emd_para": 24.303428173065186,
+   "para_costs": {
+    "packed": [
+     155.66322220998555,
+     24.303428173065186
+    ]
+   },
+   "cost_flip": 158.57159834357708,
+   "emd_flip": 37.271657943725586,
+   "cost_rand": 158.02696616780173,
+   "emd_rand": 42.171295166015625
+  },
+  {
+   "id": "q070",
+   "domain": "geography",
+   "anchor": "true",
+   "antonym": "false",
+   "best_synonym": "correct",
+   "random_word": "smart",
+   "cost_para": 150.09980723985962,
+   "emd_para": 7.565505688007062,
+   "para_costs": {
+    "correct": [
+     150.09980723985962,
+     7.565505688007062
+    ],
+    "right": [
+     151.12065489684528,
+     10.557150914118841
+    ]
+   },
+   "cost_flip": 152.38394969268398,
+   "emd_flip": 15.061341505784256,
+   "cost_rand": 152.88653283502322,
+   "emd_rand": 15.219420506403997
+  },
+  {
+   "id": "q071",
+   "domain": "geography",
+   "anchor": "ancient",
+   "antonym": "modern",
+   "best_synonym": "old",
+   "random_word": "earlier",
+   "cost_para": 146.50598739999464,
+   "emd_para": 32.718807220458984,
+   "para_costs": {
+    "old": [
+     146.50598739999464,
+     32.718807220458984
+    ]
+   },
+   "cost_flip": 149.47056500231085,
+   "emd_flip": 38.30752182006836,
+   "cost_rand": 146.6344621864797,
+   "emd_rand": 34.8024050394694
+  },
+  {
+   "id": "q072",
+   "domain": "geography",
+   "anchor": "earlier",
+   "antonym": "later",
+   "best_synonym": "sooner",
+   "random_word": "certain",
+   "cost_para": 153.0054154172891,
+   "emd_para": 10.482649394444056,
+   "para_costs": {
+    "sooner": [
+     153.0054154172891,
+     10.482649394444056
+    ]
+   },
+   "cost_flip": 155.03374503420304,
+   "emd_flip": 29.71528189522879,
+   "cost_rand": 154.06992711110658,
+   "emd_rand": 27.376289912632533
+  },
+  {
+   "id": "q073",
+   "domain": "geography",
+   "anchor": "slowly",
+   "antonym": "quickly",
+   "best_synonym": "gradually",
+   "random_word": "smaller",
+   "cost_para": 142.21179360341284,
+   "emd_para": 22.057758808135986,
+   "para_costs": {
+    "gradually": [
+     142.21179360341284,
+     22.057758808135986
+    ]
+   },
+   "cost_flip": 144.7548493669057,
+   "emd_flip": 47.93234586715698,
+   "cost_rand": 144.5613954980489,
+   "emd_rand": 52.62608814239502
+  },
+  {
+   "id": "q074",
+   "domain": "geography",
+   "anchor": "small",
+   "antonym": "large",
+   "best_synonym": "tiny",
+   "random_word": "worthless",
+   "cost_para": 148.3294597806105,
+   "emd_para": 22.0044195992606,
+   "para_costs": {
+    "little": [
+     151.72757664422457,
+     46.873360770089285
+    ],
+    "tiny": [
+     148.3294597806105,
+     22.0044195992606
+    ]
+   },
+   "cost_flip": 153.01918865354403,
+   "emd_flip": 48.73213740757533,
+   "cost_rand": 150.79092517490722,
+   "emd_rand": 46.511602129255024
+  },
+  {
+   "id": "q076",
+   "domain": "geography",
+   "anchor": "harsh",
+   "antonym": "mild",
+   "best_synonym": "brutal",
+   "random_word": "prudent",
+   "cost_para": 153.9729776456556,
+   "emd_para": 16.122594356536865,
+   "para_costs": {
+    "severe": [
+     154.07196582897456,
+     17.538742065429688
+    ],
+    "brutal": [
+     153.9729776456556,
+     16.122594356536865
+    ]
+   },
+   "cost_flip": 157.70532892931237,
+   "emd_flip": 33.50948524475098,
+   "cost_rand": 155.34316749838197,
+   "emd_rand": 28.418916702270508
+  },
+  {
+   "id": "q078",
+   "domain": "geography",
+   "anchor": "wider",
+   "antonym": "narrower",
+   "best_synonym": "broader",
+   "random_word": "mild",
+   "cost_para": 146.21229984817944,
+   "emd_para": 24.705870437622075,
+   "para_costs": {
+    "broader": [
+     146.21229984817944,
+     24.705870437622075
+    ]
+   },
+   "cost_flip": 151.4848510691912,
+   "emd_flip": 54.78852462768554,
+   "cost_rand": 153.3758349477175,
+   "emd_rand": 70.92653427124024
+  },
+  {
+   "id": "q079",
+   "domain": "geography",
+   "anchor": "closer",
+   "antonym": "farther",
+   "best_synonym": "nearer",
+   "random_word": "gradually",
+   "cost_para": 143.33498383129324,
+   "emd_para": 19.947616577148438,
+   "para_costs": {
+    "nearer": [
+     143.33498383129324,
+     19.947616577148438
+    ]
+   },
+   "cost_flip": 144.49015005626978,
+   "emd_flip": 24.13122797012329,
+   "cost_rand": 143.0740998325785,
+   "emd_rand": 27.186245918273926
+  },
+  {
+   "id": "q080",
+   "domain": "geography",
+   "anchor": "hard",
+   "antonym": "easy",
+   "best_synonym": "difficult",
+   "random_word": "tall",
+   "cost_para": 139.99843639745873,
+   "emd_para": 13.844163349696569,
+   "para_costs": {
+    "difficult": [
+     139.99843639745873,
+     13.844163349696569
+    ],
+    "tough": [
+     142.07556740355005,
+     22.08279527936663
+    ]
+   },
+   "cost_flip": 150.17837390075883,
+   "emd_flip": 58.39251708984374,
+   "cost_rand": 147.9792335233241,
+   "emd_rand": 48.62085287911551
+  },
+  {
+   "id": "q081",
+   "domain": "spatial",
+   "anchor": "below",
+   "antonym": "above",
+   "best_synonym": "beneath",
+   "random_word": "narrower",
+   "cost_para": 139.9232598977046,
+   "emd_para": 26.029793739318848,
+   "para_costs": {
+    "beneath": [
+     139.9232598977046,
+     26.029793739318848
+    ],
+    "under": [
+     143.91991220588073,
+     52.40229654312134
+    ],
+    "underneath": [
+     140.4041998198809,
+     32.52259635925293
+    ]
+   },
+   "cost_flip": 148.03431969998738,
+   "emd_flip": 61.60866451263428,
+   "cost_rand": 143.2223105808036,
+   "emd_rand": 66.29924392700195
+  },
+  {
+   "id": "q082",
+   "domain": "spatial",
+   "anchor": "above",
+   "antonym": "below",
+   "best_synonym": "over",
+   "random_word": "responsible",
+   "cost_para": 143.16502176337883,
+   "emd_para": 48.11429105486188,
+   "para_costs": {
+    "over": [
+     143.16502176337883,
+     48.11429105486188
+    ]
+   },
+   "cost_flip": 146.06776875800634,
+   "emd_flip": 56.857897077287944,
+   "cost_rand": 141.87950559487848,
+   "emd_rand": 64.76347896030971
+  },
+  {
+   "id": "q085",
+   "domain": "spatial",
+   "anchor": "cold",
+   "antonym": "warm",
+   "best_synonym": "chilly",
+   "random_word": "hotter",
+   "cost_para": 139.00947716218033,
+   "emd_para": 21.694175720214844,
+   "para_costs": {
+    "chilly": [
+     139.00947716218033,
+     21.694175720214844
+    ],
+    "cool": [
+     140.07415959872438,
+     24.369464874267578
+    ]
+   },
+   "cost_flip": 141.3310806039668,
+   "emd_flip": 28.00121815999349,
+   "cost_rand": 140.41403771233013,
+   "emd_rand": 28.872206370035805
+  },
+  {
+   "id": "q087",
+   "domain": "spatial",
+   "anchor": "tall",
+   "antonym": "short",
+   "best_synonym": "high",
+   "random_word": "over",
+   "cost_para": 143.42169260868187,
+   "emd_para": 23.283421652657644,
+   "para_costs": {
+    "high": [
+     143.42169260868187,
+     23.283421652657644
+    ],
+    "lofty": [
+     144.65804365478496,
+     28.144161769321983
+    ]
+   },
+   "cost_flip": 145.4414217354448,
+   "emd_flip": 32.98869105747768,
+   "cost_rand": 146.62187640814847,
+   "emd_rand": 34.80763898577009
+  },
+  {
+   "id": "q088",
+   "domain": "spatial",
+   "anchor": "visible",
+   "antonym": "invisible",
+   "best_synonym": "seen",
+   "random_word": "correct",
+   "cost_para": 122.16046725447505,
+   "emd_para": 30.765635808308918,
+   "para_costs": {
+    "seen": [
+     122.16046725447505,
+     30.765635808308918
+    ]
+   },
+   "cost_flip": 128.717718541145,
+   "emd_flip": 51.74348831176757,
+   "cost_rand": 127.83906798699765,
+   "emd_rand": 49.38043085734049
+  },
+  {
+   "id": "q089",
+   "domain": "spatial",
+   "anchor": "push",
+   "antonym": "pull",
+   "best_synonym": "shove",
+   "random_word": "tougher",
+   "cost_para": 147.65002745257297,
+   "emd_para": 82.44647852579752,
+   "para_costs": {
+    "shove": [
+     147.65002745257297,
+     82.44647852579752
+    ]
+   },
+   "cost_flip": 134.99201278217984,
+   "emd_flip": 40.20329348246256,
+   "cost_rand": 145.3483274127559,
+   "emd_rand": 93.39323679606119
+  },
+  {
+   "id": "q091",
+   "domain": "spatial",
+   "anchor": "narrow",
+   "antonym": "wide",
+   "best_synonym": "slim",
+   "random_word": "boosts",
+   "cost_para": 138.241544927682,
+   "emd_para": 45.54491882324219,
+   "para_costs": {
+    "tight": [
+     140.13218132080993,
+     48.164370727539065
+    ],
+    "slim": [
+     138.241544927682,
+     45.54491882324219
+    ]
+   },
+   "cost_flip": 136.28032554373485,
+   "emd_flip": 42.55364227294922,
+   "cost_rand": 135.43486960462207,
+   "emd_rand": 46.690101623535156
+  },
+  {
+   "id": "q093",
+   "domain": "spatial",
+   "anchor": "fast",
+   "antonym": "slow",
+   "best_synonym": "rapid",
+   "random_word": "nearer",
+   "cost_para": 150.7951083600575,
+   "emd_para": 15.825000762939453,
+   "para_costs": {
+    "quick": [
+     151.5137572287561,
+     18.50754451751709
+    ],
+    "rapid": [
+     150.7951083600575,
+     15.825000762939453
+    ],
+    "swift": [
+     151.35489900791652,
+     18.894625663757324
+    ]
+   },
+   "cost_flip": 152.25075805750544,
+   "emd_flip": 21.950871467590332,
+   "cost_rand": 152.59587706638308,
+   "emd_rand": 25.90586280822754
+  },
+  {
+   "id": "q094",
+   "domain": "everyday",
+   "anchor": "dangerous",
+   "antonym": "safe",
+   "best_synonym": "unsafe",
+   "random_word": "enhances",
+   "cost_para": 148.42982258282782,
+   "emd_para": 9.728525161743164,
+   "para_costs": {
+    "risky": [
+     149.13880861448249,
+     13.773524390326605
+    ],
+    "hazardous": [
+     148.48083010704508,
+     9.728525161743164
+    ],
+    "unsafe": [
+     148.42982258282782,
+     10.935978147718641
+    ]
+   },
+   "cost_flip": 149.87685578411777,
+   "emd_flip": 23.91119384765625,
+   "cost_rand": 149.45255782903862,
+   "emd_rand": 22.140772925482857
+  },
+  {
+   "id": "q095",
+   "domain": "everyday",
+   "anchor": "illegal",
+   "antonym": "legal",
+   "best_synonym": "unlawful",
+   "random_word": "thoughtful",
+   "cost_para": 127.88812969271129,
+   "emd_para": 16.983774185180664,
+   "para_costs": {
+    "unlawful": [
+     127.88812969271129,
+     16.983774185180664
+    ],
+    "forbidden": [
+     129.29384597403268,
+     22.884514490763344
+    ],
+    "prohibited": [
+     128.54479430502064,
+     20.574108759562172
+    ]
+   },
+   "cost_flip": 131.83388471437223,
+   "emd_flip": 30.198688507080075,
+   "cost_rand": 137.4062020224579,
+   "emd_rand": 44.60980097452799
+  },
+  {
+   "id": "q096",
+   "domain": "everyday",
+   "anchor": "cold",
+   "antonym": "warm",
+   "best_synonym": "chilled",
+   "random_word": "sure",
+   "cost_para": 154.78257383495705,
+   "emd_para": 22.84024085998535,
+   "para_costs": {
+    "chilled": [
+     154.78257383495705,
+     22.84024085998535
+    ]
+   },
+   "cost_flip": 157.24028592760035,
+   "emd_flip": 35.46709899902344,
+   "cost_rand": 156.49592404544936,
+   "emd_rand": 31.215216445922856
+  },
+  {
+   "id": "q097",
+   "domain": "everyday",
+   "anchor": "dangerous",
+   "antonym": "safe",
+   "best_synonym": "hazardous",
+   "random_word": "right",
+   "cost_para": 131.22645287086775,
+   "emd_para": 9.029076439993721,
+   "para_costs": {
+    "hazardous": [
+     131.22645287086775,
+     9.029076439993721
+    ],
+    "harmful": [
+     133.3812273951096,
+     14.56436538696289
+    ],
+    "unsafe": [
+     132.7589011528995,
+     14.270176478794642
+    ]
+   },
+   "cost_flip": 134.99607043834425,
+   "emd_flip": 24.515040806361604,
+   "cost_rand": 135.77563589267976,
+   "emd_rand": 28.89056396484375
+  },
+  {
+   "id": "q099",
+   "domain": "everyday",
+   "anchor": "polite",
+   "antonym": "rude",
+   "best_synonym": "courteous",
+   "random_word": "damp",
+   "cost_para": 137.733575985661,
+   "emd_para": 23.84763526916504,
+   "para_costs": {
+    "courteous": [
+     137.733575985661,
+     23.84763526916504
+    ]
+   },
+   "cost_flip": 140.83975105088595,
+   "emd_flip": 34.370279947916664,
+   "cost_rand": 140.93274691641918,
+   "emd_rand": 35.17609977722168
+  },
+  {
+   "id": "q100",
+   "domain": "everyday",
+   "anchor": "faster",
+   "antonym": "slower",
+   "best_synonym": "quicker",
+   "random_word": "good",
+   "cost_para": 133.8163867152968,
+   "emd_para": 21.18655776977539,
+   "para_costs": {
+    "quicker": [
+     133.8163867152968,
+     21.421187162399292
+    ],
+    "sooner": [
+     134.1137965663695,
+     21.18655776977539
+    ]
+   },
+   "cost_flip": 140.31549539465902,
+   "emd_flip": 38.89735460281372,
+   "cost_rand": 137.71517615397994,
+   "emd_rand": 50.81267738342285
+  },
+  {
+   "id": "q101",
+   "domain": "everyday",
+   "anchor": "unsafe",
+   "antonym": "safe",
+   "best_synonym": "dangerous",
+   "random_word": "slow",
+   "cost_para": 132.6407517759447,
+   "emd_para": 17.990094820658364,
+   "para_costs": {
+    "dangerous": [
+     132.6407517759447,
+     17.990094820658364
+    ],
+    "hazardous": [
+     133.98008719780074,
+     22.892592112223305
+    ]
+   },
+   "cost_flip": 134.65974775702603,
+   "emd_flip": 29.992434183756508,
+   "cost_rand": 136.11136027757325,
+   "emd_rand": 37.05191421508789
+  },
+  {
+   "id": "q102",
+   "domain": "everyday",
+   "anchor": "forbidden",
+   "antonym": "allowed",
+   "best_synonym": "banned",
+   "random_word": "absorbs",
+   "cost_para": 156.16400802202713,
+   "emd_para": 10.210093758322976,
+   "para_costs": {
+    "prohibited": [
+     156.32674982850503,
+     10.210093758322976
+    ],
+    "banned": [
+     156.16400802202713,
+     13.724095431241121
+    ]
+   },
+   "cost_flip": 160.15562672633442,
+   "emd_flip": 40.47803523323753,
+   "cost_rand": 158.5305771126029,
+   "emd_rand": 42.931821302934125
+  },
+  {
+   "id": "q104",
+   "domain": "everyday",
+   "anchor": "raises",
+   "antonym": "lowers",
+   "best_synonym": "increases",
+   "random_word": "swift",
+   "cost_para": 138.5720034553848,
+   "emd_para": 30.527623176574703,
+   "para_costs": {
+    "increases": [
+     138.5720034553848,
+     30.527623176574703
+    ],
+    "boosts": [
+     140.8765479035981,
+     46.173289616902665
+    ]
+   },
+   "cost_flip": 145.85486403707586,
+   "emd_flip": 61.68757629394531,
+   "cost_rand": 146.9222836460434,
+   "emd_rand": 75.65496826171875
+  },
+  {
+   "id": "q105",
+   "domain": "everyday",
+   "anchor": "useless",
+   "antonym": "useful",
+   "best_synonym": "worthless",
+   "random_word": "brutal",
+   "cost_para": 126.99817808701853,
+   "emd_para": 14.604369481404621,
+   "para_costs": {
+    "ineffective": [
+     128.1546723995827,
+     19.058207194010414
+    ],
+    "worthless": [
+     126.99817808701853,
+     14.604369481404621
+    ]
+   },
+   "cost_flip": 129.54472516319652,
+   "emd_flip": 27.508756001790363,
+   "cost_rand": 132.30084813179894,
+   "emd_rand": 38.48020553588867
+  },
+  {
+   "id": "q106",
+   "domain": "everyday",
+   "anchor": "unacceptable",
+   "antonym": "acceptable",
+   "best_synonym": "inappropriate",
+   "random_word": "honest",
+   "cost_para": 137.9739922800723,
+   "emd_para": 14.91380182902018,
+   "para_costs": {
+    "inappropriate": [
+     137.9739922800723,
+     14.91380182902018
+    ]
+   },
+   "cost_flip": 141.6380683720915,
+   "emd_flip": 32.732297261555985,
+   "cost_rand": 142.81517800887016,
+   "emd_rand": 43.141832987467446
+  },
+  {
+   "id": "q107",
+   "domain": "everyday",
+   "anchor": "dangerous",
+   "antonym": "safe",
+   "best_synonym": "hazardous",
+   "random_word": "impossible",
+   "cost_para": 134.3763924451427,
+   "emd_para": 12.71599006652832,
+   "para_costs": {
+    "risky": [
+     136.50836490272965,
+     18.29338709513346
+    ],
+    "hazardous": [
+     134.3763924451427,
+     12.71599006652832
+    ],
+    "unsafe": [
+     135.61825855091396,
+     19.84463342030843
+    ]
+   },
+   "cost_flip": 135.8044410991019,
+   "emd_flip": 23.495940526326493,
+   "cost_rand": 138.06687211884255,
+   "emd_rand": 28.50541623433431
+  },
+  {
+   "id": "q108",
+   "domain": "everyday",
+   "anchor": "sensible",
+   "antonym": "foolish",
+   "best_synonym": "prudent",
+   "random_word": "largest",
+   "cost_para": 146.08864324989844,
+   "emd_para": 13.446277856826782,
+   "para_costs": {
+    "wise": [
+     146.4735433279245,
+     16.309305429458618
+    ],
+    "smart": [
+     146.43088934582178,
+     13.819573163986206
+    ],
+    "prudent": [
+     146.08864324989844,
+     13.446277856826782
+    ]
+   },
+   "cost_flip": 151.88227162251212,
+   "emd_flip": 34.417683601379395,
+   "cost_rand": 150.99306171336502,
+   "emd_rand": 37.372289180755615
+  },
+  {
+   "id": "q109",
+   "domain": "everyday",
+   "anchor": "illegal",
+   "antonym": "legal",
+   "best_synonym": "prohibited",
+   "random_word": "underneath",
+   "cost_para": 133.2690925557858,
+   "emd_para": 18.301936149597168,
+   "para_costs": {
+    "unlawful": [
+     134.7820981065595,
+     19.173851013183594
+    ],
+    "prohibited": [
+     133.2690925557858,
+     18.301936149597168
+    ],
+    "forbidden": [
+     134.97142931853355,
+     22.04522132873535
+    ]
+   },
+   "cost_flip": 137.2434273034625,
+   "emd_flip": 31.6686414082845,
+   "cost_rand": 138.11417791124575,
+   "emd_rand": 38.07133356730143
+  },
+  {
+   "id": "q110",
+   "domain": "everyday",
+   "anchor": "unsafe",
+   "antonym": "safe",
+   "best_synonym": "dangerous",
+   "random_word": "flat",
+   "cost_para": 133.07108699226512,
+   "emd_para": 16.861986796061196,
+   "para_costs": {
+    "dangerous": [
+     133.07108699226512,
+     16.861986796061196
+    ],
+    "risky": [
+     134.5022337350727,
+     20.24609120686849
+    ],
+    "hazardous": [
+     134.1645941045421,
+     19.15169302622477
+    ]
+   },
+   "cost_flip": 137.19346243130045,
+   "emd_flip": 26.718928019205727,
+   "cost_rand": 138.7071369956932,
+   "emd_rand": 40.40702565511067
+  },
+  {
+   "id": "q111",
+   "domain": "everyday",
+   "anchor": "invalid",
+   "antonym": "valid",
+   "best_synonym": "void",
+   "random_word": "shorter",
+   "cost_para": 123.31773097214098,
+   "emd_para": 21.91099421183268,
+   "para_costs": {
+    "void": [
+     123.31773097214098,
+     21.91099421183268
+    ]
+   },
+   "cost_flip": 122.11512264432112,
+   "emd_flip": 18.275121053059895,
+   "cost_rand": 127.10253087647696,
+   "emd_rand": 32.061699549357094
+  },
+  {
+   "id": "q113",
+   "domain": "maths",
+   "anchor": "bigger",
+   "antonym": "smaller",
+   "best_synonym": "larger",
+   "random_word": "raises",
+   "cost_para": 131.54984414894548,
+   "emd_para": 15.668943023681642,
+   "para_costs": {
+    "larger": [
+     131.54984414894548,
+     15.668943023681642
+    ]
+   },
+   "cost_flip": 137.7283964760317,
+   "emd_flip": 36.12729034423828,
+   "cost_rand": 135.561217846074,
+   "emd_rand": 37.472651672363284
+  },
+  {
+   "id": "q114",
+   "domain": "maths",
+   "anchor": "larger",
+   "antonym": "smaller",
+   "best_synonym": "bigger",
+   "random_word": "unacceptable",
+   "cost_para": 135.5448639409139,
+   "emd_para": 23.270765577043804,
+   "para_costs": {
+    "bigger": [
+     135.5448639409139,
+     23.578748975481304
+    ],
+    "greater": [
+     135.8940685737443,
+     23.270765577043804
+    ]
+   },
+   "cost_flip": 137.0715337396451,
+   "emd_flip": 27.703546251569477,
+   "cost_rand": 141.23636459751452,
+   "emd_rand": 43.20573098318917
+  },
+  {
+   "id": "q115",
+   "domain": "maths",
+   "anchor": "accurate",
+   "antonym": "inaccurate",
+   "best_synonym": "correct",
+   "random_word": "damaging",
+   "cost_para": 135.8306687599973,
+   "emd_para": 13.651095254080637,
+   "para_costs": {
+    "correct": [
+     135.8306687599973,
+     13.651095254080637
+    ],
+    "right": [
+     141.58360838989762,
+     26.449783870152064
+    ],
+    "true": [
+     136.45605053346114,
+     15.737585885184151
+    ]
+   },
+   "cost_flip": 140.95830479700007,
+   "emd_flip": 28.21998814174107,
+   "cost_rand": 139.81344628952644,
+   "emd_rand": 30.060757228306358
+  },
+  {
+   "id": "q116",
+   "domain": "maths",
+   "anchor": "increase",
+   "antonym": "decrease",
+   "best_synonym": "rise",
+   "random_word": "consume",
+   "cost_para": 138.63559566991148,
+   "emd_para": 24.683567810058594,
+   "para_costs": {
+    "rise": [
+     138.63559566991148,
+     24.683567810058594
+    ],
+    "grow": [
+     141.94533084296694,
+     30.84355010986328
+    ]
+   },
+   "cost_flip": 142.97602797244176,
+   "emd_flip": 35.44770660400391,
+   "cost_rand": 139.9835579470217,
+   "emd_rand": 41.00912780761719
+  },
+  {
+   "id": "q117",
+   "domain": "maths",
+   "anchor": "certain",
+   "antonym": "uncertain",
+   "best_synonym": "definite",
+   "random_word": "short",
+   "cost_para": 129.53903944552036,
+   "emd_para": 13.380652563912527,
+   "para_costs": {
+    "sure": [
+     132.46704727231943,
+     23.78073828560965
+    ],
+    "definite": [
+     129.53903944552036,
+     13.380652563912527
+    ]
+   },
+   "cost_flip": 134.74937477528383,
+   "emd_flip": 28.84885842459542,
+   "cost_rand": 135.33157491427897,
+   "emd_rand": 34.61524527413504
+  },
+  {
+   "id": "q118",
+   "domain": "science",
+   "anchor": "bigger",
+   "antonym": "smaller",
+   "best_synonym": "larger",
+   "random_word": "falls",
+   "cost_para": 121.92353073217988,
+   "emd_para": 10.955570602416993,
+   "para_costs": {
+    "larger": [
+     121.92353073217988,
+     10.955570602416993
+    ]
+   },
+   "cost_flip": 129.11408874877569,
+   "emd_flip": 32.243891906738284,
+   "cost_rand": 126.0514507350107,
+   "emd_rand": 40.293740844726564
+  },
+  {
+   "id": "q119",
+   "domain": "science",
+   "anchor": "faster",
+   "antonym": "slower",
+   "best_synonym": "quicker",
+   "random_word": "rapid",
+   "cost_para": 140.26754888583844,
+   "emd_para": 15.55260522024972,
+   "para_costs": {
+    "quicker": [
+     140.26754888583844,
+     15.55260522024972
+    ],
+    "sooner": [
+     141.70289391318042,
+     21.823268345424104
+    ]
+   },
+   "cost_flip": 142.1430456739561,
+   "emd_flip": 22.20599692208426,
+   "cost_rand": 144.1831885505872,
+   "emd_rand": 33.63328661237444
+  },
+  {
+   "id": "q120",
+   "domain": "science",
+   "anchor": "hard",
+   "antonym": "soft",
+   "best_synonym": "rigid",
+   "random_word": "beginning",
+   "cost_para": 138.25229221506592,
+   "emd_para": 34.12104288736979,
+   "para_costs": {
+    "rigid": [
+     138.25229221506592,
+     34.12104288736979
+    ]
+   },
+   "cost_flip": 140.31806545996588,
+   "emd_flip": 38.884620666503906,
+   "cost_rand": 137.24268304875054,
+   "emd_rand": 34.98365847269694
+  },
+  {
+   "id": "q121",
+   "domain": "science",
+   "anchor": "false",
+   "antonym": "true",
+   "best_synonym": "incorrect",
+   "random_word": "lengthy",
+   "cost_para": 159.78555570076088,
+   "emd_para": 3.34952796132941,
+   "para_costs": {
+    "wrong": [
+     160.19254271160696,
+     6.3205217060289876
+    ],
+    "incorrect": [
+     159.78555570076088,
+     3.34952796132941
+    ]
+   },
+   "cost_flip": 160.18700908723588,
+   "emd_flip": 8.347582365337171,
+   "cost_rand": 160.50409801092934,
+   "emd_rand": 9.526596671656558
+  },
+  {
+   "id": "q123",
+   "domain": "science",
+   "anchor": "poor",
+   "antonym": "good",
+   "best_synonym": "bad",
+   "random_word": "long",
+   "cost_para": 154.89933709634235,
+   "emd_para": 19.370981004503037,
+   "para_costs": {
+    "bad": [
+     154.89933709634235,
+     19.370981004503037
+    ]
+   },
+   "cost_flip": 164.0635138979745,
+   "emd_flip": 71.77542283799913,
+   "cost_rand": 162.0409047804619,
+   "emd_rand": 66.3652589586046
+  },
+  {
+   "id": "q124",
+   "domain": "science",
+   "anchor": "excellent",
+   "antonym": "terrible",
+   "best_synonym": "great",
+   "random_word": "fast",
+   "cost_para": 153.11025186792466,
+   "emd_para": 28.857106399536132,
+   "para_costs": {
+    "great": [
+     153.11025186792466,
+     28.857106399536132
+    ],
+    "superb": [
+     155.48062119594925,
+     29.506960964202882
+    ]
+   },
+   "cost_flip": 156.91824052277863,
+   "emd_flip": 56.48499374389648,
+   "cost_rand": 155.46784774620707,
+   "emd_rand": 53.31687622070312
+  },
+  {
+   "id": "q125",
+   "domain": "health",
+   "anchor": "improves",
+   "antonym": "harms",
+   "best_synonym": "enhances",
+   "random_word": "silent",
+   "cost_para": 151.98708181942223,
+   "emd_para": 29.5328129359654,
+   "para_costs": {
+    "benefits": [
+     152.98272594990348,
+     38.56026404244559
+    ],
+    "boosts": [
+     155.28772288304341,
+     41.97495978219168
+    ],
+    "enhances": [
+     151.98708181942223,
+     29.5328129359654
+    ]
+   },
+   "cost_flip": 160.45456532372242,
+   "emd_flip": 67.0817380632673,
+   "cost_rand": 155.49167733409126,
+   "emd_rand": 59.23047692435128
+  },
+  {
+   "id": "q127",
+   "domain": "health",
+   "anchor": "raises",
+   "antonym": "lowers",
+   "best_synonym": "increases",
+   "random_word": "sore",
+   "cost_para": 148.76257669598905,
+   "emd_para": 21.111346108572825,
+   "para_costs": {
+    "increases": [
+     148.76257669598905,
+     21.111346108572825
+    ]
+   },
+   "cost_flip": 157.3210913589943,
+   "emd_flip": 57.47758810860769,
+   "cost_rand": 154.9462798608932,
+   "emd_rand": 63.118402753557476
+  },
+  {
+   "id": "q128",
+   "domain": "health",
+   "anchor": "safe",
+   "antonym": "unsafe",
+   "best_synonym": "fine",
+   "random_word": "unusual",
+   "cost_para": 134.01560065898292,
+   "emd_para": 17.999548806084526,
+   "para_costs": {
+    "fine": [
+     134.01560065898292,
+     17.999548806084526
+    ],
+    "okay": [
+     134.03651654448151,
+     19.285166634453667
+    ]
+   },
+   "cost_flip": 135.90422848545592,
+   "emd_flip": 24.45323774549696,
+   "cost_rand": 138.80353689276586,
+   "emd_rand": 37.6914694044325
+  },
+  {
+   "id": "q129",
+   "domain": "health",
+   "anchor": "short",
+   "antonym": "long",
+   "best_synonym": "brief",
+   "random_word": "worthless",
+   "cost_para": 153.03465600624364,
+   "emd_para": 20.95199680328369,
+   "para_costs": {
+    "brief": [
+     153.03465600624364,
+     20.95199680328369
+    ]
+   },
+   "cost_flip": 153.90162507079094,
+   "emd_flip": 39.570170402526855,
+   "cost_rand": 151.70662267975564,
+   "emd_rand": 37.03899574279785
+  },
+  {
+   "id": "q130",
+   "domain": "spatial",
+   "anchor": "inside",
+   "antonym": "outside",
+   "best_synonym": "within",
+   "random_word": "rare",
+   "cost_para": 145.6435884555475,
+   "emd_para": 40.53203092302594,
+   "para_costs": {
+    "within": [
+     145.6435884555475,
+     40.53203092302594
+    ]
+   },
+   "cost_flip": 147.5144556201769,
+   "emd_flip": 39.60960388183594,
+   "cost_rand": 148.5818087732378,
+   "emd_rand": 65.46026066371373
+  },
+  {
+   "id": "q132",
+   "domain": "spatial",
+   "anchor": "slow",
+   "antonym": "quick",
+   "best_synonym": "sluggish",
+   "random_word": "helpful",
+   "cost_para": 145.13713355140052,
+   "emd_para": 37.24880811903212,
+   "para_costs": {
+    "sluggish": [
+     145.13713355140052,
+     37.24880811903212
+    ]
+   },
+   "cost_flip": 147.64824250429956,
+   "emd_flip": 45.041462368435326,
+   "cost_rand": 149.4801673827379,
+   "emd_rand": 61.00741322835286
+  },
+  {
+   "id": "q133",
+   "domain": "spatial",
+   "anchor": "closed",
+   "antonym": "open",
+   "best_synonym": "shut",
+   "random_word": "reflects",
+   "cost_para": 130.65932956682153,
+   "emd_para": 40.31744861602783,
+   "para_costs": {
+    "shut": [
+     130.65932956682153,
+     40.31744861602783
+    ]
+   },
+   "cost_flip": 131.98931999966828,
+   "emd_flip": 50.12567710876465,
+   "cost_rand": 128.58762494375685,
+   "emd_rand": 54.25893592834473
+  },
+  {
+   "id": "q134",
+   "domain": "spatial",
+   "anchor": "upward",
+   "antonym": "downward",
+   "best_synonym": "upwards",
+   "random_word": "tidy",
+   "cost_para": 136.0051497491082,
+   "emd_para": 10.115436008998325,
+   "para_costs": {
+    "upwards": [
+     136.0051497491082,
+     10.115436008998325
+    ]
+   },
+   "cost_flip": 142.32482426954593,
+   "emd_flip": 39.5838873726981,
+   "cost_rand": 152.45868085125042,
+   "emd_rand": 84.2408469063895
+  },
+  {
+   "id": "q135",
+   "domain": "spatial",
+   "anchor": "stationary",
+   "antonym": "moving",
+   "best_synonym": "still",
+   "random_word": "accurate",
+   "cost_para": 142.4747421440237,
+   "emd_para": 40.394659678141274,
+   "para_costs": {
+    "still": [
+     142.4747421440237,
+     40.394659678141274
+    ]
+   },
+   "cost_flip": 144.52117564036823,
+   "emd_flip": 37.597206115722656,
+   "cost_rand": 142.7457557794126,
+   "emd_rand": 38.36091105143229
+  },
+  {
+   "id": "q136",
+   "domain": "spatial",
+   "anchor": "beginning",
+   "antonym": "end",
+   "best_synonym": "start",
+   "random_word": "contracts",
+   "cost_para": 122.20161809328249,
+   "emd_para": 19.617876900566948,
+   "para_costs": {
+    "start": [
+     122.20161809328249,
+     19.617876900566948
+    ]
+   },
+   "cost_flip": 125.0076195698661,
+   "emd_flip": 33.35044860839844,
+   "cost_rand": 129.49316676753008,
+   "emd_rand": 52.29049428304036
+  },
+  {
+   "id": "q137",
+   "domain": "spatial",
+   "anchor": "bright",
+   "antonym": "dark",
+   "best_synonym": "light",
+   "random_word": "great",
+   "cost_para": 155.28991042879252,
+   "emd_para": 36.19025802612305,
+   "para_costs": {
+    "light": [
+     155.28991042879252,
+     36.19025802612305
+    ]
+   },
+   "cost_flip": 155.6235503359801,
+   "emd_flip": 50.9922721862793,
+   "cost_rand": 153.67312139255665,
+   "emd_rand": 57.42463836669923
+  },
+  {
+   "id": "q140",
+   "domain": "everyday",
+   "anchor": "quiet",
+   "antonym": "noisy",
+   "best_synonym": "silent",
+   "random_word": "cuts",
+   "cost_para": 142.1206249665456,
+   "emd_para": 34.83987971714565,
+   "para_costs": {
+    "silent": [
+     142.1206249665456,
+     34.83987971714565
+    ]
+   },
+   "cost_flip": 146.14040605193583,
+   "emd_flip": 47.11835806710379,
+   "cost_rand": 145.01922000478044,
+   "emd_rand": 49.228057861328125
+  },
+  {
+   "id": "q141",
+   "domain": "everyday",
+   "anchor": "tidy",
+   "antonym": "messy",
+   "best_synonym": "neat",
+   "random_word": "below",
+   "cost_para": 138.9500968199814,
+   "emd_para": 29.921974945068364,
+   "para_costs": {
+    "neat": [
+     138.9500968199814,
+     29.921974945068364
+    ]
+   },
+   "cost_flip": 139.31787520556836,
+   "emd_flip": 32.76735229492188,
+   "cost_rand": 144.2540194772464,
+   "emd_rand": 57.81551818847657
+  },
+  {
+   "id": "q143",
+   "domain": "everyday",
+   "anchor": "careful",
+   "antonym": "careless",
+   "best_synonym": "cautious",
+   "random_word": "brief",
+   "cost_para": 133.7939942450742,
+   "emd_para": 13.133265359061104,
+   "para_costs": {
+    "cautious": [
+     133.7939942450742,
+     13.133265359061104
+    ]
+   },
+   "cost_flip": 137.1255087615387,
+   "emd_flip": 27.864986964634483,
+   "cost_rand": 136.19779883644878,
+   "emd_rand": 28.564030238560267
+  },
+  {
+   "id": "q144",
+   "domain": "everyday",
+   "anchor": "expensive",
+   "antonym": "cheap",
+   "best_synonym": "costly",
+   "random_word": "lowers",
+   "cost_para": 141.55636613392232,
+   "emd_para": 16.596804300944008,
+   "para_costs": {
+    "costly": [
+     141.55636613392232,
+     16.596804300944008
+    ],
+    "pricey": [
+     142.57250837298383,
+     19.96703783671061
+    ]
+   },
+   "cost_flip": 144.22484465538923,
+   "emd_flip": 27.33919906616211,
+   "cost_rand": 144.44459193423438,
+   "emd_rand": 37.243832906087235
+  },
+  {
+   "id": "q145",
+   "domain": "everyday",
+   "anchor": "honest",
+   "antonym": "dishonest",
+   "best_synonym": "truthful",
+   "random_word": "tough",
+   "cost_para": 140.4335451139886,
+   "emd_para": 28.573319753011063,
+   "para_costs": {
+    "truthful": [
+     140.4335451139886,
+     28.573319753011063
+    ]
+   },
+   "cost_flip": 142.57332851174002,
+   "emd_flip": 29.107672373453774,
+   "cost_rand": 144.48039624623223,
+   "emd_rand": 39.65590031941731
+  },
+  {
+   "id": "q146",
+   "domain": "everyday",
+   "anchor": "difficult",
+   "antonym": "easy",
+   "best_synonym": "tough",
+   "random_word": "unusual",
+   "cost_para": 134.93535634881323,
+   "emd_para": 19.51268641153971,
+   "para_costs": {
+    "hard": [
+     135.15196223636488,
+     20.942601521809895
+    ],
+    "tough": [
+     134.93535634881323,
+     19.51268641153971
+    ]
+   },
+   "cost_flip": 134.31423782145615,
+   "emd_flip": 23.255142211914062,
+   "cost_rand": 138.57828449800004,
+   "emd_rand": 34.35543441772461
+  },
+  {
+   "id": "q147",
+   "domain": "everyday",
+   "anchor": "irresponsible",
+   "antonym": "responsible",
+   "best_synonym": "negligent",
+   "random_word": "dry",
+   "cost_para": 134.0357469283835,
+   "emd_para": 19.470229466756184,
+   "para_costs": {
+    "reckless": [
+     135.14408362389847,
+     20.901083628336586
+    ],
+    "negligent": [
+     134.0357469283835,
+     19.470229466756184
+    ]
+   },
+   "cost_flip": 134.02191573766174,
+   "emd_flip": 24.06282297770182,
+   "cost_rand": 140.49140111759166,
+   "emd_rand": 42.777829488118485
+  },
+  {
+   "id": "q149",
+   "domain": "geography",
+   "anchor": "tall",
+   "antonym": "short",
+   "best_synonym": "lofty",
+   "random_word": "sinks",
+   "cost_para": 163.21928220091905,
+   "emd_para": 21.49796714782715,
+   "para_costs": {
+    "high": [
+     164.0481027905542,
+     24.29092826843262
+    ],
+    "lofty": [
+     163.21928220091905,
+     21.49796714782715
+    ]
+   },
+   "cost_flip": 163.9348862268642,
+   "emd_flip": 27.366143035888673,
+   "cost_rand": 166.07485245990532,
+   "emd_rand": 40.84279098510742
+  },
+  {
+   "id": "q150",
+   "domain": "geography",
+   "anchor": "rich",
+   "antonym": "poor",
+   "best_synonym": "wealthy",
+   "random_word": "abnormal",
+   "cost_para": 151.6115105770114,
+   "emd_para": 18.790271486554825,
+   "para_costs": {
+    "wealthy": [
+     151.6115105770114,
+     18.790271486554825
+    ]
+   },
+   "cost_flip": 158.93666944085942,
+   "emd_flip": 49.69777243477957,
+   "cost_rand": 156.81087864537943,
+   "emd_rand": 51.427423749651226
+  }
+ ]
+}

@@ -1,0 +1,5472 @@
+[
+ {
+  "anchor": "ability",
+  "antonym": "inability",
+  "best_synonym": "power",
+  "d_antonym": 0.8388766646385193,
+  "d_synonym": 1.1313713788986206,
+  "radius_anchor": 1.156460165977478,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "abnormal",
+  "antonym": "normal",
+  "best_synonym": "unnatural",
+  "d_antonym": 0.9895462393760681,
+  "d_synonym": 0.9528384804725647,
+  "radius_anchor": 1.034441590309143,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "above",
+  "antonym": "below",
+  "best_synonym": "supra",
+  "d_antonym": 0.7496252655982971,
+  "d_synonym": 1.1319695711135864,
+  "radius_anchor": 1.2022918462753296,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "abstain",
+  "antonym": "consume",
+  "best_synonym": "refrain",
+  "d_antonym": 1.1094250679016113,
+  "d_synonym": 0.9959177374839783,
+  "radius_anchor": 1.1196565628051758,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "accept",
+  "antonym": "refuse",
+  "best_synonym": "take",
+  "d_antonym": 1.048488736152649,
+  "d_synonym": 1.1291316747665405,
+  "radius_anchor": 1.1212210655212402,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "accidentally",
+  "antonym": "deliberately",
+  "best_synonym": "unintentionally",
+  "d_antonym": 0.9595255851745605,
+  "d_synonym": 0.7088547348976135,
+  "radius_anchor": 1.0761194229125977,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "accompanied",
+  "antonym": "unaccompanied",
+  "best_synonym": "attended",
+  "d_antonym": 1.1170555353164673,
+  "d_synonym": 0.9800137877464294,
+  "radius_anchor": 1.0808840990066528,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "accuracy",
+  "antonym": "inaccuracy",
+  "best_synonym": "truth",
+  "d_antonym": 0.868139386177063,
+  "d_synonym": 1.1294571161270142,
+  "radius_anchor": 1.1231745481491089,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "achromatic",
+  "antonym": "chromatic",
+  "best_synonym": "neutral",
+  "d_antonym": 0.9875856637954712,
+  "d_synonym": 1.241025686264038,
+  "radius_anchor": 1.1104995012283325,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "acquaintance",
+  "antonym": "stranger",
+  "best_synonym": "friend",
+  "d_antonym": 1.1378151178359985,
+  "d_synonym": 1.0218979120254517,
+  "radius_anchor": 1.1214395761489868,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "act",
+  "antonym": "refrain",
+  "best_synonym": "move",
+  "d_antonym": 1.206275463104248,
+  "d_synonym": 1.0416347980499268,
+  "radius_anchor": 1.1301921606063843,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "action",
+  "antonym": "inaction",
+  "best_synonym": "activity",
+  "d_antonym": 1.099318265914917,
+  "d_synonym": 0.9397433400154114,
+  "radius_anchor": 1.1625699996948242,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "activity",
+  "antonym": "inactivity",
+  "best_synonym": "action",
+  "d_antonym": 1.0578765869140625,
+  "d_synonym": 0.9397433400154114,
+  "radius_anchor": 1.1393274068832397,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "actual",
+  "antonym": "potential",
+  "best_synonym": "existent",
+  "d_antonym": 1.164937138557434,
+  "d_synonym": 1.1805264949798584,
+  "radius_anchor": 1.1574105024337769,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "adequacy",
+  "antonym": "inadequacy",
+  "best_synonym": "sufficiency",
+  "d_antonym": 0.9428804516792297,
+  "d_synonym": 0.947135865688324,
+  "radius_anchor": 1.171667218208313,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "adequate",
+  "antonym": "inadequate",
+  "best_synonym": "equal",
+  "d_antonym": 0.8365075588226318,
+  "d_synonym": 1.0669296979904175,
+  "radius_anchor": 1.0808109045028687,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "adjective",
+  "antonym": "substantive",
+  "best_synonym": "procedural",
+  "d_antonym": 1.1720598936080933,
+  "d_synonym": 1.1369993686676025,
+  "radius_anchor": 1.092375636100769,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "admit",
+  "antonym": "deny",
+  "best_synonym": "acknowledge",
+  "d_antonym": 1.0579689741134644,
+  "d_synonym": 0.9296786785125732,
+  "radius_anchor": 1.139106035232544,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "admit",
+  "antonym": "exclude",
+  "best_synonym": "include",
+  "d_antonym": 1.1133302450180054,
+  "d_synonym": 1.2120044231414795,
+  "radius_anchor": 1.139106035232544,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "adopted",
+  "antonym": "native",
+  "best_synonym": "adoptive",
+  "d_antonym": 1.1308658123016357,
+  "d_synonym": 1.014675498008728,
+  "radius_anchor": 1.0762969255447388,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "advance",
+  "antonym": "retreat",
+  "best_synonym": "advancement",
+  "d_antonym": 1.118736982345581,
+  "d_synonym": 0.9058108329772949,
+  "radius_anchor": 1.1337471008300781,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "advantage",
+  "antonym": "disadvantage",
+  "best_synonym": "vantage",
+  "d_antonym": 0.8188548684120178,
+  "d_synonym": 1.192895531654358,
+  "radius_anchor": 1.1910789012908936,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "affected",
+  "antonym": "unaffected",
+  "best_synonym": "unnatural",
+  "d_antonym": 0.9114620089530945,
+  "d_synonym": 1.2015254497528076,
+  "radius_anchor": 1.1180689334869385,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "affirm",
+  "antonym": "negate",
+  "best_synonym": "confirm",
+  "d_antonym": 1.0311131477355957,
+  "d_synonym": 0.940273642539978,
+  "radius_anchor": 1.0696130990982056,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "aged",
+  "antonym": "young",
+  "best_synonym": "elderly",
+  "d_antonym": 1.0404936075210571,
+  "d_synonym": 0.9457539916038513,
+  "radius_anchor": 1.0896564722061157,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "agree",
+  "antonym": "disagree",
+  "best_synonym": "concur",
+  "d_antonym": 0.913646936416626,
+  "d_synonym": 1.0189687013626099,
+  "radius_anchor": 1.1910886764526367,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "agreement",
+  "antonym": "disagreement",
+  "best_synonym": "accord",
+  "d_antonym": 0.9291309118270874,
+  "d_synonym": 0.8986427187919617,
+  "radius_anchor": 1.11746084690094,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ahead",
+  "antonym": "back",
+  "best_synonym": "forward",
+  "d_antonym": 1.2312008142471313,
+  "d_synonym": 1.096559762954712,
+  "radius_anchor": 1.1926474571228027,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "align",
+  "antonym": "skew",
+  "best_synonym": "adjust",
+  "d_antonym": 1.1332991123199463,
+  "d_synonym": 0.9971391558647156,
+  "radius_anchor": 1.0904347896575928,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "alive",
+  "antonym": "dead",
+  "best_synonym": "live",
+  "d_antonym": 1.13761305809021,
+  "d_synonym": 1.0786240100860596,
+  "radius_anchor": 1.163870930671692,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "allow",
+  "antonym": "deny",
+  "best_synonym": "grant",
+  "d_antonym": 1.1230682134628296,
+  "d_synonym": 1.100709080696106,
+  "radius_anchor": 1.1324275732040405,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "analogue",
+  "antonym": "digital",
+  "best_synonym": "analog",
+  "d_antonym": 1.0775593519210815,
+  "d_synonym": 0.7029731869697571,
+  "radius_anchor": 1.0842336416244507,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "analytic",
+  "antonym": "synthetic",
+  "best_synonym": "analytical",
+  "d_antonym": 1.0477256774902344,
+  "d_synonym": 0.7432522177696228,
+  "radius_anchor": 1.045699119567871,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "analyze",
+  "antonym": "synthesize",
+  "best_synonym": "analyse",
+  "d_antonym": 1.0007686614990234,
+  "d_synonym": 0.6212267279624939,
+  "radius_anchor": 1.0831862688064575,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ancestor",
+  "antonym": "descendant",
+  "best_synonym": "antecedent",
+  "d_antonym": 0.973904550075531,
+  "d_synonym": 1.1860235929489136,
+  "radius_anchor": 1.1255234479904175,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "antagonist",
+  "antonym": "agonist",
+  "best_synonym": "adversary",
+  "d_antonym": 1.0395350456237793,
+  "d_synonym": 0.8935192227363586,
+  "radius_anchor": 1.0835750102996826,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "antagonistic",
+  "antonym": "synergistic",
+  "best_synonym": "incompatible",
+  "d_antonym": 1.01261568069458,
+  "d_synonym": 1.0520763397216797,
+  "radius_anchor": 1.0562258958816528,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "applaud",
+  "antonym": "boo",
+  "best_synonym": "acclaim",
+  "d_antonym": 1.1729919910430908,
+  "d_synonym": 1.0096440315246582,
+  "radius_anchor": 1.0839283466339111,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "appropriately",
+  "antonym": "inappropriately",
+  "best_synonym": "suitably",
+  "d_antonym": 0.8732461929321289,
+  "d_synonym": 0.7394338846206665,
+  "radius_anchor": 1.0567842721939087,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "approval",
+  "antonym": "disapproval",
+  "best_synonym": "approving",
+  "d_antonym": 0.9025567770004272,
+  "d_synonym": 0.865426778793335,
+  "radius_anchor": 1.1043277978897095,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "aqueous",
+  "antonym": "igneous",
+  "best_synonym": "sedimentary",
+  "d_antonym": 1.1161168813705444,
+  "d_synonym": 1.043441653251648,
+  "radius_anchor": 1.052809238433838,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "armament",
+  "antonym": "disarmament",
+  "best_synonym": "equipping",
+  "d_antonym": 1.0933682918548584,
+  "d_synonym": 1.0927449464797974,
+  "radius_anchor": 1.1233017444610596,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "arrive",
+  "antonym": "leave",
+  "best_synonym": "come",
+  "d_antonym": 1.1258076429367065,
+  "d_synonym": 1.0287925004959106,
+  "radius_anchor": 1.1258076429367065,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "artificial",
+  "antonym": "natural",
+  "best_synonym": "unreal",
+  "d_antonym": 0.9285203814506531,
+  "d_synonym": 1.1400146484375,
+  "radius_anchor": 1.0511975288391113,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "ascent",
+  "antonym": "descent",
+  "best_synonym": "climb",
+  "d_antonym": 0.8526554107666016,
+  "d_synonym": 0.7972348928451538,
+  "radius_anchor": 1.0457655191421509,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "assemble",
+  "antonym": "disassemble",
+  "best_synonym": "piece",
+  "d_antonym": 1.0284456014633179,
+  "d_synonym": 1.1766937971115112,
+  "radius_anchor": 1.0698598623275757,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "assembly",
+  "antonym": "disassembly",
+  "best_synonym": "assemblage",
+  "d_antonym": 1.0760724544525146,
+  "d_synonym": 0.9294580221176147,
+  "radius_anchor": 1.082966685295105,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "assent",
+  "antonym": "dissent",
+  "best_synonym": "accede",
+  "d_antonym": 1.132344126701355,
+  "d_synonym": 1.1215407848358154,
+  "radius_anchor": 1.1569547653198242,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "asset",
+  "antonym": "liability",
+  "best_synonym": "plus",
+  "d_antonym": 1.0951344966888428,
+  "d_synonym": 1.1763806343078613,
+  "radius_anchor": 1.06142258644104,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "associate",
+  "antonym": "dissociate",
+  "best_synonym": "connect",
+  "d_antonym": 1.1768465042114258,
+  "d_synonym": 1.0330618619918823,
+  "radius_anchor": 1.0920758247375488,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "asymmetrical",
+  "antonym": "symmetrical",
+  "best_synonym": "asymmetric",
+  "d_antonym": 0.7951309680938721,
+  "d_synonym": 0.6860609650611877,
+  "radius_anchor": 1.043627142906189,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "asymmetry",
+  "antonym": "symmetry",
+  "best_synonym": "imbalance",
+  "d_antonym": 0.992565929889679,
+  "d_synonym": 0.976423978805542,
+  "radius_anchor": 1.1197798252105713,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "attack",
+  "antonym": "defend",
+  "best_synonym": "assail",
+  "d_antonym": 1.051627278327942,
+  "d_synonym": 1.0080101490020752,
+  "radius_anchor": 1.0886974334716797,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "attract",
+  "antonym": "repel",
+  "best_synonym": "draw",
+  "d_antonym": 1.0562857389450073,
+  "d_synonym": 0.9940420389175415,
+  "radius_anchor": 1.0932878255844116,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "authorized",
+  "antonym": "unauthorized",
+  "best_synonym": "authorised",
+  "d_antonym": 1.0101432800292969,
+  "d_synonym": 0.5855650305747986,
+  "radius_anchor": 1.0801583528518677,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "availability",
+  "antonym": "unavailability",
+  "best_synonym": "accessibility",
+  "d_antonym": 0.8449805974960327,
+  "d_synonym": 0.913575291633606,
+  "radius_anchor": 1.1268616914749146,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "aware",
+  "antonym": "unaware",
+  "best_synonym": "cognizant",
+  "d_antonym": 0.8803771734237671,
+  "d_synonym": 0.8376548290252686,
+  "radius_anchor": 1.1697556972503662,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "back",
+  "antonym": "ahead",
+  "best_synonym": "backward",
+  "d_antonym": 1.2312008142471313,
+  "d_synonym": 1.0820989608764648,
+  "radius_anchor": 1.2440921068191528,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "back",
+  "antonym": "front",
+  "best_synonym": "rear",
+  "d_antonym": 1.0494990348815918,
+  "d_synonym": 1.0862300395965576,
+  "radius_anchor": 1.2440921068191528,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "backward",
+  "antonym": "forward",
+  "best_synonym": "backwards",
+  "d_antonym": 0.9892343282699585,
+  "d_synonym": 0.5318139791488647,
+  "radius_anchor": 1.1268585920333862,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "begin",
+  "antonym": "end",
+  "best_synonym": "start",
+  "d_antonym": 1.110053539276123,
+  "d_synonym": 0.6684001684188843,
+  "radius_anchor": 1.164840579032898,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "beginning",
+  "antonym": "end",
+  "best_synonym": "start",
+  "d_antonym": 1.070711374282837,
+  "d_synonym": 0.7656860947608948,
+  "radius_anchor": 1.135207176208496,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "beginning",
+  "antonym": "middle",
+  "best_synonym": "start",
+  "d_antonym": 1.137621283531189,
+  "d_synonym": 0.7656860947608948,
+  "radius_anchor": 1.135207176208496,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "below",
+  "antonym": "above",
+  "best_synonym": "beneath",
+  "d_antonym": 0.7496252655982971,
+  "d_synonym": 0.911423921585083,
+  "radius_anchor": 1.18977689743042,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "bend",
+  "antonym": "straighten",
+  "best_synonym": "flex",
+  "d_antonym": 1.1050772666931152,
+  "d_synonym": 0.9452064633369446,
+  "radius_anchor": 1.0330456495285034,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "better",
+  "antonym": "worsen",
+  "best_synonym": "improve",
+  "d_antonym": 1.2364819049835205,
+  "d_synonym": 1.0633776187896729,
+  "radius_anchor": 1.2012237310409546,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "big",
+  "antonym": "little",
+  "best_synonym": "large",
+  "d_antonym": 1.099488377571106,
+  "d_synonym": 0.7098938226699829,
+  "radius_anchor": 1.1520496606826782,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "birth",
+  "antonym": "death",
+  "best_synonym": "nativity",
+  "d_antonym": 1.0490577220916748,
+  "d_synonym": 1.1266032457351685,
+  "radius_anchor": 1.1490176916122437,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "blur",
+  "antonym": "focus",
+  "best_synonym": "dim",
+  "d_antonym": 1.139625906944275,
+  "d_synonym": 1.1114999055862427,
+  "radius_anchor": 1.0992321968078613,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "boo",
+  "antonym": "applaud",
+  "best_synonym": "hiss",
+  "d_antonym": 1.1729919910430908,
+  "d_synonym": 1.1318743228912354,
+  "radius_anchor": 1.1060014963150024,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "bore",
+  "antonym": "interest",
+  "best_synonym": "tire",
+  "d_antonym": 1.23886239528656,
+  "d_synonym": 1.0305956602096558,
+  "radius_anchor": 1.080600380897522,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "boy",
+  "antonym": "girl",
+  "best_synonym": "son",
+  "d_antonym": 0.6534151434898376,
+  "d_synonym": 0.961110532283783,
+  "radius_anchor": 1.0955952405929565,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "brave",
+  "antonym": "cowardly",
+  "best_synonym": "courageous",
+  "d_antonym": 0.9637143015861511,
+  "d_synonym": 0.6071189045906067,
+  "radius_anchor": 1.028141736984253,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "break",
+  "antonym": "keep",
+  "best_synonym": "breach",
+  "d_antonym": 1.221483588218689,
+  "d_synonym": 1.0271152257919312,
+  "radius_anchor": 1.123151183128357,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "break",
+  "antonym": "repair",
+  "best_synonym": "bust",
+  "d_antonym": 1.180919885635376,
+  "d_synonym": 1.116067886352539,
+  "radius_anchor": 1.123151183128357,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "brighten",
+  "antonym": "darken",
+  "best_synonym": "lighten",
+  "d_antonym": 0.9182736277580261,
+  "d_synonym": 0.8879364728927612,
+  "radius_anchor": 1.0869189500808716,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "broadly",
+  "antonym": "narrowly",
+  "best_synonym": "generally",
+  "d_antonym": 1.024323582649231,
+  "d_synonym": 0.9108371734619141,
+  "radius_anchor": 1.0747987031936646,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "buy",
+  "antonym": "sell",
+  "best_synonym": "purchase",
+  "d_antonym": 0.8913032412528992,
+  "d_synonym": 0.7067462801933289,
+  "radius_anchor": 1.1071853637695312,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "carefully",
+  "antonym": "carelessly",
+  "best_synonym": "cautiously",
+  "d_antonym": 0.9588496685028076,
+  "d_synonym": 0.8517076969146729,
+  "radius_anchor": 1.0821421146392822,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "centralized",
+  "antonym": "decentralized",
+  "best_synonym": "centralised",
+  "d_antonym": 0.8047023415565491,
+  "d_synonym": 0.6007660627365112,
+  "radius_anchor": 1.043379783630371,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "cerebral",
+  "antonym": "emotional",
+  "best_synonym": "intellectual",
+  "d_antonym": 0.9276461601257324,
+  "d_synonym": 0.9675785303115845,
+  "radius_anchor": 1.0426218509674072,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "certain",
+  "antonym": "uncertain",
+  "best_synonym": "sure",
+  "d_antonym": 1.1217689514160156,
+  "d_synonym": 1.0705209970474243,
+  "radius_anchor": 1.1321686506271362,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "cheap",
+  "antonym": "expensive",
+  "best_synonym": "inexpensive",
+  "d_antonym": 0.9313539862632751,
+  "d_synonym": 0.7227994799613953,
+  "radius_anchor": 1.072353720664978,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "child",
+  "antonym": "parent",
+  "best_synonym": "kid",
+  "d_antonym": 0.9955950379371643,
+  "d_synonym": 0.7653263807296753,
+  "radius_anchor": 1.0901914834976196,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "close",
+  "antonym": "open",
+  "best_synonym": "shut",
+  "d_antonym": 1.0361990928649902,
+  "d_synonym": 1.090541958808899,
+  "radius_anchor": 1.1748895645141602,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "closed",
+  "antonym": "open",
+  "best_synonym": "shut",
+  "d_antonym": 0.9134395718574524,
+  "d_synonym": 0.8986561894416809,
+  "radius_anchor": 1.1229864358901978,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "closing",
+  "antonym": "opening",
+  "best_synonym": "shutting",
+  "d_antonym": 0.8025235533714294,
+  "d_synonym": 0.8751462697982788,
+  "radius_anchor": 1.0737143754959106,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "coarse",
+  "antonym": "fine",
+  "best_synonym": "harsh",
+  "d_antonym": 1.048561453819275,
+  "d_synonym": 1.0541428327560425,
+  "radius_anchor": 1.0713539123535156,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "coherent",
+  "antonym": "incoherent",
+  "best_synonym": "consistent",
+  "d_antonym": 0.8748666048049927,
+  "d_synonym": 0.9509105682373047,
+  "radius_anchor": 1.0140068531036377,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "collateral",
+  "antonym": "lineal",
+  "best_synonym": "indirect",
+  "d_antonym": 1.2657850980758667,
+  "d_synonym": 1.1946707963943481,
+  "radius_anchor": 1.153759479522705,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "color",
+  "antonym": "discolor",
+  "best_synonym": "colour",
+  "d_antonym": 1.1020396947860718,
+  "d_synonym": 0.5430746674537659,
+  "radius_anchor": 1.1075712442398071,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "colorful",
+  "antonym": "colorless",
+  "best_synonym": "colourful",
+  "d_antonym": 1.0433694124221802,
+  "d_synonym": 0.4540080428123474,
+  "radius_anchor": 1.0128837823867798,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "comfortable",
+  "antonym": "uncomfortable",
+  "best_synonym": "comfy",
+  "d_antonym": 0.8177070021629333,
+  "d_synonym": 0.6668344140052795,
+  "radius_anchor": 1.067480206489563,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "competence",
+  "antonym": "incompetence",
+  "best_synonym": "competency",
+  "d_antonym": 0.9618134498596191,
+  "d_synonym": 0.6613253951072693,
+  "radius_anchor": 1.088219165802002,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "competition",
+  "antonym": "cooperation",
+  "best_synonym": "rivalry",
+  "d_antonym": 1.035066843032837,
+  "d_synonym": 0.8702749609947205,
+  "radius_anchor": 1.1089591979980469,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "complain",
+  "antonym": "cheer",
+  "best_synonym": "kick",
+  "d_antonym": 1.110128402709961,
+  "d_synonym": 1.117277979850769,
+  "radius_anchor": 1.0803927183151245,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "complicate",
+  "antonym": "simplify",
+  "best_synonym": "perplex",
+  "d_antonym": 0.9432780146598816,
+  "d_synonym": 1.116857647895813,
+  "radius_anchor": 1.0969926118850708,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "compression",
+  "antonym": "decompression",
+  "best_synonym": "compressing",
+  "d_antonym": 1.0455286502838135,
+  "d_synonym": 0.8854519128799438,
+  "radius_anchor": 1.0360305309295654,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "compromising",
+  "antonym": "uncompromising",
+  "best_synonym": "flexible",
+  "d_antonym": 1.0108915567398071,
+  "d_synonym": 1.1748708486557007,
+  "radius_anchor": 1.0836552381515503,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "conceit",
+  "antonym": "humility",
+  "best_synonym": "vanity",
+  "d_antonym": 1.110617756843567,
+  "d_synonym": 1.1499522924423218,
+  "radius_anchor": 1.1175733804702759,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "concentration",
+  "antonym": "distribution",
+  "best_synonym": "density",
+  "d_antonym": 1.1022838354110718,
+  "d_synonym": 1.0326987504959106,
+  "radius_anchor": 1.1258164644241333,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "conception",
+  "antonym": "misconception",
+  "best_synonym": "concept",
+  "d_antonym": 1.050352692604065,
+  "d_synonym": 0.9486592411994934,
+  "radius_anchor": 1.0836741924285889,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "confine",
+  "antonym": "free",
+  "best_synonym": "detain",
+  "d_antonym": 1.335776925086975,
+  "d_synonym": 1.0544471740722656,
+  "radius_anchor": 1.0784839391708374,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "confront",
+  "antonym": "avoid",
+  "best_synonym": "face",
+  "d_antonym": 1.1234430074691772,
+  "d_synonym": 1.0265471935272217,
+  "radius_anchor": 1.0799686908721924,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "connect",
+  "antonym": "disconnect",
+  "best_synonym": "link",
+  "d_antonym": 0.9332781434059143,
+  "d_synonym": 0.8838948607444763,
+  "radius_anchor": 1.0532994270324707,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "conserve",
+  "antonym": "waste",
+  "best_synonym": "husband",
+  "d_antonym": 1.1902495622634888,
+  "d_synonym": 1.261184811592102,
+  "radius_anchor": 1.1176660060882568,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "consume",
+  "antonym": "abstain",
+  "best_synonym": "ingest",
+  "d_antonym": 1.1094250679016113,
+  "d_synonym": 0.956723153591156,
+  "radius_anchor": 1.0875420570373535,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "contamination",
+  "antonym": "decontamination",
+  "best_synonym": "pollution",
+  "d_antonym": 0.9435988664627075,
+  "d_synonym": 0.8470752239227295,
+  "radius_anchor": 1.060377836227417,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "continuation",
+  "antonym": "discontinuation",
+  "best_synonym": "continuance",
+  "d_antonym": 1.068865418434143,
+  "d_synonym": 0.8952509164810181,
+  "radius_anchor": 1.0935825109481812,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "continue",
+  "antonym": "discontinue",
+  "best_synonym": "proceed",
+  "d_antonym": 1.0904697179794312,
+  "d_synonym": 0.9814169406890869,
+  "radius_anchor": 1.158263921737671,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "continuous",
+  "antonym": "discontinuous",
+  "best_synonym": "uninterrupted",
+  "d_antonym": 1.0111937522888184,
+  "d_synonym": 0.9867718815803528,
+  "radius_anchor": 1.077388048171997,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "contract",
+  "antonym": "expand",
+  "best_synonym": "shrink",
+  "d_antonym": 1.130937933921814,
+  "d_synonym": 1.1071648597717285,
+  "radius_anchor": 1.0767312049865723,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "converge",
+  "antonym": "diverge",
+  "best_synonym": "meet",
+  "d_antonym": 0.9190320372581482,
+  "d_synonym": 1.1556169986724854,
+  "radius_anchor": 1.150383710861206,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "convex",
+  "antonym": "concave",
+  "best_synonym": "bulging",
+  "d_antonym": 0.7596420049667358,
+  "d_synonym": 1.1200306415557861,
+  "radius_anchor": 1.0209773778915405,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "conviction",
+  "antonym": "acquittal",
+  "best_synonym": "sentence",
+  "d_antonym": 1.0675910711288452,
+  "d_synonym": 1.05404794216156,
+  "radius_anchor": 1.0785813331604004,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "cool",
+  "antonym": "heat",
+  "best_synonym": "chill",
+  "d_antonym": 1.073311686515808,
+  "d_synonym": 0.9542109370231628,
+  "radius_anchor": 1.1009913682937622,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "correct",
+  "antonym": "incorrect",
+  "best_synonym": "right",
+  "d_antonym": 0.799203097820282,
+  "d_synonym": 0.9679914116859436,
+  "radius_anchor": 1.1385849714279175,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "correctly",
+  "antonym": "incorrectly",
+  "best_synonym": "right",
+  "d_antonym": 0.7347190380096436,
+  "d_synonym": 1.1535532474517822,
+  "radius_anchor": 1.1056169271469116,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "cowardly",
+  "antonym": "brave",
+  "best_synonym": "fearful",
+  "d_antonym": 0.9637143015861511,
+  "d_synonym": 0.9398084878921509,
+  "radius_anchor": 1.0440449714660645,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "credible",
+  "antonym": "incredible",
+  "best_synonym": "believable",
+  "d_antonym": 1.082692265510559,
+  "d_synonym": 0.9173811078071594,
+  "radius_anchor": 1.0439821481704712,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "criticize",
+  "antonym": "praise",
+  "best_synonym": "criticise",
+  "d_antonym": 1.0239510536193848,
+  "d_synonym": 0.5823810696601868,
+  "radius_anchor": 1.0689799785614014,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "crooked",
+  "antonym": "straight",
+  "best_synonym": "corrupt",
+  "d_antonym": 1.1508785486221313,
+  "d_synonym": 0.994145393371582,
+  "radius_anchor": 1.0284875631332397,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "cry",
+  "antonym": "laugh",
+  "best_synonym": "weep",
+  "d_antonym": 1.0173842906951904,
+  "d_synonym": 1.069493293762207,
+  "radius_anchor": 1.0835840702056885,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "curse",
+  "antonym": "bless",
+  "best_synonym": "damn",
+  "d_antonym": 1.102187156677246,
+  "d_synonym": 1.0989404916763306,
+  "radius_anchor": 1.0930025577545166,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "curved",
+  "antonym": "straight",
+  "best_synonym": "curving",
+  "d_antonym": 1.1866333484649658,
+  "d_synonym": 0.8523117899894714,
+  "radius_anchor": 1.025133728981018,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "dangerous",
+  "antonym": "safe",
+  "best_synonym": "unsafe",
+  "d_antonym": 0.9410213828086853,
+  "d_synonym": 0.8103592395782471,
+  "radius_anchor": 1.0512101650238037,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "dark",
+  "antonym": "light",
+  "best_synonym": "darkness",
+  "d_antonym": 1.0225331783294678,
+  "d_synonym": 0.8360760807991028,
+  "radius_anchor": 1.0597777366638184,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "daughter",
+  "antonym": "son",
+  "best_synonym": "girl",
+  "d_antonym": 0.7560002207756042,
+  "d_synonym": 0.9340308904647827,
+  "radius_anchor": 1.1055541038513184,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "day",
+  "antonym": "night",
+  "best_synonym": "daytime",
+  "d_antonym": 0.8865113258361816,
+  "d_synonym": 1.0622906684875488,
+  "radius_anchor": 1.1859830617904663,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "death",
+  "antonym": "birth",
+  "best_synonym": "demise",
+  "d_antonym": 1.0490577220916748,
+  "d_synonym": 0.8928101062774658,
+  "radius_anchor": 1.1236342191696167,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "deceleration",
+  "antonym": "acceleration",
+  "best_synonym": "slowing",
+  "d_antonym": 0.8711180686950684,
+  "d_synonym": 0.9985354542732239,
+  "radius_anchor": 1.056790828704834,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "decode",
+  "antonym": "encode",
+  "best_synonym": "decipher",
+  "d_antonym": 0.8632168173789978,
+  "d_synonym": 0.8921152949333191,
+  "radius_anchor": 1.0601550340652466,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "decrease",
+  "antonym": "increase",
+  "best_synonym": "reduction",
+  "d_antonym": 0.6572329998016357,
+  "d_synonym": 0.7566677927970886,
+  "radius_anchor": 1.076830267906189,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "decreased",
+  "antonym": "increased",
+  "best_synonym": "reduced",
+  "d_antonym": 0.6728053092956543,
+  "d_synonym": 0.6561295986175537,
+  "radius_anchor": 1.073702335357666,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "decrement",
+  "antonym": "increment",
+  "best_synonym": "decrease",
+  "d_antonym": 0.8822090029716492,
+  "d_synonym": 0.9351216554641724,
+  "radius_anchor": 1.0746468305587769,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "defeat",
+  "antonym": "victory",
+  "best_synonym": "licking",
+  "d_antonym": 0.8692657947540283,
+  "d_synonym": 1.2000333070755005,
+  "radius_anchor": 1.0849988460540771,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "defence",
+  "antonym": "offence",
+  "best_synonym": "defense",
+  "d_antonym": 1.0267583131790161,
+  "d_synonym": 0.48834553360939026,
+  "radius_anchor": 1.102620005607605,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "defend",
+  "antonym": "prosecute",
+  "best_synonym": "represent",
+  "d_antonym": 1.0624488592147827,
+  "d_synonym": 1.0825622081756592,
+  "radius_anchor": 1.0990216732025146,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "defendant",
+  "antonym": "plaintiff",
+  "best_synonym": "suspect",
+  "d_antonym": 0.7669490575790405,
+  "d_synonym": 0.9935262799263,
+  "radius_anchor": 1.0564950704574585,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "defense",
+  "antonym": "offense",
+  "best_synonym": "defence",
+  "d_antonym": 1.0043628215789795,
+  "d_synonym": 0.48834553360939026,
+  "radius_anchor": 1.1308809518814087,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "defense",
+  "antonym": "prosecution",
+  "best_synonym": "defence",
+  "d_antonym": 1.108130693435669,
+  "d_synonym": 0.48834553360939026,
+  "radius_anchor": 1.1308809518814087,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "delay",
+  "antonym": "rush",
+  "best_synonym": "detain",
+  "d_antonym": 1.0292048454284668,
+  "d_synonym": 1.097180962562561,
+  "radius_anchor": 1.0657778978347778,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "deliberately",
+  "antonym": "accidentally",
+  "best_synonym": "intentionally",
+  "d_antonym": 0.9595255851745605,
+  "d_synonym": 0.4950030744075775,
+  "radius_anchor": 1.0329201221466064,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "deny",
+  "antonym": "allow",
+  "best_synonym": "refuse",
+  "d_antonym": 1.1230682134628296,
+  "d_synonym": 1.032119870185852,
+  "radius_anchor": 1.0996509790420532,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "depart",
+  "antonym": "stay",
+  "best_synonym": "quit",
+  "d_antonym": 1.1600210666656494,
+  "d_synonym": 1.1312426328659058,
+  "radius_anchor": 1.1135883331298828,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "dependent",
+  "antonym": "independent",
+  "best_synonym": "subordinate",
+  "d_antonym": 1.0111724138259888,
+  "d_synonym": 1.0124330520629883,
+  "radius_anchor": 1.067646861076355,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "deposit",
+  "antonym": "withdraw",
+  "best_synonym": "bank",
+  "d_antonym": 1.0694409608840942,
+  "d_synonym": 1.0437991619110107,
+  "radius_anchor": 1.0944442749023438,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "descend",
+  "antonym": "ascend",
+  "best_synonym": "fall",
+  "d_antonym": 0.8310009241104126,
+  "d_synonym": 1.0246059894561768,
+  "radius_anchor": 1.1067966222763062,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "descent",
+  "antonym": "ascent",
+  "best_synonym": "decline",
+  "d_antonym": 0.8526554107666016,
+  "d_synonym": 1.0790754556655884,
+  "radius_anchor": 1.1128392219543457,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "deviate",
+  "antonym": "conform",
+  "best_synonym": "diverge",
+  "d_antonym": 1.0885720252990723,
+  "d_synonym": 0.9731106162071228,
+  "radius_anchor": 1.117060661315918,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "devolution",
+  "antonym": "evolution",
+  "best_synonym": "degeneration",
+  "d_antonym": 1.1186274290084839,
+  "d_synonym": 1.079906940460205,
+  "radius_anchor": 1.101184606552124,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "difficult",
+  "antonym": "easy",
+  "best_synonym": "hard",
+  "d_antonym": 0.9429471492767334,
+  "d_synonym": 0.8652328848838806,
+  "radius_anchor": 1.0909706354141235,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "directly",
+  "antonym": "indirectly",
+  "best_synonym": "straight",
+  "d_antonym": 0.8771486282348633,
+  "d_synonym": 1.0139923095703125,
+  "radius_anchor": 1.1268069744110107,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "dirty",
+  "antonym": "clean",
+  "best_synonym": "soiled",
+  "d_antonym": 0.9131840467453003,
+  "d_synonym": 0.9055327773094177,
+  "radius_anchor": 1.0441913604736328,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disagree",
+  "antonym": "agree",
+  "best_synonym": "differ",
+  "d_antonym": 0.913646936416626,
+  "d_synonym": 1.0539910793304443,
+  "radius_anchor": 1.1453884840011597,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disagreement",
+  "antonym": "agreement",
+  "best_synonym": "dissonance",
+  "d_antonym": 0.9291309118270874,
+  "d_synonym": 1.092041015625,
+  "radius_anchor": 1.0774776935577393,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disappear",
+  "antonym": "appear",
+  "best_synonym": "vanish",
+  "d_antonym": 1.0527461767196655,
+  "d_synonym": 0.6567844748497009,
+  "radius_anchor": 1.1348087787628174,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disappearance",
+  "antonym": "appearance",
+  "best_synonym": "disappearing",
+  "d_antonym": 1.0750501155853271,
+  "d_synonym": 0.8785361647605896,
+  "radius_anchor": 1.1055560111999512,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disassemble",
+  "antonym": "assemble",
+  "best_synonym": "dismantle",
+  "d_antonym": 1.0284456014633179,
+  "d_synonym": 0.9235491156578064,
+  "radius_anchor": 1.131043553352356,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disassembly",
+  "antonym": "assembly",
+  "best_synonym": "dismantling",
+  "d_antonym": 1.0760724544525146,
+  "d_synonym": 0.9549635648727417,
+  "radius_anchor": 1.1034173965454102,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "discontinue",
+  "antonym": "continue",
+  "best_synonym": "cease",
+  "d_antonym": 1.0904697179794312,
+  "d_synonym": 1.0331851243972778,
+  "radius_anchor": 1.1218135356903076,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disordered",
+  "antonym": "ordered",
+  "best_synonym": "unordered",
+  "d_antonym": 1.1596628427505493,
+  "d_synonym": 1.108038306236267,
+  "radius_anchor": 1.1028897762298584,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "disqualify",
+  "antonym": "qualify",
+  "best_synonym": "unfit",
+  "d_antonym": 1.0071650743484497,
+  "d_synonym": 1.1335904598236084,
+  "radius_anchor": 1.1586477756500244,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "dissociate",
+  "antonym": "associate",
+  "best_synonym": "decouple",
+  "d_antonym": 1.1768465042114258,
+  "d_synonym": 1.0495318174362183,
+  "radius_anchor": 1.1308943033218384,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "distant",
+  "antonym": "close",
+  "best_synonym": "remote",
+  "d_antonym": 1.1501046419143677,
+  "d_synonym": 0.9031524658203125,
+  "radius_anchor": 1.0667048692703247,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "distribution",
+  "antonym": "concentration",
+  "best_synonym": "dispersion",
+  "d_antonym": 1.1022838354110718,
+  "d_synonym": 1.0143452882766724,
+  "radius_anchor": 1.1067097187042236,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "distrust",
+  "antonym": "trust",
+  "best_synonym": "mistrust",
+  "d_antonym": 0.9003269076347351,
+  "d_synonym": 0.44101130962371826,
+  "radius_anchor": 1.0689339637756348,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "divergent",
+  "antonym": "convergent",
+  "best_synonym": "diverging",
+  "d_antonym": 0.8533177375793457,
+  "d_synonym": 0.7540445327758789,
+  "radius_anchor": 1.0581138134002686,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "diversify",
+  "antonym": "specialise",
+  "best_synonym": "broaden",
+  "d_antonym": 1.0736874341964722,
+  "d_synonym": 0.9416261315345764,
+  "radius_anchor": 1.118910789489746,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "diversify",
+  "antonym": "specialize",
+  "best_synonym": "broaden",
+  "d_antonym": 1.0493404865264893,
+  "d_synonym": 0.9416261315345764,
+  "radius_anchor": 1.118910789489746,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "divide",
+  "antonym": "multiply",
+  "best_synonym": "fraction",
+  "d_antonym": 1.019575595855713,
+  "d_synonym": 1.1636401414871216,
+  "radius_anchor": 1.1185548305511475,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "divide",
+  "antonym": "unite",
+  "best_synonym": "split",
+  "d_antonym": 1.0398064851760864,
+  "d_synonym": 0.9267772436141968,
+  "radius_anchor": 1.1185548305511475,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "dormant",
+  "antonym": "active",
+  "best_synonym": "inactive",
+  "d_antonym": 1.0351423025131226,
+  "d_synonym": 0.8392142653465271,
+  "radius_anchor": 1.0550124645233154,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "down",
+  "antonym": "up",
+  "best_synonym": "downwards",
+  "d_antonym": 0.9672451615333557,
+  "d_synonym": 0.9410535097122192,
+  "radius_anchor": 1.215887188911438,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "downstairs",
+  "antonym": "upstairs",
+  "best_synonym": "below",
+  "d_antonym": 0.6193974018096924,
+  "d_synonym": 1.1039496660232544,
+  "radius_anchor": 1.0745513439178467,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "downward",
+  "antonym": "upward",
+  "best_synonym": "downwards",
+  "d_antonym": 0.6365473866462708,
+  "d_synonym": 0.631016194820404,
+  "radius_anchor": 1.0830506086349487,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "downwards",
+  "antonym": "upwards",
+  "best_synonym": "downward",
+  "d_antonym": 0.7723836302757263,
+  "d_synonym": 0.631016194820404,
+  "radius_anchor": 1.1271251440048218,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "dull",
+  "antonym": "sharpen",
+  "best_synonym": "blunt",
+  "d_antonym": 1.0730559825897217,
+  "d_synonym": 1.0343992710113525,
+  "radius_anchor": 1.041370153427124,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ease",
+  "antonym": "difficulty",
+  "best_synonym": "simplicity",
+  "d_antonym": 1.0372624397277832,
+  "d_synonym": 0.9484682083129883,
+  "radius_anchor": 1.1462891101837158,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "effective",
+  "antonym": "ineffective",
+  "best_synonym": "efficacious",
+  "d_antonym": 0.9415310621261597,
+  "d_synonym": 0.9344802498817444,
+  "radius_anchor": 1.112563967704773,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "efflux",
+  "antonym": "influx",
+  "best_synonym": "outflow",
+  "d_antonym": 1.1302446126937866,
+  "d_synonym": 1.1344002485275269,
+  "radius_anchor": 1.1343566179275513,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "employment",
+  "antonym": "unemployment",
+  "best_synonym": "employ",
+  "d_antonym": 0.9004433751106262,
+  "d_synonym": 1.0063834190368652,
+  "radius_anchor": 1.0889379978179932,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "empty",
+  "antonym": "fill",
+  "best_synonym": "discharge",
+  "d_antonym": 1.0794209241867065,
+  "d_synonym": 1.1614536046981812,
+  "radius_anchor": 1.1138570308685303,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "end",
+  "antonym": "begin",
+  "best_synonym": "finish",
+  "d_antonym": 1.110053539276123,
+  "d_synonym": 1.0874300003051758,
+  "radius_anchor": 1.1815550327301025,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "end",
+  "antonym": "beginning",
+  "best_synonym": "ending",
+  "d_antonym": 1.070711374282837,
+  "d_synonym": 0.9446398615837097,
+  "radius_anchor": 1.1815550327301025,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "end",
+  "antonym": "middle",
+  "best_synonym": "ending",
+  "d_antonym": 1.1712501049041748,
+  "d_synonym": 0.9446398615837097,
+  "radius_anchor": 1.1815550327301025,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ending",
+  "antonym": "beginning",
+  "best_synonym": "finish",
+  "d_antonym": 0.9841890335083008,
+  "d_synonym": 1.0416291952133179,
+  "radius_anchor": 1.1060446500778198,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "enforce",
+  "antonym": "exempt",
+  "best_synonym": "implement",
+  "d_antonym": 1.143932819366455,
+  "d_synonym": 0.988717257976532,
+  "radius_anchor": 1.1003742218017578,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "enlist",
+  "antonym": "discharge",
+  "best_synonym": "draft",
+  "d_antonym": 1.1439428329467773,
+  "d_synonym": 1.1420477628707886,
+  "radius_anchor": 1.0847095251083374,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "equal",
+  "antonym": "differ",
+  "best_synonym": "be",
+  "d_antonym": 1.1831120252609253,
+  "d_synonym": 1.2897658348083496,
+  "radius_anchor": 1.1295661926269531,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "erase",
+  "antonym": "record",
+  "best_synonym": "delete",
+  "d_antonym": 1.2134519815444946,
+  "d_synonym": 0.9071906805038452,
+  "radius_anchor": 1.0878489017486572,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "establish",
+  "antonym": "abolish",
+  "best_synonym": "launch",
+  "d_antonym": 1.146883487701416,
+  "d_synonym": 1.0392943620681763,
+  "radius_anchor": 1.066951036453247,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ever",
+  "antonym": "never",
+  "best_synonym": "always",
+  "d_antonym": 0.9888749122619629,
+  "d_synonym": 0.9965294599533081,
+  "radius_anchor": 1.2077726125717163,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "evolution",
+  "antonym": "devolution",
+  "best_synonym": "development",
+  "d_antonym": 1.1186274290084839,
+  "d_synonym": 1.025664210319519,
+  "radius_anchor": 1.0847970247268677,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "exclude",
+  "antonym": "admit",
+  "best_synonym": "shut",
+  "d_antonym": 1.1133302450180054,
+  "d_synonym": 1.15312659740448,
+  "radius_anchor": 1.0929497480392456,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "exclude",
+  "antonym": "include",
+  "best_synonym": "omit",
+  "d_antonym": 1.0057982206344604,
+  "d_synonym": 0.9541894197463989,
+  "radius_anchor": 1.0929497480392456,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "exempt",
+  "antonym": "enforce",
+  "best_synonym": "relieve",
+  "d_antonym": 1.143932819366455,
+  "d_synonym": 1.1303811073303223,
+  "radius_anchor": 1.0849679708480835,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "exhale",
+  "antonym": "inhale",
+  "best_synonym": "expire",
+  "d_antonym": 0.8614357709884644,
+  "d_synonym": 1.1586823463439941,
+  "radius_anchor": 1.124228596687317,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "existent",
+  "antonym": "nonexistent",
+  "best_synonym": "existing",
+  "d_antonym": 1.0310280323028564,
+  "d_synonym": 0.9545910358428955,
+  "radius_anchor": 1.1261930465698242,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "exit",
+  "antonym": "enter",
+  "best_synonym": "leave",
+  "d_antonym": 0.9727486371994019,
+  "d_synonym": 1.078076720237732,
+  "radius_anchor": 1.083247184753418,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "expand",
+  "antonym": "contract",
+  "best_synonym": "enlarge",
+  "d_antonym": 1.130937933921814,
+  "d_synonym": 0.9331690073013306,
+  "radius_anchor": 1.05753755569458,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "expansion",
+  "antonym": "contraction",
+  "best_synonym": "enlargement",
+  "d_antonym": 0.9715054631233215,
+  "d_synonym": 0.947328507900238,
+  "radius_anchor": 1.0737862586975098,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "explicit",
+  "antonym": "implicit",
+  "best_synonym": "expressed",
+  "d_antonym": 0.8356842994689941,
+  "d_synonym": 1.0802322626113892,
+  "radius_anchor": 1.0674853324890137,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "explode",
+  "antonym": "implode",
+  "best_synonym": "burst",
+  "d_antonym": 0.9468458890914917,
+  "d_synonym": 0.9494171142578125,
+  "radius_anchor": 1.1136380434036255,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "export",
+  "antonym": "import",
+  "best_synonym": "exportation",
+  "d_antonym": 0.8630352020263672,
+  "d_synonym": 0.8142285943031311,
+  "radius_anchor": 1.034714937210083,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "express",
+  "antonym": "local",
+  "best_synonym": "limited",
+  "d_antonym": 1.2197484970092773,
+  "d_synonym": 1.0914287567138672,
+  "radius_anchor": 1.0540858507156372,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "extinguish",
+  "antonym": "ignite",
+  "best_synonym": "quench",
+  "d_antonym": 1.0072208642959595,
+  "d_synonym": 1.0451396703720093,
+  "radius_anchor": 1.1188067197799683,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "fail",
+  "antonym": "pass",
+  "best_synonym": "bomb",
+  "d_antonym": 1.1339333057403564,
+  "d_synonym": 1.1018866300582886,
+  "radius_anchor": 1.1156619787216187,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "fair",
+  "antonym": "unfair",
+  "best_synonym": "just",
+  "d_antonym": 0.9198694825172424,
+  "d_synonym": 1.2622661590576172,
+  "radius_anchor": 1.0923824310302734,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "fairly",
+  "antonym": "unfairly",
+  "best_synonym": "fair",
+  "d_antonym": 1.05167555809021,
+  "d_synonym": 1.0201183557510376,
+  "radius_anchor": 1.0577818155288696,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "fall",
+  "antonym": "rise",
+  "best_synonym": "descend",
+  "d_antonym": 1.0067600011825562,
+  "d_synonym": 1.0246059894561768,
+  "radius_anchor": 1.0978633165359497,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "favorable",
+  "antonym": "unfavorable",
+  "best_synonym": "favourable",
+  "d_antonym": 0.7319883108139038,
+  "d_synonym": 0.5532053709030151,
+  "radius_anchor": 1.0769234895706177,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "feed",
+  "antonym": "starve",
+  "best_synonym": "give",
+  "d_antonym": 1.2137060165405273,
+  "d_synonym": 1.1588833332061768,
+  "radius_anchor": 1.091692328453064,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "fidelity",
+  "antonym": "infidelity",
+  "best_synonym": "faithfulness",
+  "d_antonym": 0.993834912776947,
+  "d_synonym": 0.866054117679596,
+  "radius_anchor": 1.0980145931243896,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "find",
+  "antonym": "lose",
+  "best_synonym": "regain",
+  "d_antonym": 1.0816857814788818,
+  "d_synonym": 1.1622459888458252,
+  "radius_anchor": 1.1775611639022827,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "finish",
+  "antonym": "start",
+  "best_synonym": "finishing",
+  "d_antonym": 1.077211618423462,
+  "d_synonym": 0.7907190322875977,
+  "radius_anchor": 1.1438788175582886,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "fire",
+  "antonym": "hire",
+  "best_synonym": "sack",
+  "d_antonym": 1.2284926176071167,
+  "d_synonym": 1.169237494468689,
+  "radius_anchor": 1.1103347539901733,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "flatten",
+  "antonym": "sharpen",
+  "best_synonym": "drop",
+  "d_antonym": 1.0003976821899414,
+  "d_synonym": 1.0892744064331055,
+  "radius_anchor": 1.0997010469436646,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "float",
+  "antonym": "sink",
+  "best_synonym": "swim",
+  "d_antonym": 1.053417444229126,
+  "d_synonym": 1.0349366664886475,
+  "radius_anchor": 1.0987286567687988,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "flora",
+  "antonym": "fauna",
+  "best_synonym": "vegetation",
+  "d_antonym": 0.790601372718811,
+  "d_synonym": 0.8074734210968018,
+  "radius_anchor": 1.0178803205490112,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "focus",
+  "antonym": "blur",
+  "best_synonym": "sharpen",
+  "d_antonym": 1.139625906944275,
+  "d_synonym": 1.1607228517532349,
+  "radius_anchor": 1.132398009300232,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "foe",
+  "antonym": "friend",
+  "best_synonym": "enemy",
+  "d_antonym": 1.1084601879119873,
+  "d_synonym": 0.8899267315864563,
+  "radius_anchor": 1.1229066848754883,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "forbid",
+  "antonym": "permit",
+  "best_synonym": "prohibit",
+  "d_antonym": 1.1156386137008667,
+  "d_synonym": 0.9729393124580383,
+  "radius_anchor": 1.1316673755645752,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "fore",
+  "antonym": "aft",
+  "best_synonym": "forward",
+  "d_antonym": 1.0735361576080322,
+  "d_synonym": 1.03817617893219,
+  "radius_anchor": 1.0698765516281128,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "foreground",
+  "antonym": "background",
+  "best_synonym": "spotlight",
+  "d_antonym": 1.0054868459701538,
+  "d_synonym": 1.091398000717163,
+  "radius_anchor": 1.1594605445861816,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "foreign",
+  "antonym": "native",
+  "best_synonym": "strange",
+  "d_antonym": 1.0268025398254395,
+  "d_synonym": 1.0164787769317627,
+  "radius_anchor": 1.0900919437408447,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "forfeit",
+  "antonym": "claim",
+  "best_synonym": "forgo",
+  "d_antonym": 1.179484486579895,
+  "d_synonym": 1.0250777006149292,
+  "radius_anchor": 1.1218363046646118,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "forget",
+  "antonym": "remember",
+  "best_synonym": "bury",
+  "d_antonym": 1.0291603803634644,
+  "d_synonym": 1.147110939025879,
+  "radius_anchor": 1.1602509021759033,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "forte",
+  "antonym": "piano",
+  "best_synonym": "loud",
+  "d_antonym": 1.0795600414276123,
+  "d_synonym": 1.0947014093399048,
+  "radius_anchor": 1.0847307443618774,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "fortunately",
+  "antonym": "unfortunately",
+  "best_synonym": "luckily",
+  "d_antonym": 0.8143734335899353,
+  "d_synonym": 0.5204218029975891,
+  "radius_anchor": 1.135641098022461,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "forward",
+  "antonym": "backward",
+  "best_synonym": "forwards",
+  "d_antonym": 0.9892343282699585,
+  "d_synonym": 0.7687203884124756,
+  "radius_anchor": 1.1703503131866455,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "free",
+  "antonym": "confine",
+  "best_synonym": "loose",
+  "d_antonym": 1.335776925086975,
+  "d_synonym": 1.1006649732589722,
+  "radius_anchor": 1.1681019067764282,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "frequently",
+  "antonym": "infrequently",
+  "best_synonym": "often",
+  "d_antonym": 0.8850910067558289,
+  "d_synonym": 0.7323363423347473,
+  "radius_anchor": 1.0805426836013794,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "fresh",
+  "antonym": "salty",
+  "best_synonym": "sweet",
+  "d_antonym": 1.0903370380401611,
+  "d_synonym": 1.0955289602279663,
+  "radius_anchor": 1.10678231716156,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "friend",
+  "antonym": "foe",
+  "best_synonym": "ally",
+  "d_antonym": 1.1084601879119873,
+  "d_synonym": 0.9614999890327454,
+  "radius_anchor": 1.081378698348999,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "front",
+  "antonym": "back",
+  "best_synonym": "face",
+  "d_antonym": 1.0494990348815918,
+  "d_synonym": 1.1959470510482788,
+  "radius_anchor": 1.180859088897705,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "function",
+  "antonym": "malfunction",
+  "best_synonym": "operate",
+  "d_antonym": 1.1459014415740967,
+  "d_synonym": 1.1043007373809814,
+  "radius_anchor": 1.1674485206604004,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "future",
+  "antonym": "past",
+  "best_synonym": "hereafter",
+  "d_antonym": 1.037400245666504,
+  "d_synonym": 1.1427619457244873,
+  "radius_anchor": 1.1749818325042725,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "gather",
+  "antonym": "spread",
+  "best_synonym": "collect",
+  "d_antonym": 1.0806434154510498,
+  "d_synonym": 0.8047943711280823,
+  "radius_anchor": 1.1037899255752563,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "genuine",
+  "antonym": "counterfeit",
+  "best_synonym": "echt",
+  "d_antonym": 1.0408215522766113,
+  "d_synonym": 1.0830291509628296,
+  "radius_anchor": 1.0628186464309692,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "geographic",
+  "antonym": "magnetic",
+  "best_synonym": "geographical",
+  "d_antonym": 1.021572232246399,
+  "d_synonym": 0.41050440073013306,
+  "radius_anchor": 1.0379416942596436,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "girl",
+  "antonym": "boy",
+  "best_synonym": "daughter",
+  "d_antonym": 0.6534151434898376,
+  "d_synonym": 0.9340308904647827,
+  "radius_anchor": 1.076201319694519,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "go",
+  "antonym": "come",
+  "best_synonym": "depart",
+  "d_antonym": 1.1277313232421875,
+  "d_synonym": 1.0959999561309814,
+  "radius_anchor": 1.1741212606430054,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "good",
+  "antonym": "bad",
+  "best_synonym": "goodness",
+  "d_antonym": 0.8754886984825134,
+  "d_synonym": 1.112140417098999,
+  "radius_anchor": 1.1895661354064941,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "good",
+  "antonym": "evil",
+  "best_synonym": "goodness",
+  "d_antonym": 1.202921748161316,
+  "d_synonym": 1.112140417098999,
+  "radius_anchor": 1.1895661354064941,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "green",
+  "antonym": "ripe",
+  "best_synonym": "immature",
+  "d_antonym": 1.1529369354248047,
+  "d_synonym": 1.1392732858657837,
+  "radius_anchor": 1.0558855533599854,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "hard",
+  "antonym": "soft",
+  "best_synonym": "concentrated",
+  "d_antonym": 0.9351710081100464,
+  "d_synonym": 1.1956751346588135,
+  "radius_anchor": 1.162037968635559,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "hate",
+  "antonym": "love",
+  "best_synonym": "hatred",
+  "d_antonym": 0.8751658797264099,
+  "d_synonym": 0.8194259405136108,
+  "radius_anchor": 1.083669900894165,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "have",
+  "antonym": "lack",
+  "best_synonym": "feature",
+  "d_antonym": 1.1705337762832642,
+  "d_synonym": 1.257458209991455,
+  "radius_anchor": 1.205115795135498,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "heavily",
+  "antonym": "lightly",
+  "best_synonym": "hard",
+  "d_antonym": 0.8709914684295654,
+  "d_synonym": 1.1015969514846802,
+  "radius_anchor": 1.0508641004562378,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "hide",
+  "antonym": "show",
+  "best_synonym": "conceal",
+  "d_antonym": 1.0963339805603027,
+  "d_synonym": 0.7967995405197144,
+  "radius_anchor": 1.080984354019165,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "highland",
+  "antonym": "lowland",
+  "best_synonym": "upland",
+  "d_antonym": 0.8917780518531799,
+  "d_synonym": 0.8688358664512634,
+  "radius_anchor": 1.0277496576309204,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "hire",
+  "antonym": "fire",
+  "best_synonym": "employ",
+  "d_antonym": 1.2284926176071167,
+  "d_synonym": 1.0667682886123657,
+  "radius_anchor": 1.1343185901641846,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "hit",
+  "antonym": "miss",
+  "best_synonym": "strike",
+  "d_antonym": 1.0795291662216187,
+  "d_synonym": 0.9654473662376404,
+  "radius_anchor": 1.1030528545379639,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "homogeneous",
+  "antonym": "heterogeneous",
+  "best_synonym": "homogenous",
+  "d_antonym": 0.7775453925132751,
+  "d_synonym": 0.533389687538147,
+  "radius_anchor": 1.0448757410049438,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "honest",
+  "antonym": "dishonest",
+  "best_synonym": "honorable",
+  "d_antonym": 0.9427366852760315,
+  "d_synonym": 1.0466361045837402,
+  "radius_anchor": 1.0985302925109863,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "husband",
+  "antonym": "wife",
+  "best_synonym": "hubby",
+  "d_antonym": 0.7640517354011536,
+  "d_synonym": 0.807457685470581,
+  "radius_anchor": 1.0912123918533325,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "idle",
+  "antonym": "work",
+  "best_synonym": "slug",
+  "d_antonym": 1.245108723640442,
+  "d_synonym": 1.0981160402297974,
+  "radius_anchor": 1.0717695951461792,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "ignite",
+  "antonym": "extinguish",
+  "best_synonym": "light",
+  "d_antonym": 1.0072208642959595,
+  "d_synonym": 1.230507254600525,
+  "radius_anchor": 1.0628632307052612,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "ill",
+  "antonym": "well",
+  "best_synonym": "sick",
+  "d_antonym": 1.0878264904022217,
+  "d_synonym": 0.9661942720413208,
+  "radius_anchor": 1.119070291519165,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "illness",
+  "antonym": "wellness",
+  "best_synonym": "sickness",
+  "d_antonym": 1.0105299949645996,
+  "d_synonym": 0.7678208947181702,
+  "radius_anchor": 1.0976959466934204,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "imbalance",
+  "antonym": "balance",
+  "best_synonym": "instability",
+  "d_antonym": 0.8914417028427124,
+  "d_synonym": 0.9836727380752563,
+  "radius_anchor": 1.0936424732208252,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "import",
+  "antonym": "export",
+  "best_synonym": "importation",
+  "d_antonym": 0.8630352020263672,
+  "d_synonym": 0.9475547075271606,
+  "radius_anchor": 1.1758610010147095,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "improbable",
+  "antonym": "probable",
+  "best_synonym": "unlikely",
+  "d_antonym": 0.958253800868988,
+  "d_synonym": 0.8082340955734253,
+  "radius_anchor": 1.0408419370651245,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inaction",
+  "antonym": "action",
+  "best_synonym": "inactivity",
+  "d_antonym": 1.099318265914917,
+  "d_synonym": 0.9948957562446594,
+  "radius_anchor": 1.1259840726852417,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inactivity",
+  "antonym": "activity",
+  "best_synonym": "inaction",
+  "d_antonym": 1.0578765869140625,
+  "d_synonym": 0.9948957562446594,
+  "radius_anchor": 1.138270378112793,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inadequacy",
+  "antonym": "adequacy",
+  "best_synonym": "insufficiency",
+  "d_antonym": 0.9428804516792297,
+  "d_synonym": 0.9427893161773682,
+  "radius_anchor": 1.1430526971817017,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inadequate",
+  "antonym": "adequate",
+  "best_synonym": "unequal",
+  "d_antonym": 0.8365075588226318,
+  "d_synonym": 0.9172694087028503,
+  "radius_anchor": 1.0508642196655273,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "incidental",
+  "antonym": "basic",
+  "best_synonym": "incident",
+  "d_antonym": 1.1725250482559204,
+  "d_synonym": 1.0805168151855469,
+  "radius_anchor": 1.0732297897338867,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "incompetent",
+  "antonym": "competent",
+  "best_synonym": "unqualified",
+  "d_antonym": 0.8502072691917419,
+  "d_synonym": 0.9844174981117249,
+  "radius_anchor": 1.023128867149353,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inconspicuous",
+  "antonym": "conspicuous",
+  "best_synonym": "invisible",
+  "d_antonym": 0.9784421920776367,
+  "d_synonym": 1.0619823932647705,
+  "radius_anchor": 1.100667953491211,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "incorrect",
+  "antonym": "correct",
+  "best_synonym": "wrong",
+  "d_antonym": 0.799203097820282,
+  "d_synonym": 0.7971731424331665,
+  "radius_anchor": 1.0699591636657715,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "incorrectly",
+  "antonym": "correctly",
+  "best_synonym": "wrongly",
+  "d_antonym": 0.7347190380096436,
+  "d_synonym": 0.6950016021728516,
+  "radius_anchor": 1.0901200771331787,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "increase",
+  "antonym": "decrease",
+  "best_synonym": "increment",
+  "d_antonym": 0.6572329998016357,
+  "d_synonym": 0.9247403740882874,
+  "radius_anchor": 1.0992828607559204,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "incredible",
+  "antonym": "credible",
+  "best_synonym": "unbelievable",
+  "d_antonym": 1.082692265510559,
+  "d_synonym": 0.7043852806091309,
+  "radius_anchor": 1.0461987257003784,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "increment",
+  "antonym": "decrement",
+  "best_synonym": "increase",
+  "d_antonym": 0.8822090029716492,
+  "d_synonym": 0.9247403740882874,
+  "radius_anchor": 1.050395131111145,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "independent",
+  "antonym": "dependent",
+  "best_synonym": "main",
+  "d_antonym": 1.0111724138259888,
+  "d_synonym": 1.157793402671814,
+  "radius_anchor": 1.111880898475647,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "indeterminate",
+  "antonym": "determinate",
+  "best_synonym": "undetermined",
+  "d_antonym": 0.9948969483375549,
+  "d_synonym": 0.9053105711936951,
+  "radius_anchor": 1.14106285572052,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "individual",
+  "antonym": "common",
+  "best_synonym": "single",
+  "d_antonym": 1.1236103773117065,
+  "d_synonym": 1.1308081150054932,
+  "radius_anchor": 1.1123096942901611,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "indoors",
+  "antonym": "outdoors",
+  "best_synonym": "inside",
+  "d_antonym": 0.8302600383758545,
+  "d_synonym": 1.0316463708877563,
+  "radius_anchor": 1.1297005414962769,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "infect",
+  "antonym": "disinfect",
+  "best_synonym": "taint",
+  "d_antonym": 1.014248013496399,
+  "d_synonym": 1.0922846794128418,
+  "radius_anchor": 1.055901288986206,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "infertility",
+  "antonym": "fertility",
+  "best_synonym": "sterility",
+  "d_antonym": 0.8456514477729797,
+  "d_synonym": 1.0222907066345215,
+  "radius_anchor": 1.0625442266464233,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "infield",
+  "antonym": "outfield",
+  "best_synonym": "diamond",
+  "d_antonym": 0.8556290864944458,
+  "d_synonym": 1.2128634452819824,
+  "radius_anchor": 1.1290394067764282,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "infinitely",
+  "antonym": "finitely",
+  "best_synonym": "endlessly",
+  "d_antonym": 1.055707573890686,
+  "d_synonym": 0.8074440956115723,
+  "radius_anchor": 1.0531374216079712,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inflow",
+  "antonym": "outflow",
+  "best_synonym": "influx",
+  "d_antonym": 0.7719104886054993,
+  "d_synonym": 0.8326323628425598,
+  "radius_anchor": 1.0630578994750977,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "influx",
+  "antonym": "efflux",
+  "best_synonym": "inflow",
+  "d_antonym": 1.1302446126937866,
+  "d_synonym": 0.8326323628425598,
+  "radius_anchor": 1.0619120597839355,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ingress",
+  "antonym": "egress",
+  "best_synonym": "immersion",
+  "d_antonym": 0.9768287539482117,
+  "d_synonym": 1.1612117290496826,
+  "radius_anchor": 1.1539642810821533,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "inhale",
+  "antonym": "exhale",
+  "best_synonym": "inspire",
+  "d_antonym": 0.8614357709884644,
+  "d_synonym": 1.1417778730392456,
+  "radius_anchor": 1.1175436973571777,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "inpatient",
+  "antonym": "outpatient",
+  "best_synonym": "inmate",
+  "d_antonym": 0.6853963732719421,
+  "d_synonym": 0.9493594765663147,
+  "radius_anchor": 1.0244945287704468,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "insecure",
+  "antonym": "secure",
+  "best_synonym": "unsafe",
+  "d_antonym": 0.9644867777824402,
+  "d_synonym": 0.9372552633285522,
+  "radius_anchor": 1.0603370666503906,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inside",
+  "antonym": "outside",
+  "best_synonym": "within",
+  "d_antonym": 0.7934867739677429,
+  "d_synonym": 0.7892764210700989,
+  "radius_anchor": 1.1373292207717896,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "insignificant",
+  "antonym": "significant",
+  "best_synonym": "unimportant",
+  "d_antonym": 0.9995462894439697,
+  "d_synonym": 0.8007054328918457,
+  "radius_anchor": 1.0537680387496948,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "insufficiency",
+  "antonym": "sufficiency",
+  "best_synonym": "deficiency",
+  "d_antonym": 1.0057828426361084,
+  "d_synonym": 0.9022735357284546,
+  "radius_anchor": 1.1179379224777222,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "insufficient",
+  "antonym": "sufficient",
+  "best_synonym": "deficient",
+  "d_antonym": 0.8248263597488403,
+  "d_synonym": 0.952851414680481,
+  "radius_anchor": 1.0719515085220337,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "insulator",
+  "antonym": "conductor",
+  "best_synonym": "dielectric",
+  "d_antonym": 1.0565348863601685,
+  "d_synonym": 1.0605477094650269,
+  "radius_anchor": 1.106220006942749,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "integration",
+  "antonym": "segregation",
+  "best_synonym": "integrating",
+  "d_antonym": 0.9745302200317383,
+  "d_synonym": 0.7501882314682007,
+  "radius_anchor": 1.0466341972351074,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "intentionally",
+  "antonym": "unintentionally",
+  "best_synonym": "deliberately",
+  "d_antonym": 0.8904438614845276,
+  "d_synonym": 0.4950030744075775,
+  "radius_anchor": 1.04216468334198,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "intolerable",
+  "antonym": "tolerable",
+  "best_synonym": "unbearable",
+  "d_antonym": 0.958708643913269,
+  "d_synonym": 0.6736522316932678,
+  "radius_anchor": 1.069362998008728,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "intoxicated",
+  "antonym": "sober",
+  "best_synonym": "drunk",
+  "d_antonym": 1.044379711151123,
+  "d_synonym": 0.8175908923149109,
+  "radius_anchor": 1.0611026287078857,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "invalidate",
+  "antonym": "validate",
+  "best_synonym": "annul",
+  "d_antonym": 0.9547246098518372,
+  "d_synonym": 1.0961852073669434,
+  "radius_anchor": 1.129149317741394,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "invest",
+  "antonym": "divest",
+  "best_synonym": "commit",
+  "d_antonym": 1.0408062934875488,
+  "d_synonym": 0.978443443775177,
+  "radius_anchor": 1.059791088104248,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inward",
+  "antonym": "outward",
+  "best_synonym": "inwards",
+  "d_antonym": 0.8461642861366272,
+  "d_synonym": 0.6431049108505249,
+  "radius_anchor": 1.1363829374313354,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "inwardly",
+  "antonym": "outwardly",
+  "best_synonym": "inside",
+  "d_antonym": 0.9713871479034424,
+  "d_synonym": 1.2203056812286377,
+  "radius_anchor": 1.167693018913269,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "isotropy",
+  "antonym": "anisotropy",
+  "best_synonym": "symmetry",
+  "d_antonym": 0.950145423412323,
+  "d_synonym": 1.1667767763137817,
+  "radius_anchor": 1.1417222023010254,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "issue",
+  "antonym": "recall",
+  "best_synonym": "supply",
+  "d_antonym": 1.2173722982406616,
+  "d_synonym": 1.1628735065460205,
+  "radius_anchor": 1.1937123537063599,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "justly",
+  "antonym": "unjustly",
+  "best_synonym": "rightly",
+  "d_antonym": 0.9257301688194275,
+  "d_synonym": 0.905914843082428,
+  "radius_anchor": 1.10098135471344,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "keep",
+  "antonym": "break",
+  "best_synonym": "observe",
+  "d_antonym": 1.221483588218689,
+  "d_synonym": 1.1101484298706055,
+  "radius_anchor": 1.1454631090164185,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "labeled",
+  "antonym": "unlabeled",
+  "best_synonym": "labelled",
+  "d_antonym": 0.9919571280479431,
+  "d_synonym": 0.4220050573348999,
+  "radius_anchor": 1.0651750564575195,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "large",
+  "antonym": "small",
+  "best_synonym": "big",
+  "d_antonym": 0.7813760042190552,
+  "d_synonym": 0.7098938226699829,
+  "radius_anchor": 1.1144381761550903,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "late",
+  "antonym": "early",
+  "best_synonym": "later",
+  "d_antonym": 0.7811321020126343,
+  "d_synonym": 0.9459691643714905,
+  "radius_anchor": 1.1316019296646118,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "lawfully",
+  "antonym": "unlawfully",
+  "best_synonym": "legally",
+  "d_antonym": 0.8546141982078552,
+  "d_synonym": 0.8506989479064941,
+  "radius_anchor": 1.11278235912323,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "layman",
+  "antonym": "clergyman",
+  "best_synonym": "secular",
+  "d_antonym": 1.203452229499817,
+  "d_synonym": 1.1452831029891968,
+  "radius_anchor": 1.1354633569717407,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "legalize",
+  "antonym": "outlaw",
+  "best_synonym": "legitimate",
+  "d_antonym": 1.1441864967346191,
+  "d_synonym": 1.280045986175537,
+  "radius_anchor": 1.1531355381011963,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "lend",
+  "antonym": "borrow",
+  "best_synonym": "loan",
+  "d_antonym": 0.9616089463233948,
+  "d_synonym": 1.0437535047531128,
+  "radius_anchor": 1.1000865697860718,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "let",
+  "antonym": "prevent",
+  "best_synonym": "allow",
+  "d_antonym": 1.2422473430633545,
+  "d_synonym": 0.9785302877426147,
+  "radius_anchor": 1.220973014831543,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "level",
+  "antonym": "raise",
+  "best_synonym": "dismantle",
+  "d_antonym": 1.2072628736495972,
+  "d_synonym": 1.3262592554092407,
+  "radius_anchor": 1.1713441610336304,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "liberal",
+  "antonym": "conservative",
+  "best_synonym": "progressive",
+  "d_antonym": 0.9528520703315735,
+  "d_synonym": 0.9257857203483582,
+  "radius_anchor": 1.0170938968658447,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "light",
+  "antonym": "dark",
+  "best_synonym": "lighting",
+  "d_antonym": 1.0225331783294678,
+  "d_synonym": 0.9147065877914429,
+  "radius_anchor": 1.1416229009628296,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "like",
+  "antonym": "unlike",
+  "best_synonym": "similar",
+  "d_antonym": 1.0610179901123047,
+  "d_synonym": 1.0540932416915894,
+  "radius_anchor": 1.243335247039795,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "lineal",
+  "antonym": "collateral",
+  "best_synonym": "direct",
+  "d_antonym": 1.2657850980758667,
+  "d_synonym": 1.2146875858306885,
+  "radius_anchor": 1.1472221612930298,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "linear",
+  "antonym": "nonlinear",
+  "best_synonym": "additive",
+  "d_antonym": 0.985711395740509,
+  "d_synonym": 1.0935848951339722,
+  "radius_anchor": 1.039880633354187,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "little",
+  "antonym": "big",
+  "best_synonym": "small",
+  "d_antonym": 1.099488377571106,
+  "d_synonym": 0.9249426126480103,
+  "radius_anchor": 1.1719801425933838,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "little",
+  "antonym": "much",
+  "best_synonym": "slight",
+  "d_antonym": 1.1042392253875732,
+  "d_synonym": 1.029555320739746,
+  "radius_anchor": 1.1719801425933838,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "loss",
+  "antonym": "gain",
+  "best_synonym": "red",
+  "d_antonym": 1.0199494361877441,
+  "d_synonym": 1.1342213153839111,
+  "radius_anchor": 1.134596347808838,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "loudly",
+  "antonym": "softly",
+  "best_synonym": "loud",
+  "d_antonym": 0.8831416368484497,
+  "d_synonym": 0.851007878780365,
+  "radius_anchor": 1.081952691078186,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "loudness",
+  "antonym": "softness",
+  "best_synonym": "intensity",
+  "d_antonym": 1.0485625267028809,
+  "d_synonym": 1.1312661170959473,
+  "radius_anchor": 1.1279613971710205,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "lowercase",
+  "antonym": "uppercase",
+  "best_synonym": "minuscule",
+  "d_antonym": 0.7644761204719543,
+  "d_synonym": 1.156705379486084,
+  "radius_anchor": 1.1275311708450317,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "majority",
+  "antonym": "minority",
+  "best_synonym": "bulk",
+  "d_antonym": 0.9828514456748962,
+  "d_synonym": 1.026362657546997,
+  "radius_anchor": 1.1518349647521973,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "maximal",
+  "antonym": "minimal",
+  "best_synonym": "maximum",
+  "d_antonym": 0.8678736090660095,
+  "d_synonym": 0.7742989659309387,
+  "radius_anchor": 1.0667592287063599,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "maximise",
+  "antonym": "minimise",
+  "best_synonym": "maximize",
+  "d_antonym": 0.6498963832855225,
+  "d_synonym": 0.5849494338035583,
+  "radius_anchor": 1.0921112298965454,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "maximize",
+  "antonym": "minimize",
+  "best_synonym": "maximise",
+  "d_antonym": 0.7081478834152222,
+  "d_synonym": 0.5849494338035583,
+  "radius_anchor": 1.0867526531219482,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "maximum",
+  "antonym": "minimum",
+  "best_synonym": "maximal",
+  "d_antonym": 0.7448710203170776,
+  "d_synonym": 0.7742989659309387,
+  "radius_anchor": 1.1245990991592407,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "meager",
+  "antonym": "ample",
+  "best_synonym": "meagre",
+  "d_antonym": 1.0316388607025146,
+  "d_synonym": 0.40270179510116577,
+  "radius_anchor": 1.0125681161880493,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "minimal",
+  "antonym": "maximal",
+  "best_synonym": "minimum",
+  "d_antonym": 0.8678736090660095,
+  "d_synonym": 0.8500970005989075,
+  "radius_anchor": 1.05732262134552,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "minimise",
+  "antonym": "maximise",
+  "best_synonym": "minimize",
+  "d_antonym": 0.6498963832855225,
+  "d_synonym": 0.5866840481758118,
+  "radius_anchor": 1.0960814952850342,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "minimize",
+  "antonym": "maximize",
+  "best_synonym": "minimise",
+  "d_antonym": 0.7081478834152222,
+  "d_synonym": 0.5866840481758118,
+  "radius_anchor": 1.1127712726593018,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "minimum",
+  "antonym": "maximum",
+  "best_synonym": "minimal",
+  "d_antonym": 0.7448710203170776,
+  "d_synonym": 0.8500970005989075,
+  "radius_anchor": 1.1142290830612183,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "minor",
+  "antonym": "major",
+  "best_synonym": "underage",
+  "d_antonym": 0.8376151323318481,
+  "d_synonym": 1.1586949825286865,
+  "radius_anchor": 1.0917867422103882,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "miss",
+  "antonym": "have",
+  "best_synonym": "lack",
+  "d_antonym": 1.2370167970657349,
+  "d_synonym": 1.073330283164978,
+  "radius_anchor": 1.104920744895935,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "mistrust",
+  "antonym": "trust",
+  "best_synonym": "distrust",
+  "d_antonym": 0.9160141348838806,
+  "d_synonym": 0.44101130962371826,
+  "radius_anchor": 1.079736351966858,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "mutable",
+  "antonym": "immutable",
+  "best_synonym": "changeable",
+  "d_antonym": 0.9483801126480103,
+  "d_synonym": 0.9548760652542114,
+  "radius_anchor": 1.0930622816085815,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "narrow",
+  "antonym": "widen",
+  "best_synonym": "contract",
+  "d_antonym": 0.9686976671218872,
+  "d_synonym": 1.135636329650879,
+  "radius_anchor": 1.0882582664489746,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "nasty",
+  "antonym": "nice",
+  "best_synonym": "awful",
+  "d_antonym": 1.007473111152649,
+  "d_synonym": 0.8847392201423645,
+  "radius_anchor": 1.0426489114761353,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "near",
+  "antonym": "far",
+  "best_synonym": "close",
+  "d_antonym": 1.0883363485336304,
+  "d_synonym": 0.8866317868232727,
+  "radius_anchor": 1.1332019567489624,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "negate",
+  "antonym": "affirm",
+  "best_synonym": "contradict",
+  "d_antonym": 1.0311131477355957,
+  "d_synonym": 0.995305597782135,
+  "radius_anchor": 1.0901535749435425,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "net",
+  "antonym": "gross",
+  "best_synonym": "nett",
+  "d_antonym": 0.9918286204338074,
+  "d_synonym": 0.9975296258926392,
+  "radius_anchor": 1.0956485271453857,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "night",
+  "antonym": "day",
+  "best_synonym": "nighttime",
+  "d_antonym": 0.8865113258361816,
+  "d_synonym": 0.8993783593177795,
+  "radius_anchor": 1.1667723655700684,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "normality",
+  "antonym": "abnormality",
+  "best_synonym": "normalcy",
+  "d_antonym": 1.04729425907135,
+  "d_synonym": 0.8159847855567932,
+  "radius_anchor": 1.1402353048324585,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "notice",
+  "antonym": "ignore",
+  "best_synonym": "note",
+  "d_antonym": 1.170405387878418,
+  "d_synonym": 0.9102811813354492,
+  "radius_anchor": 1.1552423238754272,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "nuclear",
+  "antonym": "conventional",
+  "best_synonym": "atomic",
+  "d_antonym": 1.0701550245285034,
+  "d_synonym": 0.8760214447975159,
+  "radius_anchor": 1.0313626527786255,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "numerical",
+  "antonym": "verbal",
+  "best_synonym": "mathematical",
+  "d_antonym": 1.0135297775268555,
+  "d_synonym": 0.8437440395355225,
+  "radius_anchor": 1.0455543994903564,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "obstruct",
+  "antonym": "free",
+  "best_synonym": "impede",
+  "d_antonym": 1.3270431756973267,
+  "d_synonym": 0.8021687865257263,
+  "radius_anchor": 1.075363278388977,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "odd",
+  "antonym": "even",
+  "best_synonym": "uneven",
+  "d_antonym": 1.223405122756958,
+  "d_synonym": 1.084995985031128,
+  "radius_anchor": 1.0416367053985596,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "off",
+  "antonym": "on",
+  "best_synonym": "cancelled",
+  "d_antonym": 1.0903500318527222,
+  "d_synonym": 1.2824132442474365,
+  "radius_anchor": 1.2359261512756348,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "offence",
+  "antonym": "defence",
+  "best_synonym": "offense",
+  "d_antonym": 1.0267583131790161,
+  "d_synonym": 0.6009032130241394,
+  "radius_anchor": 1.1504687070846558,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "offense",
+  "antonym": "defense",
+  "best_synonym": "offence",
+  "d_antonym": 1.0043628215789795,
+  "d_synonym": 0.6009032130241394,
+  "radius_anchor": 1.1509844064712524,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "often",
+  "antonym": "rarely",
+  "best_synonym": "frequently",
+  "d_antonym": 0.8371517658233643,
+  "d_synonym": 0.7323363423347473,
+  "radius_anchor": 1.1856985092163086,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "open",
+  "antonym": "closed",
+  "best_synonym": "opened",
+  "d_antonym": 0.9134395718574524,
+  "d_synonym": 0.8104920983314514,
+  "radius_anchor": 1.1245800256729126,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "opposite",
+  "antonym": "alternate",
+  "best_synonym": "paired",
+  "d_antonym": 1.0787100791931152,
+  "d_synonym": 1.1870192289352417,
+  "radius_anchor": 1.1721540689468384,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "outdoor",
+  "antonym": "indoor",
+  "best_synonym": "outside",
+  "d_antonym": 0.7739875912666321,
+  "d_synonym": 1.0043902397155762,
+  "radius_anchor": 1.03383469581604,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "outdoors",
+  "antonym": "indoors",
+  "best_synonym": "outside",
+  "d_antonym": 0.8302600383758545,
+  "d_synonym": 0.8868693709373474,
+  "radius_anchor": 1.1133531332015991,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "outflow",
+  "antonym": "inflow",
+  "best_synonym": "efflux",
+  "d_antonym": 0.7719104886054993,
+  "d_synonym": 1.1344002485275269,
+  "radius_anchor": 1.074431300163269,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "outside",
+  "antonym": "inside",
+  "best_synonym": "outdoors",
+  "d_antonym": 0.7934867739677429,
+  "d_synonym": 0.8868693709373474,
+  "radius_anchor": 1.1138455867767334,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "outward",
+  "antonym": "inward",
+  "best_synonym": "outwards",
+  "d_antonym": 0.8461642861366272,
+  "d_synonym": 0.766952395439148,
+  "radius_anchor": 1.1407067775726318,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "overt",
+  "antonym": "covert",
+  "best_synonym": "open",
+  "d_antonym": 1.0590425729751587,
+  "d_synonym": 1.126186728477478,
+  "radius_anchor": 1.1002732515335083,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "parental",
+  "antonym": "filial",
+  "best_synonym": "maternal",
+  "d_antonym": 1.0707608461380005,
+  "d_synonym": 0.8656193017959595,
+  "radius_anchor": 1.0796172618865967,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "particular",
+  "antonym": "general",
+  "best_synonym": "specific",
+  "d_antonym": 1.102129578590393,
+  "d_synonym": 0.7144392728805542,
+  "radius_anchor": 1.1473643779754639,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "partly",
+  "antonym": "wholly",
+  "best_synonym": "partially",
+  "d_antonym": 0.9454653859138489,
+  "d_synonym": 0.6661307215690613,
+  "radius_anchor": 1.0946199893951416,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "passing",
+  "antonym": "failing",
+  "best_synonym": "pass",
+  "d_antonym": 1.1162846088409424,
+  "d_synonym": 0.7684197425842285,
+  "radius_anchor": 1.1297615766525269,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "passing",
+  "antonym": "running",
+  "best_synonym": "pass",
+  "d_antonym": 1.0328168869018555,
+  "d_synonym": 0.7684197425842285,
+  "radius_anchor": 1.1297615766525269,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "passive",
+  "antonym": "active",
+  "best_synonym": "inactive",
+  "d_antonym": 0.9460071921348572,
+  "d_synonym": 0.9000940322875977,
+  "radius_anchor": 1.0360132455825806,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "patience",
+  "antonym": "impatience",
+  "best_synonym": "forbearance",
+  "d_antonym": 0.9072412252426147,
+  "d_synonym": 1.0729819536209106,
+  "radius_anchor": 1.0980724096298218,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "permit",
+  "antonym": "forbid",
+  "best_synonym": "allow",
+  "d_antonym": 1.1156386137008667,
+  "d_synonym": 0.8956246972084045,
+  "radius_anchor": 1.084395408630371,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "piano",
+  "antonym": "forte",
+  "best_synonym": "soft",
+  "d_antonym": 1.0795600414276123,
+  "d_synonym": 1.0982004404067993,
+  "radius_anchor": 0.9957320094108582,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "plaintiff",
+  "antonym": "defendant",
+  "best_synonym": "complainant",
+  "d_antonym": 0.7669490575790405,
+  "d_synonym": 0.8628478050231934,
+  "radius_anchor": 1.0634151697158813,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "positive",
+  "antonym": "negative",
+  "best_synonym": "confirming",
+  "d_antonym": 0.6792330741882324,
+  "d_synonym": 1.1505502462387085,
+  "radius_anchor": 1.1324964761734009,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "postnatal",
+  "antonym": "perinatal",
+  "best_synonym": "postpartum",
+  "d_antonym": 0.8896482586860657,
+  "d_synonym": 0.8370168805122375,
+  "radius_anchor": 1.1033302545547485,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "postnatal",
+  "antonym": "prenatal",
+  "best_synonym": "postpartum",
+  "d_antonym": 0.867913007736206,
+  "d_synonym": 0.8370168805122375,
+  "radius_anchor": 1.1033302545547485,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "potential",
+  "antonym": "actual",
+  "best_synonym": "possible",
+  "d_antonym": 1.164937138557434,
+  "d_synonym": 0.8299362063407898,
+  "radius_anchor": 1.1639925241470337,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "precede",
+  "antonym": "follow",
+  "best_synonym": "lead",
+  "d_antonym": 1.123172402381897,
+  "d_synonym": 1.2137733697891235,
+  "radius_anchor": 1.1858655214309692,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "prescriptive",
+  "antonym": "descriptive",
+  "best_synonym": "normative",
+  "d_antonym": 1.1119108200073242,
+  "d_synonym": 1.0147087574005127,
+  "radius_anchor": 1.1181199550628662,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "prevent",
+  "antonym": "let",
+  "best_synonym": "keep",
+  "d_antonym": 1.2422473430633545,
+  "d_synonym": 0.9736232161521912,
+  "radius_anchor": 1.0885560512542725,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "preventive",
+  "antonym": "permissive",
+  "best_synonym": "preventative",
+  "d_antonym": 1.104698896408081,
+  "d_synonym": 0.4861275851726532,
+  "radius_anchor": 1.0435479879379272,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "probable",
+  "antonym": "improbable",
+  "best_synonym": "likely",
+  "d_antonym": 0.958253800868988,
+  "d_synonym": 0.8343650102615356,
+  "radius_anchor": 1.0815812349319458,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "profane",
+  "antonym": "sacred",
+  "best_synonym": "secular",
+  "d_antonym": 1.1036666631698608,
+  "d_synonym": 1.0900977849960327,
+  "radius_anchor": 1.119338870048523,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "professional",
+  "antonym": "amateur",
+  "best_synonym": "pro",
+  "d_antonym": 0.8651279807090759,
+  "d_synonym": 1.0227105617523193,
+  "radius_anchor": 1.0765550136566162,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "progress",
+  "antonym": "regress",
+  "best_synonym": "advance",
+  "d_antonym": 1.1245144605636597,
+  "d_synonym": 0.9976893663406372,
+  "radius_anchor": 1.1038810014724731,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "properly",
+  "antonym": "improperly",
+  "best_synonym": "decently",
+  "d_antonym": 0.8172299265861511,
+  "d_synonym": 0.9809247255325317,
+  "radius_anchor": 1.118006706237793,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "proportion",
+  "antonym": "disproportion",
+  "best_synonym": "symmetry",
+  "d_antonym": 1.0413752794265747,
+  "d_synonym": 1.1536953449249268,
+  "radius_anchor": 1.1297814846038818,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "prove",
+  "antonym": "disprove",
+  "best_synonym": "demonstrate",
+  "d_antonym": 0.9586288332939148,
+  "d_synonym": 0.8730666041374207,
+  "radius_anchor": 1.1338897943496704,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "pull",
+  "antonym": "push",
+  "best_synonym": "draw",
+  "d_antonym": 0.7974785566329956,
+  "d_synonym": 0.9656542539596558,
+  "radius_anchor": 1.0341928005218506,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "push",
+  "antonym": "pull",
+  "best_synonym": "force",
+  "d_antonym": 0.7974785566329956,
+  "d_synonym": 1.0648534297943115,
+  "radius_anchor": 1.0455459356307983,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "qualify",
+  "antonym": "disqualify",
+  "best_synonym": "dispose",
+  "d_antonym": 1.0071650743484497,
+  "d_synonym": 1.1352765560150146,
+  "radius_anchor": 1.1361733675003052,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "question",
+  "antonym": "answer",
+  "best_synonym": "query",
+  "d_antonym": 0.9827002286911011,
+  "d_synonym": 0.945958137512207,
+  "radius_anchor": 1.1435508728027344,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "quickly",
+  "antonym": "slowly",
+  "best_synonym": "rapidly",
+  "d_antonym": 0.8645220994949341,
+  "d_synonym": 0.6334975361824036,
+  "radius_anchor": 1.1038819551467896,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "raise",
+  "antonym": "level",
+  "best_synonym": "erect",
+  "d_antonym": 1.2072628736495972,
+  "d_synonym": 1.1834715604782104,
+  "radius_anchor": 1.1642855405807495,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "raise",
+  "antonym": "lower",
+  "best_synonym": "elevate",
+  "d_antonym": 1.1598601341247559,
+  "d_synonym": 1.0166248083114624,
+  "radius_anchor": 1.1642855405807495,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "rarely",
+  "antonym": "often",
+  "best_synonym": "seldom",
+  "d_antonym": 0.8371517658233643,
+  "d_synonym": 0.5074324607849121,
+  "radius_anchor": 1.1010322570800781,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ravel",
+  "antonym": "unravel",
+  "best_synonym": "tangle",
+  "d_antonym": 1.1403967142105103,
+  "d_synonym": 1.1487998962402344,
+  "radius_anchor": 1.1522622108459473,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "real",
+  "antonym": "unreal",
+  "best_synonym": "existent",
+  "d_antonym": 1.1558237075805664,
+  "d_synonym": 1.2471280097961426,
+  "radius_anchor": 1.1651322841644287,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "rear",
+  "antonym": "front",
+  "best_synonym": "backside",
+  "d_antonym": 0.9834121465682983,
+  "d_synonym": 1.0777822732925415,
+  "radius_anchor": 1.092379093170166,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reasonable",
+  "antonym": "unreasonable",
+  "best_synonym": "sensible",
+  "d_antonym": 0.9213885068893433,
+  "d_synonym": 0.861417829990387,
+  "radius_anchor": 1.0603444576263428,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reasonably",
+  "antonym": "unreasonably",
+  "best_synonym": "fairly",
+  "d_antonym": 1.0146753787994385,
+  "d_synonym": 0.6932281851768494,
+  "radius_anchor": 1.056682825088501,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reassure",
+  "antonym": "worry",
+  "best_synonym": "assure",
+  "d_antonym": 1.1239386796951294,
+  "d_synonym": 0.8918219804763794,
+  "radius_anchor": 1.0887900590896606,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "record",
+  "antonym": "erase",
+  "best_synonym": "tape",
+  "d_antonym": 1.2134519815444946,
+  "d_synonym": 1.0628052949905396,
+  "radius_anchor": 1.1183170080184937,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reduce",
+  "antonym": "gain",
+  "best_synonym": "slim",
+  "d_antonym": 1.184272050857544,
+  "d_synonym": 1.1063064336776733,
+  "radius_anchor": 1.0827515125274658,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "refresh",
+  "antonym": "tire",
+  "best_synonym": "freshen",
+  "d_antonym": 1.1191102266311646,
+  "d_synonym": 1.0108320713043213,
+  "radius_anchor": 1.0519697666168213,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "refuse",
+  "antonym": "accept",
+  "best_synonym": "reject",
+  "d_antonym": 1.048488736152649,
+  "d_synonym": 0.8489266037940979,
+  "radius_anchor": 1.100176453590393,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "regress",
+  "antonym": "progress",
+  "best_synonym": "retrograde",
+  "d_antonym": 1.1245144605636597,
+  "d_synonym": 1.1273149251937866,
+  "radius_anchor": 1.13314950466156,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reject",
+  "antonym": "admit",
+  "best_synonym": "refuse",
+  "d_antonym": 1.0800803899765015,
+  "d_synonym": 0.8489266037940979,
+  "radius_anchor": 1.0446418523788452,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "relative",
+  "antonym": "absolute",
+  "best_synonym": "comparative",
+  "d_antonym": 0.9952308535575867,
+  "d_synonym": 1.0025428533554077,
+  "radius_anchor": 1.1288138628005981,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "relax",
+  "antonym": "tense",
+  "best_synonym": "unwind",
+  "d_antonym": 1.0960005521774292,
+  "d_synonym": 0.9109486937522888,
+  "radius_anchor": 1.0770814418792725,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reliable",
+  "antonym": "unreliable",
+  "best_synonym": "dependable",
+  "d_antonym": 0.7954004406929016,
+  "d_synonym": 0.6406748294830322,
+  "radius_anchor": 1.0439518690109253,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "remember",
+  "antonym": "forget",
+  "best_synonym": "recollect",
+  "d_antonym": 1.0291603803634644,
+  "d_synonym": 0.8884674310684204,
+  "radius_anchor": 1.1762824058532715,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "repair",
+  "antonym": "break",
+  "best_synonym": "restore",
+  "d_antonym": 1.180919885635376,
+  "d_synonym": 0.9177303314208984,
+  "radius_anchor": 1.0598480701446533,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "repel",
+  "antonym": "attract",
+  "best_synonym": "drive",
+  "d_antonym": 1.0562857389450073,
+  "d_synonym": 1.1830281019210815,
+  "radius_anchor": 1.1157163381576538,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "resident",
+  "antonym": "nonresident",
+  "best_synonym": "occupant",
+  "d_antonym": 1.1013423204421997,
+  "d_synonym": 0.9850745797157288,
+  "radius_anchor": 1.058531641960144,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "resist",
+  "antonym": "surrender",
+  "best_synonym": "withstand",
+  "d_antonym": 1.095802903175354,
+  "d_synonym": 1.015112042427063,
+  "radius_anchor": 1.0773409605026245,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "respect",
+  "antonym": "disrespect",
+  "best_synonym": "regard",
+  "d_antonym": 0.9956328868865967,
+  "d_synonym": 0.8518197536468506,
+  "radius_anchor": 1.1593811511993408,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "restful",
+  "antonym": "restless",
+  "best_synonym": "relaxing",
+  "d_antonym": 0.9972184896469116,
+  "d_synonym": 0.9415465593338013,
+  "radius_anchor": 1.0759336948394775,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "restless",
+  "antonym": "restful",
+  "best_synonym": "uneasy",
+  "d_antonym": 0.9972184896469116,
+  "d_synonym": 0.9171758890151978,
+  "radius_anchor": 1.027888298034668,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "reward",
+  "antonym": "penalty",
+  "best_synonym": "advantage",
+  "d_antonym": 1.068202018737793,
+  "d_synonym": 1.1669944524765015,
+  "radius_anchor": 1.0796219110488892,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "right",
+  "antonym": "wrong",
+  "best_synonym": "correct",
+  "d_antonym": 1.0300846099853516,
+  "d_synonym": 0.9679914116859436,
+  "radius_anchor": 1.2124767303466797,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "right",
+  "antonym": "wrongly",
+  "best_synonym": "correctly",
+  "d_antonym": 1.216179609298706,
+  "d_synonym": 1.1535532474517822,
+  "radius_anchor": 1.2124767303466797,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "ripe",
+  "antonym": "green",
+  "best_synonym": "mature",
+  "d_antonym": 1.1529369354248047,
+  "d_synonym": 0.9822825193405151,
+  "radius_anchor": 1.069269061088562,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "rise",
+  "antonym": "fall",
+  "best_synonym": "rising",
+  "d_antonym": 1.0067600011825562,
+  "d_synonym": 0.8096820116043091,
+  "radius_anchor": 1.1224595308303833,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "rise",
+  "antonym": "set",
+  "best_synonym": "ascend",
+  "d_antonym": 1.1975313425064087,
+  "d_synonym": 0.9786222577095032,
+  "radius_anchor": 1.1224595308303833,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "rough",
+  "antonym": "smooth",
+  "best_synonym": "rocky",
+  "d_antonym": 0.9247950911521912,
+  "d_synonym": 0.9417263865470886,
+  "radius_anchor": 1.058733582496643,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "round",
+  "antonym": "square",
+  "best_synonym": "circular",
+  "d_antonym": 1.0858253240585327,
+  "d_synonym": 1.017165184020996,
+  "radius_anchor": 1.1259636878967285,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "rush",
+  "antonym": "delay",
+  "best_synonym": "hurry",
+  "d_antonym": 1.0292048454284668,
+  "d_synonym": 0.9142220616340637,
+  "radius_anchor": 1.0675594806671143,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "rush",
+  "antonym": "linger",
+  "best_synonym": "speed",
+  "d_antonym": 1.112115502357483,
+  "d_synonym": 1.0358426570892334,
+  "radius_anchor": 1.0675594806671143,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sadness",
+  "antonym": "happiness",
+  "best_synonym": "unhappiness",
+  "d_antonym": 0.9074302315711975,
+  "d_synonym": 0.8835236430168152,
+  "radius_anchor": 1.0270566940307617,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "saturated",
+  "antonym": "unsaturated",
+  "best_synonym": "concentrated",
+  "d_antonym": 0.9472601413726807,
+  "d_synonym": 1.0410523414611816,
+  "radius_anchor": 1.0816460847854614,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "seated",
+  "antonym": "standing",
+  "best_synonym": "sitting",
+  "d_antonym": 0.9348793625831604,
+  "d_synonym": 0.7863608598709106,
+  "radius_anchor": 1.0717012882232666,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "segregation",
+  "antonym": "integration",
+  "best_synonym": "sequestration",
+  "d_antonym": 0.9745302200317383,
+  "d_synonym": 1.130885362625122,
+  "radius_anchor": 1.0654257535934448,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sensible",
+  "antonym": "insensible",
+  "best_synonym": "sensitive",
+  "d_antonym": 1.0944963693618774,
+  "d_synonym": 0.9653768539428711,
+  "radius_anchor": 1.0730074644088745,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "septic",
+  "antonym": "antiseptic",
+  "best_synonym": "infected",
+  "d_antonym": 1.0738303661346436,
+  "d_synonym": 1.151310920715332,
+  "radius_anchor": 1.06377112865448,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "short",
+  "antonym": "tall",
+  "best_synonym": "little",
+  "d_antonym": 1.0954225063323975,
+  "d_synonym": 1.1121447086334229,
+  "radius_anchor": 1.146448016166687,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "shrink",
+  "antonym": "stretch",
+  "best_synonym": "contract",
+  "d_antonym": 1.0476906299591064,
+  "d_synonym": 1.1071648597717285,
+  "radius_anchor": 1.076823353767395,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "shut",
+  "antonym": "open",
+  "best_synonym": "closed",
+  "d_antonym": 1.0500448942184448,
+  "d_synonym": 0.8986561894416809,
+  "radius_anchor": 1.0998347997665405,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "significant",
+  "antonym": "insignificant",
+  "best_synonym": "important",
+  "d_antonym": 0.9995462894439697,
+  "d_synonym": 0.9044104218482971,
+  "radius_anchor": 1.0741504430770874,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "silence",
+  "antonym": "sound",
+  "best_synonym": "quiet",
+  "d_antonym": 1.1564220190048218,
+  "d_synonym": 0.8922276496887207,
+  "radius_anchor": 1.1004420518875122,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sink",
+  "antonym": "float",
+  "best_synonym": "settle",
+  "d_antonym": 1.053417444229126,
+  "d_synonym": 1.085913062095642,
+  "radius_anchor": 1.0690741539001465,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sister",
+  "antonym": "brother",
+  "best_synonym": "sis",
+  "d_antonym": 0.6072997450828552,
+  "d_synonym": 1.014910101890564,
+  "radius_anchor": 1.081503987312317,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sleep",
+  "antonym": "wake",
+  "best_synonym": "slumber",
+  "d_antonym": 1.0777825117111206,
+  "d_synonym": 0.910878598690033,
+  "radius_anchor": 1.0704058408737183,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "slowly",
+  "antonym": "quickly",
+  "best_synonym": "slow",
+  "d_antonym": 0.8645220994949341,
+  "d_synonym": 0.8956321477890015,
+  "radius_anchor": 1.0786241292953491,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "small",
+  "antonym": "large",
+  "best_synonym": "little",
+  "d_antonym": 0.7813760042190552,
+  "d_synonym": 0.9249426126480103,
+  "radius_anchor": 1.1236255168914795,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "soft",
+  "antonym": "hard",
+  "best_synonym": "diffuse",
+  "d_antonym": 0.9351710081100464,
+  "d_synonym": 1.0714566707611084,
+  "radius_anchor": 1.0601392984390259,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "softly",
+  "antonym": "loudly",
+  "best_synonym": "quietly",
+  "d_antonym": 0.8831416368484497,
+  "d_synonym": 0.7364655137062073,
+  "radius_anchor": 1.0564411878585815,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "software",
+  "antonym": "hardware",
+  "best_synonym": "package",
+  "d_antonym": 0.9240257143974304,
+  "d_synonym": 1.0756504535675049,
+  "radius_anchor": 1.039753794670105,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "solved",
+  "antonym": "unsolved",
+  "best_synonym": "resolved",
+  "d_antonym": 0.9693859815597534,
+  "d_synonym": 0.8466643691062927,
+  "radius_anchor": 1.0546469688415527,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "son",
+  "antonym": "daughter",
+  "best_synonym": "boy",
+  "d_antonym": 0.7560002207756042,
+  "d_synonym": 0.961110532283783,
+  "radius_anchor": 1.1119011640548706,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sonic",
+  "antonym": "subsonic",
+  "best_synonym": "transonic",
+  "d_antonym": 1.058392882347107,
+  "d_synonym": 1.1111003160476685,
+  "radius_anchor": 0.9924558401107788,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "sonic",
+  "antonym": "supersonic",
+  "best_synonym": "transonic",
+  "d_antonym": 0.9679601192474365,
+  "d_synonym": 1.1111003160476685,
+  "radius_anchor": 0.9924558401107788,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "specialise",
+  "antonym": "diversify",
+  "best_synonym": "specialize",
+  "d_antonym": 1.0736874341964722,
+  "d_synonym": 0.6241647601127625,
+  "radius_anchor": 1.1492104530334473,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "specialize",
+  "antonym": "diversify",
+  "best_synonym": "specialise",
+  "d_antonym": 1.0493404865264893,
+  "d_synonym": 0.6241647601127625,
+  "radius_anchor": 1.1363224983215332,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "specific",
+  "antonym": "general",
+  "best_synonym": "particular",
+  "d_antonym": 1.0864430665969849,
+  "d_synonym": 0.7144392728805542,
+  "radius_anchor": 1.1061294078826904,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "specify",
+  "antonym": "generalize",
+  "best_synonym": "specialize",
+  "d_antonym": 1.0959327220916748,
+  "d_synonym": 1.0159070491790771,
+  "radius_anchor": 1.077642798423767,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "spread",
+  "antonym": "gather",
+  "best_synonym": "distribute",
+  "d_antonym": 1.0806434154510498,
+  "d_synonym": 1.0560001134872437,
+  "radius_anchor": 1.115317463874817,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "start",
+  "antonym": "finish",
+  "best_synonym": "beginning",
+  "d_antonym": 1.077211618423462,
+  "d_synonym": 0.7656860947608948,
+  "radius_anchor": 1.1451011896133423,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "start",
+  "antonym": "stop",
+  "best_synonym": "go",
+  "d_antonym": 1.0580092668533325,
+  "d_synonym": 1.1032055616378784,
+  "radius_anchor": 1.1451011896133423,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "stay",
+  "antonym": "change",
+  "best_synonym": "remain",
+  "d_antonym": 1.2005306482315063,
+  "d_synonym": 0.8231605887413025,
+  "radius_anchor": 1.1493035554885864,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "stay",
+  "antonym": "move",
+  "best_synonym": "stick",
+  "d_antonym": 1.1055055856704712,
+  "d_synonym": 0.9934127926826477,
+  "radius_anchor": 1.1493035554885864,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "stifle",
+  "antonym": "stimulate",
+  "best_synonym": "dampen",
+  "d_antonym": 1.0821645259857178,
+  "d_synonym": 0.9981285333633423,
+  "radius_anchor": 1.132730484008789,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "stimulate",
+  "antonym": "stifle",
+  "best_synonym": "excite",
+  "d_antonym": 1.0821645259857178,
+  "d_synonym": 1.021875262260437,
+  "radius_anchor": 1.0895072221755981,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "stop",
+  "antonym": "start",
+  "best_synonym": "halt",
+  "d_antonym": 1.0580092668533325,
+  "d_synonym": 0.8898397088050842,
+  "radius_anchor": 1.1299915313720703,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "straight",
+  "antonym": "crooked",
+  "best_synonym": "square",
+  "d_antonym": 1.1508785486221313,
+  "d_synonym": 1.110518455505371,
+  "radius_anchor": 1.1387486457824707,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "strange",
+  "antonym": "familiar",
+  "best_synonym": "unusual",
+  "d_antonym": 1.1061114072799683,
+  "d_synonym": 0.7204399704933167,
+  "radius_anchor": 1.0201191902160645,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "stranger",
+  "antonym": "acquaintance",
+  "best_synonym": "alien",
+  "d_antonym": 1.1378151178359985,
+  "d_synonym": 1.11858069896698,
+  "radius_anchor": 1.167901635169983,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "subscript",
+  "antonym": "superscript",
+  "best_synonym": "inferior",
+  "d_antonym": 0.8382509350776672,
+  "d_synonym": 1.2455439567565918,
+  "radius_anchor": 1.1617423295974731,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "substantive",
+  "antonym": "adjective",
+  "best_synonym": "essential",
+  "d_antonym": 1.1720598936080933,
+  "d_synonym": 1.0810822248458862,
+  "radius_anchor": 1.0694013833999634,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "subtract",
+  "antonym": "add",
+  "best_synonym": "deduct",
+  "d_antonym": 1.1337136030197144,
+  "d_synonym": 1.0798043012619019,
+  "radius_anchor": 1.1369788646697998,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "subtraction",
+  "antonym": "addition",
+  "best_synonym": "deduction",
+  "d_antonym": 1.0678313970565796,
+  "d_synonym": 1.0433460474014282,
+  "radius_anchor": 1.116837739944458,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "succeed",
+  "antonym": "fail",
+  "best_synonym": "win",
+  "d_antonym": 1.0591092109680176,
+  "d_synonym": 1.1205949783325195,
+  "radius_anchor": 1.1385058164596558,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "succeed",
+  "antonym": "precede",
+  "best_synonym": "follow",
+  "d_antonym": 1.1681978702545166,
+  "d_synonym": 1.2188178300857544,
+  "radius_anchor": 1.1385058164596558,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "succumb",
+  "antonym": "survive",
+  "best_synonym": "yield",
+  "d_antonym": 1.0631718635559082,
+  "d_synonym": 1.2361876964569092,
+  "radius_anchor": 1.1054960489273071,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "suffer",
+  "antonym": "enjoy",
+  "best_synonym": "endure",
+  "d_antonym": 1.0690114498138428,
+  "d_synonym": 0.9191701412200928,
+  "radius_anchor": 1.1158595085144043,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sufficiency",
+  "antonym": "insufficiency",
+  "best_synonym": "adequacy",
+  "d_antonym": 1.0057828426361084,
+  "d_synonym": 0.947135865688324,
+  "radius_anchor": 1.1211920976638794,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "sunrise",
+  "antonym": "sunset",
+  "best_synonym": "dawn",
+  "d_antonym": 0.6418405771255493,
+  "d_synonym": 0.7568835616111755,
+  "radius_anchor": 1.0640523433685303,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "superscript",
+  "antonym": "subscript",
+  "best_synonym": "superior",
+  "d_antonym": 0.8382509350776672,
+  "d_synonym": 1.262387990951538,
+  "radius_anchor": 1.1423901319503784,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "sure",
+  "antonym": "unsure",
+  "best_synonym": "certain",
+  "d_antonym": 1.1603254079818726,
+  "d_synonym": 1.0705209970474243,
+  "radius_anchor": 1.240275263786316,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "surgical",
+  "antonym": "medical",
+  "best_synonym": "operative",
+  "d_antonym": 0.8269572854042053,
+  "d_synonym": 1.018284797668457,
+  "radius_anchor": 1.0008074045181274,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "symmetrical",
+  "antonym": "asymmetrical",
+  "best_synonym": "symmetric",
+  "d_antonym": 0.7951309680938721,
+  "d_synonym": 0.7422276735305786,
+  "radius_anchor": 1.0514131784439087,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "symmetry",
+  "antonym": "asymmetry",
+  "best_synonym": "balance",
+  "d_antonym": 0.992565929889679,
+  "d_synonym": 1.1666218042373657,
+  "radius_anchor": 1.1000311374664307,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "synergistic",
+  "antonym": "antagonistic",
+  "best_synonym": "interactive",
+  "d_antonym": 1.01261568069458,
+  "d_synonym": 1.080059289932251,
+  "radius_anchor": 1.0761044025421143,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "tense",
+  "antonym": "relax",
+  "best_synonym": "strain",
+  "d_antonym": 1.0960005521774292,
+  "d_synonym": 1.0920783281326294,
+  "radius_anchor": 1.0980501174926758,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "thermal",
+  "antonym": "nonthermal",
+  "best_synonym": "caloric",
+  "d_antonym": 1.2365753650665283,
+  "d_synonym": 1.1232279539108276,
+  "radius_anchor": 1.052932858467102,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "thickly",
+  "antonym": "thinly",
+  "best_synonym": "densely",
+  "d_antonym": 0.9488390684127808,
+  "d_synonym": 0.8772279620170593,
+  "radius_anchor": 1.0736682415008545,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "thin",
+  "antonym": "fat",
+  "best_synonym": "lean",
+  "d_antonym": 1.0345730781555176,
+  "d_synonym": 1.0746501684188843,
+  "radius_anchor": 1.0707271099090576,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "thinly",
+  "antonym": "thickly",
+  "best_synonym": "thin",
+  "d_antonym": 0.9488390684127808,
+  "d_synonym": 0.9848045706748962,
+  "radius_anchor": 1.0910615921020508,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "tide",
+  "antonym": "ebb",
+  "best_synonym": "surge",
+  "d_antonym": 1.0709619522094727,
+  "d_synonym": 1.0399302244186401,
+  "radius_anchor": 1.1223398447036743,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "timid",
+  "antonym": "brave",
+  "best_synonym": "cautious",
+  "d_antonym": 0.945035994052887,
+  "d_synonym": 0.8727228045463562,
+  "radius_anchor": 1.0129997730255127,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "tire",
+  "antonym": "refresh",
+  "best_synonym": "wear",
+  "d_antonym": 1.1191102266311646,
+  "d_synonym": 1.0933164358139038,
+  "radius_anchor": 1.0439109802246094,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "transparency",
+  "antonym": "opacity",
+  "best_synonym": "transparence",
+  "d_antonym": 0.9666095972061157,
+  "d_synonym": 0.7979357242584229,
+  "radius_anchor": 1.0890552997589111,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "trust",
+  "antonym": "distrust",
+  "best_synonym": "bank",
+  "d_antonym": 0.9003269076347351,
+  "d_synonym": 1.081728458404541,
+  "radius_anchor": 1.1237702369689941,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "trust",
+  "antonym": "mistrust",
+  "best_synonym": "bank",
+  "d_antonym": 0.9160141348838806,
+  "d_synonym": 1.081728458404541,
+  "radius_anchor": 1.1237702369689941,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unaltered",
+  "antonym": "altered",
+  "best_synonym": "unchanged",
+  "d_antonym": 0.9887229204177856,
+  "d_synonym": 0.7776018381118774,
+  "radius_anchor": 1.0971194505691528,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unauthorized",
+  "antonym": "authorized",
+  "best_synonym": "unauthorised",
+  "d_antonym": 1.0101432800292969,
+  "d_synonym": 0.6174185872077942,
+  "radius_anchor": 1.0981409549713135,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unbroken",
+  "antonym": "broken",
+  "best_synonym": "kept",
+  "d_antonym": 1.0250459909439087,
+  "d_synonym": 1.1768229007720947,
+  "radius_anchor": 1.0843454599380493,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "uncertain",
+  "antonym": "certain",
+  "best_synonym": "unsure",
+  "d_antonym": 1.1217689514160156,
+  "d_synonym": 0.8528638482093811,
+  "radius_anchor": 1.0511837005615234,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "uncertainty",
+  "antonym": "certainty",
+  "best_synonym": "doubt",
+  "d_antonym": 0.8752634525299072,
+  "d_synonym": 0.9866744875907898,
+  "radius_anchor": 1.0700650215148926,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unclean",
+  "antonym": "clean",
+  "best_synonym": "impure",
+  "d_antonym": 1.0694986581802368,
+  "d_synonym": 0.9600054025650024,
+  "radius_anchor": 1.1144044399261475,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "uncompromising",
+  "antonym": "compromising",
+  "best_synonym": "inflexible",
+  "d_antonym": 1.0108915567398071,
+  "d_synonym": 0.8932855129241943,
+  "radius_anchor": 0.9986292719841003,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "uncover",
+  "antonym": "cover",
+  "best_synonym": "expose",
+  "d_antonym": 1.1297430992126465,
+  "d_synonym": 0.9334532022476196,
+  "radius_anchor": 1.0653787851333618,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "uncut",
+  "antonym": "cut",
+  "best_synonym": "rough",
+  "d_antonym": 1.1752036809921265,
+  "d_synonym": 1.1790465116500854,
+  "radius_anchor": 1.1019985675811768,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "undefined",
+  "antonym": "defined",
+  "best_synonym": "vague",
+  "d_antonym": 1.0603383779525757,
+  "d_synonym": 1.0080597400665283,
+  "radius_anchor": 1.1067659854888916,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "undesirable",
+  "antonym": "desirable",
+  "best_synonym": "unwanted",
+  "d_antonym": 0.7463696599006653,
+  "d_synonym": 0.658860445022583,
+  "radius_anchor": 1.0399056673049927,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unfair",
+  "antonym": "fair",
+  "best_synonym": "unjust",
+  "d_antonym": 0.9198694825172424,
+  "d_synonym": 0.7475175857543945,
+  "radius_anchor": 1.046694278717041,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unfavorable",
+  "antonym": "favorable",
+  "best_synonym": "unfavourable",
+  "d_antonym": 0.7319883108139038,
+  "d_synonym": 0.49516621232032776,
+  "radius_anchor": 1.0653252601623535,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unfold",
+  "antonym": "fold",
+  "best_synonym": "spread",
+  "d_antonym": 1.121780276298523,
+  "d_synonym": 1.0270051956176758,
+  "radius_anchor": 1.1235790252685547,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unfortunately",
+  "antonym": "fortunately",
+  "best_synonym": "alas",
+  "d_antonym": 0.8143734335899353,
+  "d_synonym": 1.0699412822723389,
+  "radius_anchor": 1.075906753540039,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unintentionally",
+  "antonym": "intentionally",
+  "best_synonym": "accidentally",
+  "d_antonym": 0.8904438614845276,
+  "d_synonym": 0.7088547348976135,
+  "radius_anchor": 1.0740628242492676,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "union",
+  "antonym": "separation",
+  "best_synonym": "unification",
+  "d_antonym": 1.111261010169983,
+  "d_synonym": 1.1038028001785278,
+  "radius_anchor": 1.075793743133545,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "unite",
+  "antonym": "divide",
+  "best_synonym": "unify",
+  "d_antonym": 1.0398064851760864,
+  "d_synonym": 0.8842681646347046,
+  "radius_anchor": 1.1003040075302124,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unknowingly",
+  "antonym": "knowingly",
+  "best_synonym": "unwittingly",
+  "d_antonym": 0.9019160866737366,
+  "d_synonym": 0.4984993636608124,
+  "radius_anchor": 1.0685313940048218,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unlike",
+  "antonym": "like",
+  "best_synonym": "dissimilar",
+  "d_antonym": 1.0610179901123047,
+  "d_synonym": 1.0085406303405762,
+  "radius_anchor": 1.1449878215789795,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unlimited",
+  "antonym": "limited",
+  "best_synonym": "limitless",
+  "d_antonym": 0.9743286967277527,
+  "d_synonym": 0.7513650059700012,
+  "radius_anchor": 1.0862535238265991,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unmarried",
+  "antonym": "married",
+  "best_synonym": "single",
+  "d_antonym": 0.9189239740371704,
+  "d_synonym": 1.1740195751190186,
+  "radius_anchor": 1.0785053968429565,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unsolved",
+  "antonym": "solved",
+  "best_synonym": "unresolved",
+  "d_antonym": 0.9693859815597534,
+  "d_synonym": 0.8414390683174133,
+  "radius_anchor": 1.1091424226760864,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "unsure",
+  "antonym": "sure",
+  "best_synonym": "uncertain",
+  "d_antonym": 1.1603254079818726,
+  "d_synonym": 0.8528638482093811,
+  "radius_anchor": 1.115535020828247,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "up",
+  "antonym": "down",
+  "best_synonym": "upwards",
+  "d_antonym": 0.9672451615333557,
+  "d_synonym": 0.9993447661399841,
+  "radius_anchor": 1.2107434272766113,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "upland",
+  "antonym": "lowland",
+  "best_synonym": "highland",
+  "d_antonym": 0.8389051556587219,
+  "d_synonym": 0.8688358664512634,
+  "radius_anchor": 1.043223261833191,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "uppercase",
+  "antonym": "lowercase",
+  "best_synonym": "capital",
+  "d_antonym": 0.7644761204719543,
+  "d_synonym": 1.1769737005233765,
+  "radius_anchor": 1.0730127096176147,
+  "antonym_admitted": true,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "upward",
+  "antonym": "downward",
+  "best_synonym": "upwards",
+  "d_antonym": 0.6365473866462708,
+  "d_synonym": 0.5920466780662537,
+  "radius_anchor": 1.0765047073364258,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "upwards",
+  "antonym": "downwards",
+  "best_synonym": "upward",
+  "d_antonym": 0.7723836302757263,
+  "d_synonym": 0.5920466780662537,
+  "radius_anchor": 1.1141246557235718,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "useful",
+  "antonym": "useless",
+  "best_synonym": "utile",
+  "d_antonym": 0.9668647050857544,
+  "d_synonym": 0.8815945386886597,
+  "radius_anchor": 1.0912092924118042,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "vertical",
+  "antonym": "horizontal",
+  "best_synonym": "perpendicular",
+  "d_antonym": 0.6334002017974854,
+  "d_synonym": 1.0925090312957764,
+  "radius_anchor": 1.0106449127197266,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "vertical",
+  "antonym": "inclined",
+  "best_synonym": "perpendicular",
+  "d_antonym": 1.1380020380020142,
+  "d_synonym": 1.0925090312957764,
+  "radius_anchor": 1.0106449127197266,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "victory",
+  "antonym": "defeat",
+  "best_synonym": "triumph",
+  "d_antonym": 0.8692657947540283,
+  "d_synonym": 0.7676615715026855,
+  "radius_anchor": 1.0774295330047607,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "waste",
+  "antonym": "conserve",
+  "best_synonym": "blow",
+  "d_antonym": 1.1902495622634888,
+  "d_synonym": 1.1594280004501343,
+  "radius_anchor": 1.0892455577850342,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "well",
+  "antonym": "ill",
+  "best_synonym": "good",
+  "d_antonym": 1.0878264904022217,
+  "d_synonym": 1.0951684713363647,
+  "radius_anchor": 1.2091673612594604,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "wellness",
+  "antonym": "illness",
+  "best_synonym": "health",
+  "d_antonym": 1.0105299949645996,
+  "d_synonym": 0.8902226686477661,
+  "radius_anchor": 1.025470495223999,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "wholly",
+  "antonym": "partly",
+  "best_synonym": "completely",
+  "d_antonym": 0.9454653859138489,
+  "d_synonym": 0.7191766500473022,
+  "radius_anchor": 1.0700287818908691,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "wide",
+  "antonym": "narrow",
+  "best_synonym": "broad",
+  "d_antonym": 0.923561692237854,
+  "d_synonym": 0.7431997060775757,
+  "radius_anchor": 1.1154450178146362,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "widening",
+  "antonym": "narrowing",
+  "best_synonym": "broadening",
+  "d_antonym": 0.8630164265632629,
+  "d_synonym": 0.8120176196098328,
+  "radius_anchor": 1.0550917387008667,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "win",
+  "antonym": "lose",
+  "best_synonym": "gain",
+  "d_antonym": 1.0268291234970093,
+  "d_synonym": 0.9950150847434998,
+  "radius_anchor": 1.1098469495773315,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "wind",
+  "antonym": "unwind",
+  "best_synonym": "roll",
+  "d_antonym": 1.2180795669555664,
+  "d_synonym": 1.0745011568069458,
+  "radius_anchor": 1.0447653532028198,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "winner",
+  "antonym": "loser",
+  "best_synonym": "victor",
+  "d_antonym": 0.8988658785820007,
+  "d_synonym": 0.8755975961685181,
+  "radius_anchor": 1.1081533432006836,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "withdraw",
+  "antonym": "deposit",
+  "best_synonym": "draw",
+  "d_antonym": 1.0694409608840942,
+  "d_synonym": 1.0579571723937988,
+  "radius_anchor": 1.1182960271835327,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "worry",
+  "antonym": "reassure",
+  "best_synonym": "vex",
+  "d_antonym": 1.1239386796951294,
+  "d_synonym": 1.1278014183044434,
+  "radius_anchor": 1.1310311555862427,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "worse",
+  "antonym": "better",
+  "best_synonym": "worsened",
+  "d_antonym": 0.9462350606918335,
+  "d_synonym": 1.0071040391921997,
+  "radius_anchor": 1.208567500114441,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "worsen",
+  "antonym": "better",
+  "best_synonym": "exacerbate",
+  "d_antonym": 1.2364819049835205,
+  "d_synonym": 0.7376075387001038,
+  "radius_anchor": 1.143080711364746,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "wrong",
+  "antonym": "right",
+  "best_synonym": "incorrect",
+  "d_antonym": 1.0300846099853516,
+  "d_synonym": 0.7971731424331665,
+  "radius_anchor": 1.1792545318603516,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "wrongly",
+  "antonym": "right",
+  "best_synonym": "incorrectly",
+  "d_antonym": 1.216179609298706,
+  "d_synonym": 0.6950016021728516,
+  "radius_anchor": 1.0700048208236694,
+  "antonym_admitted": false,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "yield",
+  "antonym": "stand",
+  "best_synonym": "relent",
+  "d_antonym": 1.1798617839813232,
+  "d_synonym": 1.1889793872833252,
+  "radius_anchor": 1.133161187171936,
+  "antonym_admitted": false,
+  "synonym_admitted": false
+ },
+ {
+  "anchor": "young",
+  "antonym": "aged",
+  "best_synonym": "youth",
+  "d_antonym": 1.0404936075210571,
+  "d_synonym": 0.8431835174560547,
+  "radius_anchor": 1.1176559925079346,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ },
+ {
+  "anchor": "young",
+  "antonym": "old",
+  "best_synonym": "immature",
+  "d_antonym": 1.051780104637146,
+  "d_synonym": 1.0795015096664429,
+  "radius_anchor": 1.1176559925079346,
+  "antonym_admitted": true,
+  "synonym_admitted": true
+ }
+]

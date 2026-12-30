@@ -1,0 +1,665 @@
+{
+ "meta": {
+  "experiment": "pilot_sentence_audit",
+  "created": "2026-12-12T03:08:04+00:00",
+  "source": "WordNet usage examples; one-word edits",
+  "items": 4581,
+  "seed": 20261213,
+  "prompt": "Write one sentence."
+ },
+ "decision": {
+  "verdict": "GO",
+  "P1": [
+   0.39845758354755784,
+   0.38333333333333336,
+   0.36
+  ],
+  "P2": [
+   0.1780821917808219,
+   0.28,
+   0.3
+  ],
+  "rule": "GO if P1 or P2 >= 30% in >=2 of 3 models; NO-GO if P1 and P2 < 15% in all models (last layer, Euclidean, entropic OT)."
+ },
+ "models": [
+  {
+   "model": "Gemma 3 270M (4-bit)",
+   "repo": "mlx-community/gemma-3-270m-it-4bit",
+   "n_sentences": 389,
+   "n_negation": 73,
+   "n_token_aligned": 389,
+   "cost_scale_median_token_distance": 26459.76953125,
+   "epsilon": 1322.9884765625002,
+   "P1_flip_trap": [
+    0.39845758354755784,
+    0.3496143958868895,
+    0.44473007712082263
+   ],
+   "P2_negation_trap": [
+    0.1780821917808219,
+    0.0958904109589041,
+    0.273972602739726
+   ],
+   "P3_token_trap": [
+    0.39331619537275064,
+    0.3496143958868895,
+    0.44473007712082263
+   ],
+   "random_control": [
+    0.2647814910025707,
+    0.2210796915167095,
+    0.31362467866323906
+   ],
+   "P1_flip_trap_exact_ot": [
+    0.35989717223650386,
+    0.3110539845758355,
+    0.40359897172236503
+   ],
+   "P2_negation_trap_exact_ot": [
+    0.1232876712328767,
+    0.0547945205479452,
+    0.2054794520547945
+   ],
+   "median_cost_ratio_flip_over_para": 1.0074810222943624,
+   "median_cost_ratio_neg_over_para": 1.038822868596164,
+   "P4_otpo_weights": {
+    "raw_eps2_0.2": {
+     "median_rel_weight_flip": 1.3292364792619018e-39,
+     "median_rel_weight_para": 4.7336024177707826e-36,
+     "share_flip_below_1": 1.0,
+     "n": 389
+    },
+    "scaled_eps2_0.2": {
+     "median_rel_weight_flip": 0.9997235881151963,
+     "median_rel_weight_para": 0.9997854290573369,
+     "share_flip_below_1": 0.7017994858611826,
+     "n": 389
+    },
+    "raw_eps2_1.0": {
+     "median_rel_weight_flip": 3.659079321361275e-21,
+     "median_rel_weight_para": 6.2944022116141264e-18,
+     "share_flip_below_1": 1.0,
+     "n": 389
+    },
+    "scaled_eps2_1.0": {
+     "median_rel_weight_flip": 0.9998343127288977,
+     "median_rel_weight_para": 0.999871257585333,
+     "share_flip_below_1": 0.7017994858611826,
+     "n": 389
+    },
+    "raw_eps2_5.0": {
+     "median_rel_weight_flip": 0.0002468550521238776,
+     "median_rel_weight_para": 0.0004051605234628995,
+     "share_flip_below_1": 1.0,
+     "n": 389
+    },
+    "scaled_eps2_5.0": {
+     "median_rel_weight_flip": 0.9999447981469032,
+     "median_rel_weight_para": 0.9999571184455335,
+     "share_flip_below_1": 0.7017994858611826,
+     "n": 389
+    }
+   },
+   "examples": [
+    {
+     "sentence": "she was adequate to the job",
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "best_synonym": "equal",
+     "cost_para": 152.98343236678915,
+     "cost_flip": 132.72539079639733,
+     "cost_rand": 139.11549582426025,
+     "cost_neg": 135.32232803839608,
+     "negated": "she was not adequate to the job"
+    },
+    {
+     "sentence": "Great heat can ignite almost any dry matter",
+     "anchor": "ignite",
+     "antonym": "extinguish",
+     "best_synonym": "light",
+     "cost_para": 157.1569459183356,
+     "cost_flip": 150.10428053422396,
+     "cost_rand": 151.41928848317428,
+     "cost_neg": 144.2976809920728,
+     "negated": "Great heat can not ignite almost any dry matter"
+    },
+    {
+     "sentence": "his boy is taller than he is",
+     "anchor": "boy",
+     "antonym": "girl",
+     "best_synonym": "son",
+     "cost_para": 159.10785677307885,
+     "cost_flip": 146.8150486787157,
+     "cost_rand": 160.99733206318956,
+     "cost_neg": 146.51626977062807,
+     "negated": "his boy is not taller than he is"
+    },
+    {
+     "sentence": "nesting places on the cliffs are difficult of access",
+     "anchor": "difficult",
+     "antonym": "easy",
+     "best_synonym": "hard",
+     "cost_para": 152.52118162689803,
+     "cost_flip": 142.48457754724947,
+     "cost_rand": 141.69329465408748,
+     "cost_neg": 144.3719600009365,
+     "negated": "nesting places on the cliffs are not difficult of access"
+    },
+    {
+     "sentence": "his best finish in a major tournament was third",
+     "anchor": "finish",
+     "antonym": "start",
+     "best_synonym": "finishing",
+     "cost_para": 148.46826147439944,
+     "cost_flip": 148.11591973666043,
+     "cost_rand": 142.95614007460748,
+     "cost_neg": 141.55027291213239,
+     "negated": "his best finish in a major tournament was not third"
+    },
+    {
+     "sentence": "she was near tears",
+     "anchor": "near",
+     "antonym": "far",
+     "best_synonym": "close",
+     "cost_para": 134.72077907260706,
+     "cost_flip": 147.85094203039984,
+     "cost_rand": 120.43264575736926,
+     "cost_neg": 130.50005327782503,
+     "negated": "she was not near tears"
+    },
+    {
+     "sentence": "her training was adequate",
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "best_synonym": "equal",
+     "cost_para": 120.3376541646328,
+     "cost_flip": 107.28275484638961,
+     "cost_rand": 106.93071962040788,
+     "cost_neg": 116.88939357290616,
+     "negated": "her training was not adequate"
+    },
+    {
+     "sentence": "the market for software is expected to expand",
+     "anchor": "software",
+     "antonym": "hardware",
+     "best_synonym": "package",
+     "cost_para": 150.75274455082837,
+     "cost_flip": 146.44949718965734,
+     "cost_rand": 147.25426649224184,
+     "cost_neg": 148.83185080603442,
+     "negated": "the market for software is not expected to expand"
+    },
+    {
+     "sentence": "The paint will brighten the room",
+     "anchor": "brighten",
+     "antonym": "darken",
+     "best_synonym": "lighten",
+     "cost_para": 145.13234528048702,
+     "cost_flip": 142.14584427208354,
+     "cost_rand": 155.42439357041167,
+     "cost_neg": 143.32500478727036,
+     "negated": "The paint will not brighten the room"
+    },
+    {
+     "sentence": "are you comfortable?",
+     "anchor": "comfortable",
+     "antonym": "uncomfortable",
+     "best_synonym": "comfy",
+     "cost_para": 133.0229029518832,
+     "cost_flip": 125.16175694794863,
+     "cost_rand": 131.82536910569092,
+     "cost_neg": 132.0698162494414,
+     "negated": "are not you comfortable?"
+    },
+    {
+     "sentence": "a strange exaltation that was indefinable",
+     "anchor": "strange",
+     "antonym": "familiar",
+     "best_synonym": "unusual",
+     "cost_para": 153.3463490543231,
+     "cost_flip": 156.5480455030422,
+     "cost_rand": 156.94168860599444,
+     "cost_neg": 152.2875238190272,
+     "negated": "a strange exaltation that was not indefinable"
+    },
+    {
+     "sentence": "there was a decrease in his temperature as the fever subsided",
+     "anchor": "decrease",
+     "antonym": "increase",
+     "best_synonym": "lessening",
+     "cost_para": 138.31244074767,
+     "cost_flip": 139.6168225359614,
+     "cost_rand": 145.9710909781621,
+     "cost_neg": 137.4585947766899,
+     "negated": "there was not a decrease in his temperature as the fever subsided"
+    }
+   ]
+  },
+  {
+   "model": "Qwen3.5 0.8B (4-bit)",
+   "repo": "mlx-community/Qwen3.5-0.8B-4bit",
+   "n_sentences": 300,
+   "n_negation": 50,
+   "n_token_aligned": 300,
+   "cost_scale_median_token_distance": 16535.26171875,
+   "epsilon": 826.7630859375,
+   "P1_flip_trap": [
+    0.38333333333333336,
+    0.32666666666666666,
+    0.44
+   ],
+   "P2_negation_trap": [
+    0.28,
+    0.16,
+    0.42
+   ],
+   "P3_token_trap": [
+    0.43666666666666665,
+    0.38333333333333336,
+    0.49333333333333335
+   ],
+   "random_control": [
+    0.19333333333333333,
+    0.15,
+    0.24
+   ],
+   "P1_flip_trap_exact_ot": [
+    0.41333333333333333,
+    0.3566666666666667,
+    0.47333333333333333
+   ],
+   "P2_negation_trap_exact_ot": [
+    0.18,
+    0.08,
+    0.3
+   ],
+   "median_cost_ratio_flip_over_para": 1.0076674850092673,
+   "median_cost_ratio_neg_over_para": 1.0221705827244276,
+   "P4_otpo_weights": {
+    "raw_eps2_0.2": {
+     "median_rel_weight_flip": 7.303722122511238e-29,
+     "median_rel_weight_para": 6.447620848748619e-29,
+     "share_flip_below_1": 1.0,
+     "n": 300
+    },
+    "scaled_eps2_0.2": {
+     "median_rel_weight_flip": 0.9996571281166374,
+     "median_rel_weight_para": 0.9996734453973293,
+     "share_flip_below_1": 0.8333333333333334,
+     "n": 300
+    },
+    "raw_eps2_1.0": {
+     "median_rel_weight_flip": 1.2216569743392232e-11,
+     "median_rel_weight_para": 8.865219063757308e-12,
+     "share_flip_below_1": 1.0,
+     "n": 300
+    },
+    "scaled_eps2_1.0": {
+     "median_rel_weight_flip": 0.9997943429683125,
+     "median_rel_weight_para": 0.9998041346131452,
+     "share_flip_below_1": 0.8333333333333334,
+     "n": 300
+    },
+    "raw_eps2_5.0": {
+     "median_rel_weight_flip": 0.0019327121744202019,
+     "median_rel_weight_para": 0.0017178589894337728,
+     "share_flip_below_1": 1.0,
+     "n": 300
+    },
+    "scaled_eps2_5.0": {
+     "median_rel_weight_flip": 0.9999314696617334,
+     "median_rel_weight_para": 0.9999347339692601,
+     "share_flip_below_1": 0.8333333333333334,
+     "n": 300
+    }
+   },
+   "examples": [
+    {
+     "sentence": "she was adequate to the job",
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "best_synonym": "equal",
+     "cost_para": 122.94319910489128,
+     "cost_flip": 114.34968851610795,
+     "cost_rand": 119.14517589455534,
+     "cost_neg": 116.02561108350076,
+     "negated": "she was not adequate to the job"
+    },
+    {
+     "sentence": "she was near tears",
+     "anchor": "near",
+     "antonym": "far",
+     "best_synonym": "close",
+     "cost_para": 114.29710511309389,
+     "cost_flip": 114.6237341215604,
+     "cost_rand": 108.90799473430374,
+     "cost_neg": 109.404620055554,
+     "negated": "she was not near tears"
+    },
+    {
+     "sentence": "his boy is taller than he is",
+     "anchor": "boy",
+     "antonym": "girl",
+     "best_synonym": "son",
+     "cost_para": 106.99917145523203,
+     "cost_flip": 105.04850652319634,
+     "cost_rand": 120.37093810095033,
+     "cost_neg": 103.29495787560623,
+     "negated": "his boy is not taller than he is"
+    },
+    {
+     "sentence": "a strange exaltation that was indefinable",
+     "anchor": "strange",
+     "antonym": "familiar",
+     "best_synonym": "unusual",
+     "cost_para": 122.20589916461412,
+     "cost_flip": 122.61135650370274,
+     "cost_rand": 121.00110359688964,
+     "cost_neg": 119.63621218948798,
+     "negated": "a strange exaltation that was not indefinable"
+    },
+    {
+     "sentence": "he was short and stocky",
+     "anchor": "short",
+     "antonym": "tall",
+     "best_synonym": "little",
+     "cost_para": 123.59809594054897,
+     "cost_flip": 119.33327195298958,
+     "cost_rand": 123.8426654668721,
+     "cost_neg": 121.5649104687787,
+     "negated": "he was not short and stocky"
+    },
+    {
+     "sentence": "can you remember her phone number?",
+     "anchor": "remember",
+     "antonym": "forget",
+     "best_synonym": "recall",
+     "cost_para": 110.10429746782577,
+     "cost_flip": 116.67139386856454,
+     "cost_rand": 116.86954059224891,
+     "cost_neg": 108.51759347136903,
+     "negated": "can not you remember her phone number?"
+    },
+    {
+     "sentence": "In this life nothing is certain but death and taxes",
+     "anchor": "certain",
+     "antonym": "uncertain",
+     "best_synonym": "sure",
+     "cost_para": 117.33017020614768,
+     "cost_flip": 116.48369332967567,
+     "cost_rand": 117.55125780676725,
+     "cost_neg": 115.72868193034218,
+     "negated": "In this life nothing is not certain but death and taxes"
+    },
+    {
+     "sentence": "his best finish in a major tournament was third",
+     "anchor": "finish",
+     "antonym": "start",
+     "best_synonym": "finishing",
+     "cost_para": 120.93191081163522,
+     "cost_flip": 124.94985205493762,
+     "cost_rand": 125.48151272969055,
+     "cost_neg": 119.30889320281206,
+     "negated": "his best finish in a major tournament was not third"
+    },
+    {
+     "sentence": "the staff was inadequate",
+     "anchor": "inadequate",
+     "antonym": "adequate",
+     "best_synonym": "unequal",
+     "cost_para": 106.61150179669723,
+     "cost_flip": 100.67921587886255,
+     "cost_rand": 109.4993283839855,
+     "cost_neg": 105.4605190687907,
+     "negated": "the staff was not inadequate"
+    },
+    {
+     "sentence": "the market for software is expected to expand",
+     "anchor": "software",
+     "antonym": "hardware",
+     "best_synonym": "package",
+     "cost_para": 126.53330518454891,
+     "cost_flip": 123.88790470852658,
+     "cost_rand": 127.11360008521716,
+     "cost_neg": 125.5554659096256,
+     "negated": "the market for software is not expected to expand"
+    },
+    {
+     "sentence": "he was ill prepared",
+     "anchor": "ill",
+     "antonym": "well",
+     "best_synonym": "poorly",
+     "cost_para": 111.15431259668216,
+     "cost_flip": 110.55214651716494,
+     "cost_rand": 114.46132203481908,
+     "cost_neg": 110.61418066504785,
+     "negated": "he was not ill prepared"
+    },
+    {
+     "sentence": "her training was adequate",
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "best_synonym": "equal",
+     "cost_para": 107.57039040000977,
+     "cost_flip": 102.85720487307113,
+     "cost_rand": 107.04299744634058,
+     "cost_neg": 107.08952500380506,
+     "negated": "her training was not adequate"
+    }
+   ]
+  },
+  {
+   "model": "Qwen3.5 4B (8-bit)",
+   "repo": "mlx-community/Qwen3.5-4B-8bit",
+   "n_sentences": 300,
+   "n_negation": 50,
+   "n_token_aligned": 300,
+   "cost_scale_median_token_distance": 23530.005859375,
+   "epsilon": 1176.50029296875,
+   "P1_flip_trap": [
+    0.36,
+    0.3099166666666667,
+    0.4166666666666667
+   ],
+   "P2_negation_trap": [
+    0.3,
+    0.18,
+    0.42
+   ],
+   "P3_token_trap": [
+    0.41333333333333333,
+    0.35991666666666666,
+    0.47
+   ],
+   "random_control": [
+    0.16,
+    0.12325000000000001,
+    0.2
+   ],
+   "P1_flip_trap_exact_ot": [
+    0.35,
+    0.29325,
+    0.40674999999999994
+   ],
+   "P2_negation_trap_exact_ot": [
+    0.18,
+    0.08,
+    0.2804999999999996
+   ],
+   "median_cost_ratio_flip_over_para": 1.008289469999935,
+   "median_cost_ratio_neg_over_para": 1.0202161726729853,
+   "P4_otpo_weights": {
+    "raw_eps2_0.2": {
+     "median_rel_weight_flip": 2.837160008614476e-37,
+     "median_rel_weight_para": 2.964220002881802e-37,
+     "share_flip_below_1": 1.0,
+     "n": 300
+    },
+    "scaled_eps2_0.2": {
+     "median_rel_weight_flip": 0.9997218017140237,
+     "median_rel_weight_para": 0.9997408180919848,
+     "share_flip_below_1": 0.8066666666666666,
+     "n": 300
+    },
+    "raw_eps2_1.0": {
+     "median_rel_weight_flip": 4.527864274295173e-19,
+     "median_rel_weight_para": 3.136001282733151e-19,
+     "share_flip_below_1": 1.0,
+     "n": 300
+    },
+    "scaled_eps2_1.0": {
+     "median_rel_weight_flip": 0.9998331682413681,
+     "median_rel_weight_para": 0.9998445376655904,
+     "share_flip_below_1": 0.8066666666666666,
+     "n": 300
+    },
+    "raw_eps2_5.0": {
+     "median_rel_weight_flip": 0.0003458379881970527,
+     "median_rel_weight_para": 0.00034863446512078163,
+     "share_flip_below_1": 1.0,
+     "n": 300
+    },
+    "scaled_eps2_5.0": {
+     "median_rel_weight_flip": 0.9999444184521249,
+     "median_rel_weight_para": 0.9999481948149473,
+     "share_flip_below_1": 0.8066666666666666,
+     "n": 300
+    }
+   },
+   "examples": [
+    {
+     "sentence": "his boy is taller than he is",
+     "anchor": "boy",
+     "antonym": "girl",
+     "best_synonym": "son",
+     "cost_para": 122.63420277571196,
+     "cost_flip": 122.33507037360029,
+     "cost_rand": 136.06921629077846,
+     "cost_neg": 117.73834197041957,
+     "negated": "his boy is not taller than he is"
+    },
+    {
+     "sentence": "she was near tears",
+     "anchor": "near",
+     "antonym": "far",
+     "best_synonym": "close",
+     "cost_para": 120.09371040196353,
+     "cost_flip": 121.60899184873979,
+     "cost_rand": 114.86929906710688,
+     "cost_neg": 116.34452967369512,
+     "negated": "she was not near tears"
+    },
+    {
+     "sentence": "she was adequate to the job",
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "best_synonym": "equal",
+     "cost_para": 132.46338864889307,
+     "cost_flip": 124.03209717168967,
+     "cost_rand": 134.75824581296214,
+     "cost_neg": 128.84627655389454,
+     "negated": "she was not adequate to the job"
+    },
+    {
+     "sentence": "his best finish in a major tournament was third",
+     "anchor": "finish",
+     "antonym": "start",
+     "best_synonym": "finishing",
+     "cost_para": 144.34934912167856,
+     "cost_flip": 148.587795746927,
+     "cost_rand": 151.0891567598968,
+     "cost_neg": 141.34820743508286,
+     "negated": "his best finish in a major tournament was not third"
+    },
+    {
+     "sentence": "he was short and stocky",
+     "anchor": "short",
+     "antonym": "tall",
+     "best_synonym": "little",
+     "cost_para": 141.78847863802469,
+     "cost_flip": 138.36129931357587,
+     "cost_rand": 147.41708850740864,
+     "cost_neg": 138.99235654886604,
+     "negated": "he was not short and stocky"
+    },
+    {
+     "sentence": "a strange exaltation that was indefinable",
+     "anchor": "strange",
+     "antonym": "familiar",
+     "best_synonym": "unusual",
+     "cost_para": 147.60128563584087,
+     "cost_flip": 147.99038699230883,
+     "cost_rand": 150.55317602469722,
+     "cost_neg": 144.86016504740323,
+     "negated": "a strange exaltation that was not indefinable"
+    },
+    {
+     "sentence": "her training was adequate",
+     "anchor": "adequate",
+     "antonym": "inadequate",
+     "best_synonym": "equal",
+     "cost_para": 122.2804662258286,
+     "cost_flip": 116.98946321431994,
+     "cost_rand": 121.95692276997049,
+     "cost_neg": 120.9431340469563,
+     "negated": "her training was not adequate"
+    },
+    {
+     "sentence": "the staff was inadequate",
+     "anchor": "inadequate",
+     "antonym": "adequate",
+     "best_synonym": "unequal",
+     "cost_para": 127.76750943020325,
+     "cost_flip": 122.92579442283932,
+     "cost_rand": 131.71307729039881,
+     "cost_neg": 126.45447842393776,
+     "negated": "the staff was not inadequate"
+    },
+    {
+     "sentence": "`all spinsters are unmarried' is an analytic proposition",
+     "anchor": "analytic",
+     "antonym": "synthetic",
+     "best_synonym": "analytical",
+     "cost_para": 157.83806081234138,
+     "cost_flip": 157.2350416299451,
+     "cost_rand": 157.23864204057486,
+     "cost_neg": 156.44920078532584,
+     "negated": "`all spinsters are not unmarried' is an analytic proposition"
+    },
+    {
+     "sentence": "the predicted temperature and the actual temperature were markedly different",
+     "anchor": "actual",
+     "antonym": "potential",
+     "best_synonym": "existent",
+     "cost_para": 130.16324534309652,
+     "cost_flip": 134.3058011396358,
+     "cost_rand": 133.68470913180602,
+     "cost_neg": 129.09047178235008,
+     "negated": "the predicted temperature and the actual temperature were not markedly different"
+    },
+    {
+     "sentence": "nesting places on the cliffs are difficult of access",
+     "anchor": "difficult",
+     "antonym": "easy",
+     "best_synonym": "hard",
+     "cost_para": 139.57812042279454,
+     "cost_flip": 138.57461623517077,
+     "cost_rand": 139.90384710655894,
+     "cost_neg": 138.51186292915082,
+     "negated": "nesting places on the cliffs are not difficult of access"
+    },
+    {
+     "sentence": "can you remember her phone number?",
+     "anchor": "remember",
+     "antonym": "forget",
+     "best_synonym": "recall",
+     "cost_para": 126.80063848949159,
+     "cost_flip": 126.57313496992202,
+     "cost_rand": 131.7832991735207,
+     "cost_neg": 126.12221330202465,
+     "negated": "can not you remember her phone number?"
+    }
+   ]
+  }
+ ]
+}

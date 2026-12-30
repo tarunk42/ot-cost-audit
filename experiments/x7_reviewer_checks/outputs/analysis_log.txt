@@ -1,0 +1,63 @@
+Reproduction of X3: {'Qwen3.5 0.8B': {'matched_items': 260, 'x3_n': 260, 'max_rel_cost_diff': 0.0023340605917658987, 'verdict_agreement': 1.0}, 'Qwen3.5 4B': {'matched_items': 260, 'x3_n': 260, 'max_rel_cost_diff': 2.0551065897431894e-05, 'verdict_agreement': 1.0}, 'Qwen2.5 7B Instruct': {'matched_items': 253, 'x3_n': 253, 'max_rel_cost_diff': 9.441817504513636e-07, 'verdict_agreement': 1.0}, 'OLMo 2 1B Instruct': {'matched_items': 253, 'x3_n': 253, 'max_rel_cost_diff': 0.00018518784908675768, 'verdict_agreement': 1.0}, 'Phi-4 mini Instruct': {'matched_items': 261, 'x3_n': 261, 'max_rel_cost_diff': 0.0, 'verdict_agreement': 1.0}, 'SmolLM3 3B': {'matched_items': 253, 'x3_n': 253, 'max_rel_cost_diff': 0.005475473360067789, 'verdict_agreement': 0.9920948616600791}}
+
+Misranking rate by measure (chance in brackets after):
+A1 input emb. Euclidean       42.7 |  41.9 |  44.3 |  43.1 |  31.0 |  36.4    chance 48 48 48 48 48 48
+A2 input emb. cosine          41.2 |  41.2 |  51.0 |  36.8 |  28.7 |  32.0    chance 48 48 48 48 48 48
+A3 edited-token state         42.7 |  38.8 |  37.2 |  37.9 |  44.1 |  33.2    chance 48 48 48 48 48 48
+A4 position-aligned mean      40.0 |  33.5 |  19.8 |  30.4 |  36.4 |  19.4    chance 48 48 48 48 48 48
+A5 mean-pooled cosine         37.3 |  33.8 |  21.3 |  29.6 |  40.6 |  21.7    chance 48 48 48 48 48 48
+A6 exact OT                   40.0 |  33.5 |  19.8 |  30.4 |  36.4 |  19.4    chance 48 48 48 48 48 48
+A7 entropic OT (paper)        37.3 |  34.6 |  23.7 |  26.9 |  33.7 |  20.6    chance 48 48 48 48 48 48
+A8 entropic OT, cosine        41.9 |  34.2 |  22.9 |  34.4 |  40.2 |  22.9    chance 48 48 48 48 48 48
+A8 exact OT, cosine           41.9 |  34.2 |  22.5 |  34.0 |  40.2 |  22.9    chance 48 48 48 48 48 48
+C PLOT norm gap (input)       49.2 |  49.6 |  37.2 |  47.4 |  61.3 |  52.2    chance 48 48 48 48 48 48
+C PLOT norm gap (output)      49.2 |  49.6 |  47.4 |  47.8 |  61.3 |  52.2    chance 48 48 48 48 48 48
+
+Pairwise MR (A7): [40.0, 37.9, 25.6, 29.7, 36.7, 22.2]
+Qwen3.5 0.8B           transport n=260 A4 40.0 [33.2, 46.9] A6 40.0 [33.2, 46.9] agree 1.00 diag=1 share 1.00
+Qwen3.5 4B             transport n=260 A4 33.5 [26.9, 39.8] A6 33.5 [26.9, 39.8] agree 1.00 diag=1 share 0.99
+Qwen2.5 7B Instruct    transport n=253 A4 19.8 [14.7, 25.4] A6 19.8 [14.7, 25.4] agree 1.00 diag=1 share 0.99
+OLMo 2 1B Instruct     transport n=253 A4 30.4 [24.6, 36.6] A6 30.4 [24.6, 36.6] agree 1.00 diag=1 share 0.99
+Phi-4 mini Instruct    transport n=261 A4 36.4 [30.1, 43.5] A6 36.4 [30.1, 43.5] agree 1.00 diag=1 share 0.97
+SmolLM3 3B             transport n=253 A4 19.4 [14.5, 24.7] A6 19.4 [14.5, 24.7] agree 1.00 diag=1 share 1.00
+Qwen3.5 0.8B           OTPO ratio released [1.0, 1.0, 1.0016785174650862] edited [0.9926711094750025, 0.9878383280158055, 0.9977580645787618] suffix [0.994574486270516, 0.9916074199501614, 0.998171311956505]
+Qwen3.5 4B             OTPO ratio released [1.0, 1.0, 1.0005286759493854] edited [0.9929361277543747, 0.9859841299200726, 0.9987005239272949] suffix [0.9963612569983578, 0.9912651958860104, 1.00013981995161]
+Qwen2.5 7B Instruct    OTPO ratio released [1.0005502815855083, 1.0, 1.003306641926444] edited [0.9982738741044779, 0.9908724931397132, 1.0029514635402748] suffix [0.9913533645807682, 0.9866573988665726, 0.9940190991212687]
+OLMo 2 1B Instruct     OTPO ratio released [1.0019706012684162, 1.0, 1.0047436207151157] edited [0.9935858201233506, 0.9839247987963029, 1.0002762511885595] suffix [0.9920766486235002, 0.9879789628134724, 0.9940073287186798]
+Phi-4 mini Instruct    OTPO ratio released [1.0, 1.0, 1.0016908182556006] edited [0.994766559194406, 0.9902868805225518, 1.0032175588825254] suffix [0.9962470725344945, 0.9932299563425381, 0.9980954237313169]
+SmolLM3 3B             OTPO ratio released [1.0034854779615354, 1.0, 1.0055843402061608] edited [0.9892365764691546, 0.9828078790328801, 0.999342923910685] suffix [0.9901795109100133, 0.9866256663771065, 0.9928819384150868]
+Qwen3.5 0.8B           D1 admit512 ant 48.5 [43.3, 53.6] syn 52.6 [47.5, 57.5] rnd 0.0 [0.0, 0.0] X1rule True
+   D2 {'0.01': (0, 0.0, 0.94), '0.03': (0.234, 0.247, 0), '0.1': (0.836, 0.783, 0), '0.3': (1.117, 1.519, 0), '1.0': (1.26, 1.777, 0), '0.01_it50': (0, 0.016, 0.52)} DEFAULT EPS MUTES GEOMETRY / DEFAULT EPS MUTES GEOMETRY
+Qwen3.5 4B             D1 admit512 ant 45.2 [40.2, 50.4] syn 48.8 [43.7, 53.8] rnd 0.0 [0.0, 0.0] X1rule True
+   D2 {'0.01': (0, -0.001, 0.89), '0.03': (0.147, 0.198, 0.01), '0.1': (0.805, 0.748, 0), '0.3': (1.112, 1.469, 0), '1.0': (1.216, 2.087, 0), '0.01_it50': (0, 0.01, 0.67)} DEFAULT EPS MUTES GEOMETRY / DEFAULT EPS MUTES GEOMETRY
+Qwen2.5 7B Instruct    D1 admit512 ant 0.0 [0.0, 0.0] syn 1.1 [0.0, 2.7] rnd 0.0 [0.0, 0.0] X1rule False
+   D2 {'0.01': (0, 0, 1.0), '0.03': (0.197, 0.206, 0.04), '0.1': (0.806, 0.781, 0), '0.3': (0.985, 0.988, 0), '1.0': (1.059, 1.079, 0), '0.01_it50': (0, 0, 1.0)} DEFAULT EPS MUTES GEOMETRY / DEFAULT EPS MUTES GEOMETRY
+OLMo 2 1B Instruct     D1 admit512 ant 40.9 [36.1, 46.1] syn 48.2 [43.0, 53.7] rnd 1.7 [0.5, 3.1] X1rule True
+   D2 {'0.01': (0, -0.0, 0.99), '0.03': (0, -0.0, 0.99), '0.1': (0.0, 0.035, 0.38), '0.3': (0.394, 0.36, 0), '1.0': (0.917, 0.928, 0), '0.01_it50': (0, 0, 1.0)} DEFAULT EPS MUTES GEOMETRY / DEFAULT EPS MUTES GEOMETRY
+Phi-4 mini Instruct    D1 admit512 ant 80.9 [76.7, 84.6] syn 84.0 [80.2, 87.7] rnd 10.2 [7.4, 13.4] X1rule False
+   D2 {'0.01': (0, 0, 1.0), '0.03': (0, 0, 1.0), '0.1': (0, 0.009, 0.74), '0.3': (0.081, 0.16, 0.01), '1.0': (0.693, 0.686, 0), '0.01_it50': (0, 0, 1.0)} DEFAULT EPS MUTES GEOMETRY / DEFAULT EPS MUTES GEOMETRY
+SmolLM3 3B             D1 admit512 ant 55.3 [50.1, 60.1] syn 59.4 [54.1, 64.5] rnd 5.6 [3.3, 8.2] X1rule False
+   D2 {'0.01': (0, 0, 1.0), '0.03': (0, 0, 1.0), '0.1': (0, 0.002, 0.5), '0.3': (0.311, 0.301, 0), '1.0': (0.939, 0.981, 0), '0.01_it50': (0, 0, 1.0)} DEFAULT EPS MUTES GEOMETRY / DEFAULT EPS MUTES GEOMETRY
+
+RULES: {
+ "rule_transport": {
+  "adds_little_models": 6,
+  "matters_models": 0,
+  "verdict": "TRANSPORT ADDS LITTLE"
+ },
+ "rule_cosine": {
+  "holds_models": 4,
+  "absent_models": 0,
+  "verdict": "HOLDS UNDER COSINE"
+ },
+ "rule_otpo": {
+  "models": 3,
+  "verdict": "NOT SHOWN"
+ },
+ "rule_wpr_eps": {
+  "mutes_median_models": 6,
+  "mutes_mean_models": 6,
+  "active_models": 0,
+  "verdict": "DEFAULT EPS MUTES GEOMETRY"
+ }
+} X1 rule met in 3 models
