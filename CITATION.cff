@@ -5,6 +5,8 @@ type: software
 authors:
   - family-names: Kashyap
     given-names: Tarun
+  - family-names: Gaonkar
+    given-names: Neha
 version: 1.0.0
 license: MIT
 keywords:
